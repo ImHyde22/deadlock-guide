@@ -93,7 +93,7 @@ function abilityOf(a, slot) {
     slot,
     name: a.name,
     image: a.image_webp || a.image || null,
-    video: a.videos?.mp4 || null,
+    video: ownVideo(a),
     // Some abilities keep their text in active/passive or tooltip sections instead of desc.
     desc: cleanHtml(
       d.desc ||
@@ -106,6 +106,15 @@ function abilityOf(a, slot) {
     upgrades: [d.t1_desc, d.t2_desc, d.t3_desc].map((t) => cleanHtml(t || "")),
     stats,
   };
+}
+
+/** The API sometimes serves another hero's clip as a placeholder (Nurse Harrow got Kelvin's grenade).
+ *  Keep a video only if its file name starts with the hero folder of the ability's own icon. */
+function ownVideo(a) {
+  const video = a.videos?.mp4;
+  const folder = (a.image_webp || a.image || "").match(/\/abilities\/([^/]+)\//)?.[1];
+  if (!video || !folder) return null;
+  return video.split("/").pop().toLowerCase().startsWith(folder.toLowerCase() + "_") ? video : null;
 }
 
 async function main() {

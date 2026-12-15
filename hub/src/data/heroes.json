@@ -3567,7 +3567,7 @@
     "slot": 1,
     "name": "Leech Therapy",
     "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
-    "video": "https://assets-bucket.deadlock-api.com/assets-api-res/videos/hero_abilities/kelvin_freezing_grenade_h264.mp4",
+    "video": null,
     "desc": "Throw a jar of leeches that attach to enemies, dealing <span class=\"inline-attribute-label SpiritDPS\">spirit damage over time</span> and <span class=\"highlight\">eating away at the duration of enemy buffs</span>.",
     "upgrades": [
      "Leeches drain stamina and restore it to you on pickup",
