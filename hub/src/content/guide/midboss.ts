@@ -5,9 +5,9 @@ export const midboss: GuideChapter = {
   title: "Mid-Boss and Rejuvenator",
   question: "When should we kill the Mid-Boss, and what do we do after?",
   tldr: [
-    "The Mid-Boss is in the pit under Times Square. Killing it pays the whole team souls and permanent buffs.",
-    "It drops 3 crystals. Heavy melee one and your team gets a Rejuvenator credit: a dead teammate revives on the spot.",
-    "Credits last 3 minutes. Use them straight away to push.",
+    "Take the Mid-Boss as a team after a won fight. Everyone gets souls and buffs.",
+    "Its crystals give Rejuvenator credits: dead teammates revive on the spot.",
+    "Credits last 3 minutes. Push with them.",
   ],
   sections: [
     {
@@ -17,7 +17,12 @@ export const midboss: GuideChapter = {
         {
           kind: "visual",
           visual: "map-midboss",
-          caption: "The pit is under Times Square on Broadway. Look at the entrances: that's where the enemy will come from.",
+          caption: "The pit under Times Square on Broadway. Watch the entrances.",
+        },
+        {
+          kind: "pic",
+          pic: "midboss",
+          caption: "The Mid-Boss. **Only heroes inside the pit can hurt it.**",
         },
         {
           kind: "facts",
@@ -28,10 +33,6 @@ export const midboss: GuideChapter = {
             { label: "Attack", value: "A laser on the closest hero in the pit" },
           ],
         },
-        {
-          kind: "text",
-          body: "**Only heroes inside the pit can damage it.** You can't poke it from above.",
-        },
       ],
     },
     {
@@ -41,16 +42,16 @@ export const midboss: GuideChapter = {
         {
           kind: "steps",
           steps: [
-            { name: "Push first", detail: "Push all three lanes about 30 s before. Your waves pressure their towers and theirs can't hit yours." },
-            { name: "Check the map", detail: "Start after you've killed someone or can see most of the enemy team far away." },
-            { name: "Commit together", detail: "Everyone in the pit at once. Its shield regenerates, so a slow start wastes damage." },
-            { name: "Tank the laser", detail: "Let your tankiest hero stand closest. The laser targets whoever is nearest." },
-            { name: "Assign crystals", detail: "Before it dies, decide who goes to each crystal landing spot." },
+            { name: "Push first", detail: "Push all three lanes about 30 s before. Your waves pressure their towers; theirs can't hit yours." },
+            { name: "Check the map", detail: "Start after a kill, or with most enemies seen far away." },
+            { name: "Commit together", detail: "All in at once. Its shield regenerates." },
+            { name: "Tank the laser", detail: "Your tankiest hero stands closest." },
+            { name: "Assign crystals", detail: "Decide who takes each crystal before it dies." },
           ],
         },
         {
           kind: "text",
-          body: "At about 30% health it roars. Everyone on the map hears it. If your team is far ahead it roars earlier, if far behind later; your HUD shows the threshold.",
+          body: "At about 30% health it roars, heard map-wide. Earlier if you're far ahead, later if far behind; your HUD shows when.",
         },
       ],
     },
@@ -59,11 +60,11 @@ export const midboss: GuideChapter = {
       title: "Rewards",
       blocks: [
         {
-          kind: "points",
-          points: [
-            "1,500 + 25/min souls, split evenly across the team.",
-            "2 permanent buffs for every player on the team.",
-            "3 Rejuvenator crystals.",
+          kind: "facts",
+          facts: [
+            { label: "Souls", value: "1,500 + 25/min, split evenly" },
+            { label: "Buffs", value: "2 permanent buffs per player" },
+            { label: "Crystals", value: "3 Rejuvenator crystals" },
           ],
         },
       ],
@@ -76,17 +77,21 @@ export const midboss: GuideChapter = {
           kind: "points",
           points: [
             "They float down for 6.5 s and can't be claimed while falling.",
-            "Heavy melee a landed crystal to claim it.",
-            "Claiming fully heals you, removes most debuffs and pays your team a soul bounty.",
-            "Each crystal gives your team one Rejuvenator credit.",
-            "Either team can claim them.",
+            "Heavy melee a landed one to claim it. Either team can.",
+            "Claiming fully heals you, removes most debuffs and pays your team souls.",
+            "Each gives your team one Rejuvenator credit.",
           ],
+        },
+        {
+          kind: "pic",
+          pic: "rejuvenator",
+          caption: "A Rejuvenator crystal. Be first to heavy melee it.",
         },
         {
           kind: "facts",
           title: "Rejuvenator credits",
           facts: [
-            { label: "Effect", value: "A teammate who dies revives where they fell, at full health, after 3 s" },
+            { label: "Effect", value: "A dead teammate revives where they fell, at full health, after 3 s" },
             { label: "Limit", value: "One revive per player per Mid-Boss" },
             { label: "Lasts", value: "3 minutes" },
           ],
@@ -98,15 +103,12 @@ export const midboss: GuideChapter = {
       title: "Using the 3-minute window",
       blocks: [
         {
-          kind: "text",
-          body: "Credits that run out unused are wasted. Walk out of the pit and push.",
-        },
-        {
           kind: "points",
+          title: "Unused credits are wasted. Leave the pit and push.",
           points: [
-            "Take the nearest Walker or Base Guardians while you can't really lose a fight.",
-            "Force fights. A death costs you 3 s, not a long respawn.",
-            "Group up. A revive mid-fight only helps if the team is there.",
+            "Take the nearest [Walker](objectives#walker) or [Base Guardians](objectives#base-guardians).",
+            "Force fights: a death costs 3 s, not a full respawn.",
+            "Stay grouped, so a revive mid-fight counts.",
           ],
         },
       ],
@@ -120,19 +122,19 @@ export const midboss: GuideChapter = {
           title: "Starting the Mid-Boss",
           card: {
             who: "The whole team, together.",
-            when: "After a won fight or a pick, with waves pushed, usually mid game onward.",
+            when: "After a won fight or a pick, waves pushed, usually mid game on.",
             why: "Team-wide souls and buffs, then 3 minutes where fights favour you.",
-            skip: "When the enemy is alive and nearby. They'll wait for the roar and jump into the pit. Also skip it if it means giving up a Walker: a Walker's flex slot is permanent.",
+            skip: "With the enemy alive and nearby: they'll jump in on the roar. Or if it costs a Walker, whose [flex slot](items#slots) is permanent.",
           },
         },
         {
           kind: "wwW",
           title: "Stealing it",
           card: {
-            who: "Your team, when the enemy has started it. Fast heroes reach the crystals first.",
-            when: "When you hear the roar or see the enemy team missing from the map. Arrive as it dies.",
-            why: "You don't need the last hit. Claiming crystals gives your team the credits.",
-            skip: "If they have all six there and you'd arrive one by one.",
+            who: "Your team when the enemy starts it. Fast heroes reach the crystals first.",
+            when: "On the roar, or when the enemy team vanishes from the map. Arrive as it dies.",
+            why: "No last hit needed: claiming crystals gives you the credits.",
+            skip: "If all six of them are there and you'd arrive one by one.",
           },
         },
       ],

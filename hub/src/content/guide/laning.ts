@@ -5,9 +5,9 @@ export const laning: GuideChapter = {
   title: "Laning",
   question: "What should I be doing in lane for the first ten minutes?",
   tldr: [
-    "Two heroes per lane. Stay near your wave, take your orbs and don't die.",
-    "Chip the enemy when they step up for orbs, from behind cover.",
-    "Once your wave is pushed, one of you can leave to farm while the other holds the lane alone.",
+    "Two heroes per lane. Take your orbs and don't die.",
+    "Hit the enemy when they step up for an orb.",
+    "Once the wave is pushed, one partner can leave to farm while the other holds.",
   ],
   sections: [
     {
@@ -17,16 +17,17 @@ export const laning: GuideChapter = {
         {
           kind: "visual",
           visual: "lane-positions",
-          caption: "Two heroes per lane on both teams. Watch where each pair stands relative to its troopers and its Guardian.",
+          caption: "Watch where each pair stands relative to its troopers and Guardian.",
         },
         {
           kind: "points",
           points: [
-            "Lanes are assigned automatically, two heroes each. There are no solo lanes.",
-            "Two per lane gets the most souls out of three waves at once (see Souls: sharing).",
-            "In Ranked, lanes are settled in the pre-game phase, and swapping lanes by zipline afterwards is disabled.",
+            "Lanes are assigned automatically. No solo lanes.",
+            "Two per lane gets the most out of three waves at once (see [sharing](souls#sharing)).",
+            "In Ranked, lanes are set before the match; you can't zipline to swap after.",
           ],
         },
+        { kind: "pic", pic: "troopers-fight", caption: "Waves meet mid-lane. Every dead trooper drops souls." },
       ],
     },
     {
@@ -36,16 +37,19 @@ export const laning: GuideChapter = {
         {
           kind: "steps",
           steps: [
-            { name: "0:00–0:16", detail: "Get to lane before the first wave. Stand where you can reach the orbs without being the closest target." },
-            { name: "0:16–2:00", detail: "Secure orbs. Trade only when the enemy steps up for one." },
-            { name: "2:00", detail: "Small camps open. If your wave is pushed, clear the closest one and come back." },
-            { name: "2:30", detail: "Healing snacks appear. Use one instead of walking to base." },
-            { name: "3:00", detail: "Crates and Buff Containers appear. Break the ones around your lane between waves." },
-            { name: "5:00", detail: "Bridge buffs and Medium camps. Melee troopers now join each wave." },
-            { name: "6:00", detail: "Zipline Boost is up, so rotations get faster. Expect ganks from other lanes." },
-            { name: "8:00", detail: "Large camps and Sinner's Sacrifices open. The jungle is now worth more than a quiet lane." },
-            { name: "10:00", detail: "First Urn. Laning is over; push your wave and rotate." },
+            { name: "0:00", detail: "Reach lane before the first wave. Stand near the orbs but not as the closest target." },
+                        { name: "2:00", detail: "Wave pushed? Clear the closest Small camp." },
+            { name: "2:30", detail: "Grab a healing snack instead of walking to base." },
+            { name: "3:00", detail: "Break crates near your lane between waves." },
+            { name: "5:00", detail: "Bridge buffs and Medium camps. Melee troopers join waves." },
+            { name: "6:00", detail: "Zipline Boost is up. Expect ganks." },
+            { name: "8:00", detail: "Large camps and Sinner's Sacrifices. The jungle now beats a quiet lane." },
+            { name: "10:00", detail: "First Urn. Push your wave and rotate." },
           ],
+        },
+        {
+          kind: "text",
+          body: "Everything that spawns is in [the timeline](match#timeline).",
         },
       ],
     },
@@ -56,10 +60,10 @@ export const laning: GuideChapter = {
         {
           kind: "points",
           points: [
-            "Abilities run on cooldowns, not mana. Use them on heroes when it costs the enemy more than it costs you.",
-            "The best moment is when an enemy steps forward to shoot an orb.",
-            "Fight from cover. Peek, shoot, step back.",
-            "Your partner's health matters too. If they're low, don't start a 2v2.",
+            "Abilities use cooldowns, not mana. Spend them when the trade costs the enemy more.",
+            "Best moment: an enemy steps up to shoot an orb.",
+            "Fight from cover: peek, shoot, step back.",
+            "If your partner is low, don't start a 2v2.",
           ],
         },
       ],
@@ -71,14 +75,14 @@ export const laning: GuideChapter = {
         {
           kind: "points",
           points: [
-            "It lasers any enemy who shoots one of its heroes within 15 m of it.",
-            "It can't be damaged unless an enemy is within 24 m of it.",
-            "Early on it takes far less damage (see Objectives and pushing), so diving it before 6:00 rarely pays.",
+            "It lasers enemies who shoot its heroes within 15 m.",
+            "It takes no damage unless an enemy is within 24 m.",
+            "It takes [far less damage early](objectives#guardian), so diving it before 6:00 rarely pays.",
           ],
         },
         {
           kind: "text",
-          body: "Standing near your own Guardian makes you hard to fight. Standing near theirs and shooting heroes gets you lasered.",
+          body: "Near your Guardian you're hard to fight; near theirs, shooting heroes gets you lasered.",
         },
       ],
     },
@@ -88,8 +92,9 @@ export const laning: GuideChapter = {
       blocks: [
         {
           kind: "text",
-          body: "Some waves carry a medic that drops heal packs in a 30 m radius. **Kill the enemy medic first.** Otherwise their wave and heroes keep healing.",
+          body: "Some waves carry a medic that drops heal packs in a 30 m radius. **Kill the enemy medic first**, or their wave and heroes keep healing.",
         },
+        { kind: "pic", pic: "trooper", caption: "A trooper. The medic is the one dropping heal packs." },
       ],
     },
     {
@@ -98,26 +103,16 @@ export const laning: GuideChapter = {
       blocks: [
         {
           kind: "text",
-          body: "If you leave, your partner takes 100% of the wave instead of 54%. Your trip has to earn more than that to be worth it.",
+          body: "Alone, your partner takes 100% of the wave instead of 54%. Your trip must earn more.",
         },
         {
           kind: "wwW",
-          title: "Leaving to farm or help",
+          title: "Who leaves, who stays",
           card: {
-            who: "The partner who farms faster away from lane (wave-clearers, fast movers), or whoever can reach a nearby fight.",
-            when: "Right after you've pushed the wave out. You have about 30 s before the next one.",
-            why: "Your partner soloing the wave plus you farming camps and boxes beats two heroes splitting one wave.",
-            skip: "When the wave is crashing into your Guardian, your partner is low, or both enemies are in lane and your partner can't hold alone.",
-          },
-        },
-        {
-          kind: "wwW",
-          title: "Letting your partner take the wave",
-          card: {
-            who: "The partner who needs items sooner, usually the one whose hero gets strong from farm.",
-            when: "Whenever the other partner has somewhere better to be.",
-            why: "One hero on a wave gets the full value. Two get 54% each.",
-            skip: "When the enemy pair is aggressive and a lone hero will die.",
+            who: "The faster farmer (wave-clearers, fast movers) or whoever can reach a fight leaves. The one who needs items sooner stays.",
+            when: "Right after pushing the wave out, with about 30 s to the next.",
+            why: "One hero soloing the wave plus one farming [boxes and camps](farming#box-routes) beats two splitting a wave.",
+            skip: "The wave is hitting your Guardian, your partner is low, or a lone hero will die to an aggressive pair.",
           },
         },
       ],

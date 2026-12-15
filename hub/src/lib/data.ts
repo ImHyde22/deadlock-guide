@@ -27,7 +27,33 @@ export type Hero = {
   color: string;
   lore: string;
   images: { card?: string; small?: string; portrait?: string; background?: string; name?: string };
+  stats?: HeroBaseStats;
   abilities: Ability[];
+};
+
+/** Level 1, no items. Distances in metres, speeds in m/s. */
+export type HeroBaseStats = {
+  health: number | null;
+  healthRegen: number | null;
+  moveSpeed: number | null;
+  sprint: number | null;
+  stamina: number | null;
+  lightMelee: number | null;
+  heavyMelee: number | null;
+  bulletDamage: number | null;
+  pellets: number;
+  dps: number | null;
+  dpsSustained: number | null;
+  fireRate: number | null;
+  clip: number | null;
+  reload: number | null;
+  reloadSingle?: boolean;
+  headshot: number | null;
+  falloffStart: number | null;
+  falloffEnd: number | null;
+  bulletSpeed: number | null;
+  critTaken: number | null;
+  perBoon: { bulletDamage: number | null; health: number | null; spiritPower: number | null; meleeDamage: number | null };
 };
 
 export type Item = {

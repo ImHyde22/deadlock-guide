@@ -1,0 +1,31 @@
+// Pictures of things in the game, from the Deadlock Wiki (deadlock.wiki). Files live in public/pics.
+export const PICS = {
+  midboss: { alt: "The Mid-Boss, a giant one-eyed creature", shape: "square" },
+  urn: { alt: "The Soul Urn", shape: "tall" },
+  "urn-site": { alt: "An Urn site with candles and the soul count above it", shape: "tall" },
+  zipline: { alt: "Ziplines running above a lane", shape: "wide" },
+  sinners: { alt: "Sinner's Sacrifice, a slot machine", shape: "tall" },
+  rejuvenator: { alt: "The Rejuvenator crystal", shape: "tall" },
+  guardian: { alt: "A Guardian, the first tower in each lane", shape: "square" },
+  walker: { alt: "A Walker, the giant second tower in each lane", shape: "square" },
+  "walker-fight": { alt: "A Walker firing its beam at heroes", shape: "square" },
+  patron: { alt: "The Patron, the final objective in each base", shape: "square" },
+  shrines: { alt: "The two Shrines that guard the Patron", shape: "square" },
+  base: { alt: "The inside of a team's base", shape: "wide" },
+  crate: { alt: "A breakable crate", shape: "square" },
+  "crates-world": { alt: "Breakable crates in a side room", shape: "wide" },
+  statue: { alt: "A Golden Statue", shape: "square" },
+  "statue-world": { alt: "A Golden Statue next to a hero", shape: "wide" },
+  "jump-pad": { alt: "A jump pad on the ground", shape: "square" },
+  trooper: { alt: "A trooper", shape: "square" },
+  "troopers-fight": { alt: "Troopers fighting in a lane", shape: "wide" },
+  denizen: { alt: "A neutral jungle monster", shape: "square" },
+  "steam-vent": { alt: "Steam rising from a floor vent", shape: "tall" },
+  teleporter: { alt: "A teleporter door", shape: "tall" },
+  rope: { alt: "A rope you can climb", shape: "tall" },
+  shop: { alt: "A shop stand", shape: "square" },
+  "secret-shop": { alt: "The Curiosity Shop, the secret shop", shape: "wide" },
+  vent: { alt: "A wall vent you can crawl through", shape: "wide" },
+} as const;
+
+export type PicKey = keyof typeof PICS;

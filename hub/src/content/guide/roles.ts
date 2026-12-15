@@ -5,7 +5,7 @@ export const roles: GuideChapter = {
   title: "Roles and teamwork",
   question: "What's my job on the team, and how do I figure it out each match?",
   tldr: [
-    "The game has no official roles. Players use a six-position system borrowed from other MOBAs.",
+    "No official roles: players use six positions from other MOBAs.",
     "Positions 1–2 farm and carry, 3–4 fight and make plays, 5–6 support.",
     "Your hero suggests your job; your team and the score decide it.",
   ],
@@ -16,18 +16,18 @@ export const roles: GuideChapter = {
       blocks: [
         {
           kind: "text",
-          body: "Lanes are handed out automatically, so these are habits, not rules. They help six strangers avoid all doing the same thing.",
+          body: "Lanes are assigned automatically, so these are habits, not rules.",
         },
         {
           kind: "compare",
           columns: ["Laning", "Mid game", "Late game"],
           rows: [
-            { label: "1. Hard carry", cells: ["Take every orb. Avoid risky trades.", "Farm lane and jungle, skip fights until your item spike.", "The team's main damage. Stay alive in fights."] },
-            { label: "2. Soft carry", cells: ["Farm, look for kills once you have an item.", "The playmaker: join Urn and Rift fights, look for picks.", "Second damage source."] },
-            { label: "3. Frontliner", cells: ["Farm, bully when you can.", "Split-push side lanes, start fights, soak damage.", "Engage first and keep enemies busy."] },
-            { label: "4. Roamer", cells: ["Shove and leave: gank other lanes, grab bridge buffs.", "Urn, ganks, scouting where the enemy is.", "Catch enemies out of position."] },
-            { label: "5. Soft support", cells: ["Take leftover farm, help your partner trade.", "Utility damage, team items such as Cursed Relic or Knockdown.", "Disable the enemy carry."] },
-            { label: "6. Hard support", cells: ["Keep your partner alive, give them the wave.", "Heal, shield and save. Little farm.", "Stay next to your carry."] },
+            { label: "1. Hard carry", cells: ["Take every orb. Avoid risky trades.", "Farm, skip fights until your item spike.", "Main damage. Stay alive."] },
+            { label: "2. Soft carry", cells: ["Farm, kill once you have an item.", "Playmaker: Urn and Rift fights, picks.", "Second damage source."] },
+            { label: "3. Frontliner", cells: ["Farm, bully when you can.", "Split-push, start fights, soak damage.", "Engage first, keep enemies busy."] },
+            { label: "4. Roamer", cells: ["Shove and leave: gank, grab bridge buffs.", "Urn, ganks, scouting.", "Catch enemies out of position."] },
+            { label: "5. Soft support", cells: ["Leftover farm, help your partner trade.", "Utility damage, team items like [Cursed Relic](item:Cursed Relic) or [Knockdown](item:Knockdown).", "Disable the enemy carry."] },
+            { label: "6. Hard support", cells: ["Keep your partner alive, give them the wave.", "Heal, shield, save. Little farm.", "Stay next to your carry."] },
           ],
         },
       ],
@@ -36,10 +36,6 @@ export const roles: GuideChapter = {
       id: "groups",
       title: "How positions map to hero types",
       blocks: [
-        {
-          kind: "text",
-          body: "This site sorts heroes into five groups. Each group leans toward certain positions.",
-        },
         {
           kind: "compare",
           columns: ["Usual positions", "Examples"],
@@ -53,7 +49,7 @@ export const roles: GuideChapter = {
         },
         {
           kind: "text",
-          body: "These are tendencies. A spirit hero can carry, and a brawler with a good start can be your main damage.",
+          body: "This site's five hero groups. Only tendencies: a spirit hero can carry, a brawler with a good start can be main damage.",
         },
       ],
     },
@@ -65,9 +61,9 @@ export const roles: GuideChapter = {
           kind: "steps",
           steps: [
             { name: "Start from your hero", detail: "Check its group and its builds on this site." },
-            { name: "Look at your team", detail: "Two hard carries fight over the same farm. If someone else is the carry, become the soft carry or roamer." },
-            { name: "Talk to your lane partner", detail: "Decide who takes the wave when one of you leaves (see Laning)." },
-            { name: "Adjust to the score", detail: "Ahead: group and push. Behind: farm safely and contest the Urn and Rift, which pay you extra." },
+            { name: "Look at your team", detail: "Two hard carries starve each other. If someone else carries, soft carry or roam." },
+            { name: "Talk to your lane partner", detail: "Agree who takes the wave when one of you [leaves lane](laning#leaving)." },
+            { name: "Adjust to the score", detail: "Ahead: group and push. Behind: farm safely and contest the Urn and Rift, which [pay you extra](souls#comeback)." },
           ],
         },
       ],
@@ -79,10 +75,10 @@ export const roles: GuideChapter = {
         {
           kind: "points",
           points: [
-            "In the mid game, side laners usually hold their lane and nearby jungle while others group and roam.",
-            "Late game, someone keeps side waves pushed so the enemy can't group all six.",
-            "Ping timers: bridge buffs, Urn, Rift, Mid-Boss respawn. Most players don't watch them.",
-            "Follow a call even when it's not perfect. Five players doing one plan beats five plans.",
+            "Mid game, side laners hold lane and nearby jungle; others group and roam.",
+            "Late game, someone keeps side waves pushed so the enemy can't group six.",
+            "Ping [timers](match#timeline): bridge buffs, Urn, Rift, Mid-Boss respawn. Most players don't watch them.",
+            "Follow calls even when imperfect. One plan beats five.",
           ],
         },
       ],

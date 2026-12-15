@@ -1,4 +1,5 @@
 import type { VisualKey } from "@/content/types";
+import { Rich } from "@/components/Rich";
 import { SoulOrb, SoulSharing, ObjectiveChain, ItemCategories } from "./diagrams";
 import { MapView, type MapLayer } from "./MapView";
 import { MatchTimeline } from "./MatchTimeline";
@@ -28,7 +29,7 @@ export function Visual({ name, caption }: { name: VisualKey; caption: string }) 
   return (
     <figure className={`g-visual ${layers ? "g-visual-map" : ""}`}>
       {art}
-      <figcaption>{caption}</figcaption>
+      <figcaption><Rich text={caption} /></figcaption>
     </figure>
   );
 }

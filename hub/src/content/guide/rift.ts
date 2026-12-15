@@ -5,9 +5,9 @@ export const rift: GuideChapter = {
   title: "The Unstable Rift",
   question: "What is the Rift, and should my team fight for it?",
   tldr: [
-    "A newer objective that first appears around 11:00 on a side-lane bridge, then about every 7 minutes.",
-    "It pays a large soul bounty split evenly across the whole team.",
-    "The trailing team gets extra, so it's one of the best ways to come back.",
+    "A team objective on a side-lane bridge, from around 11:00.",
+    "Equal shares of a big soul bounty, and the losing team gets more.",
+    "Group for it.",
   ],
   sections: [
     {
@@ -17,11 +17,11 @@ export const rift: GuideChapter = {
         {
           kind: "facts",
           facts: [
-            { label: "First spawn", value: "Around 11:00 (somewhere between 10 and 12 minutes)" },
-            { label: "Where", value: "On a side-lane bridge" },
+            { label: "First spawn", value: "Around 11:00 (10 to 12 min)" },
+            { label: "Where", value: "A side-lane bridge" },
             { label: "Then", value: "About every 7 minutes" },
-            { label: "Reward", value: "About 1,500 souls at first, growing from minute 13. Split evenly across your team." },
-            { label: "Catch-up", value: "The trailing team gets extra" },
+            { label: "Reward", value: "About 1,500 souls, growing from 13:00, split evenly across your team" },
+            { label: "Catch-up", value: "The [trailing team](souls#comeback) gets extra" },
           ],
         },
       ],
@@ -32,7 +32,7 @@ export const rift: GuideChapter = {
       blocks: [
         {
           kind: "text",
-          body: "The Rift was added in mid-2026 and grew out of a king-of-the-hill test, so expect to hold an area rather than kill something. Exact capture rules may still be changing. Follow the in-game prompt when it appears.",
+          body: "It was added in mid-2026 from a king-of-the-hill test, so expect to hold an area. Rules may still change: follow the in-game prompt.",
         },
       ],
     },
@@ -43,10 +43,10 @@ export const rift: GuideChapter = {
         {
           kind: "wwW",
           card: {
-            who: "The whole team, or most of it. Side laners near that bridge get there first.",
+            who: "Most of the team. Side laners near that bridge arrive first.",
             when: "Push your waves just before it spawns, then group.",
-            why: "Everyone gets an equal share, so even your support gets rich.",
-            skip: "When you'd arrive one at a time into a grouped enemy team.",
+            why: "Equal shares make even your support rich.",
+            skip: "If you'd arrive one at a time into a grouped enemy.",
           },
         },
       ],

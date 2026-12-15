@@ -5,9 +5,9 @@ export const fighting: GuideChapter = {
   title: "Fighting",
   question: "What should I know to win more fights?",
   tldr: [
-    "Heavy melee hits hard but has a wind-up. A well-timed parry stuns the attacker for almost 3 s.",
-    "Bullet resist and spirit resist are separate. Buy the one that matches what's killing you.",
-    "Movement wins fights: dash-jumps, slides and steam vents get you in and out.",
+    "Heavy melee hits hard but telegraphs. A good parry stuns the attacker.",
+    "Buy the resist that matches what kills you: bullet or spirit.",
+    "Dashes, slides and steam vents get you in and out of fights.",
   ],
   sections: [
     {
@@ -19,15 +19,15 @@ export const fighting: GuideChapter = {
           columns: ["How", "Use it for"],
           rows: [
             { label: "Light melee", cells: ["Tap Q. Instant.", "Finishing troopers, quick hits, knocking the Urn loose"] },
-            { label: "Heavy melee", cells: ["Hold Q. 0.55 s wind-up, lunges forward.", "Big damage, plus claiming bridge buffs, crystals, soul bags, Tough Crates and Sinner's jackpots"] },
+            { label: "Heavy melee", cells: ["Hold Q. 0.55 s wind-up, lunges forward.", "Big damage. Claims [bridge buffs](farming#bridge-buffs), crystals, soul bags, Tough Crates, [Sinner's jackpots](sinners#heavy)."] },
           ],
         },
         {
           kind: "points",
           points: [
-            "Melee gets half the benefit of your weapon damage bonuses.",
+            "Melee gets half your weapon damage bonuses.",
             "Meleeing interrupts your reload.",
-            "Hitting someone climbing a ledge or rope slows them heavily for a moment.",
+            "Hitting someone climbing a ledge or rope slows them heavily.",
           ],
         },
       ],
@@ -40,23 +40,20 @@ export const fighting: GuideChapter = {
           kind: "facts",
           facts: [
             { label: "Key", value: "F" },
-            { label: "Window", value: "The first 0.75 s of a 1 s animation" },
-            { label: "Success", value: "Attacker is stunned 2.75 s and takes 25% more damage" },
+            { label: "Window", value: "First 0.75 s of a 1 s animation" },
+            { label: "Success", value: "Attacker stunned 2.75 s, takes 25% more damage" },
             { label: "Miss", value: "4.5 s cooldown" },
             { label: "Works on", value: "Hero melee, troopers, Guardians, melee Haunts. Not Walker Stomp or most abilities." },
           ],
         },
         {
-          kind: "text",
-          body: "**Heavy melee has a visible wind-up, so a player waiting to parry will catch it.**",
-        },
-        {
           kind: "points",
+          id: "bait-parry",
           title: "Baiting a parry",
           points: [
-            "Start close, then hesitate or use a light melee first. A nervous enemy parries early and goes on cooldown.",
-            "Once they've missed, you have 4.5 s to heavy melee freely.",
-            "If someone stands still facing you up close, assume they're holding parry and shoot instead.",
+            "Heavy melee's wind-up is easy to read, so a waiting enemy will parry it.",
+            "Hesitate up close or light melee first. If they parry early, you have 4.5 s to heavy melee freely.",
+            "Someone standing still facing you up close is probably holding parry. Shoot them.",
           ],
         },
       ],
@@ -69,21 +66,19 @@ export const fighting: GuideChapter = {
           kind: "compare",
           columns: ["How", "Cost"],
           rows: [
-            { label: "Dash", cells: ["Shift, on the ground or once per jump in the air", "1 stamina"] },
-            { label: "Dash-jump", cells: ["Jump during the blue window of a dash for a long, fast leap", "2 stamina total"] },
-            { label: "Slide", cells: ["Crouch while moving fast or on a slope or stairs", "Free"] },
-            { label: "Wall jump", cells: ["Jump off a wall in the air", "First is free, then 0.5 each"] },
-            { label: "Mantle", cells: ["Hold jump at a ledge. Crouch while mantling to glide off it.", "Free"] },
-            { label: "Down-dash", cells: ["Double-tap crouch in the air", "0.5 stamina"] },
+            { label: "Dash", cells: ["Shift. Once per jump in the air.", "1 stamina"] },
+            { label: "Dash-jump", cells: ["Jump in the dash's blue window: long, fast leap", "2 stamina"] },
+            { label: "Slide", cells: ["Crouch while moving fast, or on slopes and stairs", "Free"] },
+            { label: "Wall jump", cells: ["Jump off a wall mid-air", "First free, then 0.5"] },
+            { label: "Mantle", cells: ["Hold jump at a ledge. Crouch to glide off it.", "Free"] },
+            { label: "Down-dash", cells: ["Double-tap crouch mid-air", "0.5 stamina"] },
           ],
         },
         {
           kind: "points",
-          title: "Zipline tricks",
           points: [
-            "Riding a zipline refreshes your air jump and air dash.",
-            "Drop off with Ctrl and you keep your speed.",
-            "You start sprinting by yourself after 5 s out of combat. There's no fall damage.",
+            "Riding a [zipline](map#getting-around) refreshes your air jump and dash. Drop off with Ctrl to keep your speed.",
+            "You sprint automatically after 5 s out of combat. No fall damage.",
           ],
         },
       ],
@@ -95,10 +90,9 @@ export const fighting: GuideChapter = {
         {
           kind: "points",
           points: [
-            "Headshots deal 1.65x bullet damage on heroes, troopers, Haunts and Lane Guardians.",
-            "Walkers and Base Guardians take no headshot bonus.",
-            "Deadman Danny, Graves and Paige can't crit. Drifter, Doorman and Vyper get a reduced bonus.",
-            "Bullets lose damage over distance, down to 10% at the end of their falloff range.",
+            "1.65x bullet damage on heroes, troopers, Haunts and Lane Guardians. No bonus on Walkers and Base Guardians.",
+            "[Deadman Danny](hero:deadman-danny), [Graves](hero:graves) and [Paige](hero:paige) can't crit. Drifter, Doorman and Vyper get less.",
+            "Bullets fall off over distance, down to 10% damage.",
           ],
         },
       ],
@@ -119,8 +113,8 @@ export const fighting: GuideChapter = {
           kind: "points",
           points: [
             "Resists stack multiplicatively: 40% plus 20% gives 52%, not 60%.",
-            "Shred lowers an enemy's resist and can push it below zero, so they take extra damage.",
-            "Shred items include Crippling Headshot, Disarming Hex, Weakening Headshot, Hollow Point, Hunter's Aura and Bullet Resist Shredder.",
+            "Shred lowers enemy resist, even below zero.",
+            "Shred items: [Crippling Headshot](item:Crippling Headshot), [Disarming Hex](item:Disarming Hex), Weakening Headshot, Hollow Point, Hunter's Aura, [Bullet Resist Shredder](item:Bullet Resist Shredder).",
           ],
         },
       ],
@@ -130,14 +124,11 @@ export const fighting: GuideChapter = {
       title: "Anti-heal",
       blocks: [
         {
-          kind: "text",
-          body: "Healing reduction cuts how much a target heals. Get it when the enemy has big healers or lifesteal.",
-        },
-        {
           kind: "points",
           points: [
-            "Items: Toxic Bullets, Healbane, Decay, Inhibitor, Spirit Burn, Crippling Headshot.",
-            "Some heroes have it built in, for example Vyper's Lethal Venom and Infernus's upgraded Napalm.",
+            "Cuts enemy healing. Get it against big healers or lifesteal.",
+            "Items: [Toxic Bullets](item:Toxic Bullets), [Healbane](item:Healbane), Decay, [Inhibitor](item:Inhibitor), Spirit Burn, Crippling Headshot.",
+            "Built into some kits, such as Vyper's Lethal Venom and Infernus's upgraded Napalm.",
           ],
         },
       ],
@@ -162,10 +153,10 @@ export const fighting: GuideChapter = {
         {
           kind: "points",
           points: [
-            "Unstoppable makes you immune to stun, silence, sleep and immobilize.",
-            "Cleanse items: Dispel Magic and Divine Barrier. Divine Barrier also removes ultimate debuffs.",
-            "Some abilities cleanse too, such as Haze's Smoke Bomb, Kelvin's Frozen Shelter, Viscous's Cube and Dynamo's Quantum Entanglement at their top upgrade.",
-            "Debuff Reducer only shortens debuffs. It doesn't remove them.",
+            "Unstoppable: immune to stun, silence, sleep and immobilize.",
+            "Cleanse items: [Dispel Magic](item:Dispel Magic), and [Divine Barrier](item:Divine Barrier), which also clears ultimate debuffs.",
+            "Ability cleanses: Haze's Smoke Bomb, Kelvin's Frozen Shelter, Viscous's Cube, Dynamo's Quantum Entanglement at its top upgrade.",
+            "[Debuff Reducer](item:Debuff Reducer) only shortens debuffs.",
           ],
         },
       ],
@@ -176,14 +167,15 @@ export const fighting: GuideChapter = {
       blocks: [
         {
           kind: "text",
-          body: "There are 47 across the map. Standing on one makes you invisible, stops targeted abilities and items from hitting you, and boosts health and stamina regen.",
+          body: "47 across the map. Standing on one makes you invisible, blocks targeted abilities and items, and boosts health and stamina regen.",
         },
+        { kind: "pic", pic: "steam-vent", caption: "Look for the rising steam: anyone standing in it is hidden." },
         {
           kind: "points",
           points: [
-            "Escaping: break line of sight, step onto a vent, recover.",
-            "Ambushing: wait on a vent beside a route the enemy uses.",
-            "Chasing: if an enemy vanishes near a vent, don't waste a targeted ability on them.",
+            "Escape: break line of sight, step on, recover.",
+            "Ambush: wait on one beside an enemy route.",
+            "Chase: if an enemy vanishes near a vent, don't waste a targeted ability.",
           ],
         },
       ],

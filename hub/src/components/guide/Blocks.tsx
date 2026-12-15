@@ -1,15 +1,11 @@
 import type { GuideBlock, Mistake, WhoWhenWhy } from "@/content/types";
 import { Visual } from "./Visual";
+import { Rich } from "@/components/Rich";
+import { PICS } from "@/content/pics";
 
-/** Lets content use **bold** for the one phrase that matters in a line. Nothing else is parsed. */
-export function Rich({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
-  return (
-    <>
-      {parts.map((p, i) => (p.startsWith("**") && p.endsWith("**") ? <strong key={i}>{p.slice(2, -2)}</strong> : p))}
-    </>
-  );
-}
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+export { Rich };
 
 export function WhoWhenWhyCard({ card, title }: { card: WhoWhenWhy; title?: string }) {
   return (
@@ -57,7 +53,25 @@ export function MistakeList({ mistakes }: { mistakes: Mistake[] }) {
 }
 
 export function Block({ block }: { block: GuideBlock }) {
+  const inner = BlockInner({ block });
+  return (
+    <div className={`blk blk-${block.kind}${block.kind === "pic" ? ` pic-${PICS[block.pic].shape}` : ""}`} id={block.id}>
+      {inner}
+    </div>
+  );
+}
+
+function BlockInner({ block }: { block: GuideBlock }) {
   switch (block.kind) {
+    case "pic": {
+      const p = PICS[block.pic];
+      return (
+        <figure className="g-pic">
+          <img src={`${BASE}/pics/${block.pic}.webp`} alt={p.alt} loading="lazy" />
+          <figcaption><Rich text={block.caption} /></figcaption>
+        </figure>
+      );
+    }
     case "text":
       return <p className="g-text"><Rich text={block.body} /></p>;
     case "tip":
@@ -81,7 +95,7 @@ export function Block({ block }: { block: GuideBlock }) {
             {block.facts.map((f) => (
               <div key={f.label}>
                 <dt>{f.label}</dt>
-                <dd className={f.value.length > 28 ? "long" : undefined}>{f.value}</dd>
+                <dd className={f.value.length > 28 ? "long" : undefined}><Rich text={f.value} /></dd>
               </div>
             ))}
           </dl>
@@ -96,7 +110,7 @@ export function Block({ block }: { block: GuideBlock }) {
           <ol>
             {block.steps.map((s) => (
               <li key={s.name}>
-                <strong>{s.name}</strong>
+                <strong><Rich text={s.name} plain /></strong>
                 <span><Rich text={s.detail} /></span>
               </li>
             ))}
@@ -120,7 +134,7 @@ export function Block({ block }: { block: GuideBlock }) {
               <tbody>
                 {block.rows.map((r) => (
                   <tr key={r.label}>
-                    <th scope="row">{r.label}</th>
+                    <th scope="row"><Rich text={r.label} /></th>
                     {r.cells.map((c, i) => (
                       <td key={i}><Rich text={c} /></td>
                     ))}

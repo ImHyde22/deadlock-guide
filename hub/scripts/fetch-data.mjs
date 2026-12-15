@@ -2,6 +2,7 @@
 // and writes trimmed JSON into src/data/. Run: npm run data
 // If a request fails, the previous file is kept, so the site always builds.
 import { mkdir, writeFile } from "node:fs/promises";
+import { baseStats } from "./base-stats.mjs";
 import path from "node:path";
 
 const API = "https://api.deadlock-api.com";
@@ -133,6 +134,7 @@ async function main() {
         background: h.images?.background_image_webp,
         name: h.images?.name_image,
       },
+      stats: baseStats(h, byClass),
       abilities: ["signature1", "signature2", "signature3", "signature4"]
         .map((k, i) => byClass.get(h.items?.[k]) && abilityOf(byClass.get(h.items[k]), i + 1))
         .filter(Boolean),

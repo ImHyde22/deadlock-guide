@@ -23,7 +23,11 @@ import { SubwayLine } from "@/components/SubwayLine";
 import { ItemChip } from "@/components/ItemChip";
 import { MistakeList } from "@/components/guide/Blocks";
 import { Playstyles } from "@/components/hero/Playstyles";
+import { BaseStats } from "@/components/hero/BaseStats";
+import { Rich } from "@/components/Rich";
 import { remDiagrams } from "@/components/diagrams/rem";
+import { DiagramView } from "@/components/diagrams/engine";
+import { heroDiagrams } from "@/content/diagrams";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -60,11 +64,11 @@ function AbilityVisual({ hero, ability }: { hero: Hero; ability: Ability }) {
     );
   }
   const Diagram = DIAGRAMS[hero.slug]?.[ability.slot];
-  if (Diagram) {
+  const spec = heroDiagrams[hero.slug]?.[ability.slot];
+  if (Diagram || spec) {
     return (
       <figure className="ability-visual" style={{ margin: 0 }}>
-        <Diagram />
-        <figcaption>Diagram, top-down view. In-game clip coming.</figcaption>
+        {Diagram ? <Diagram /> : <DiagramView d={spec} />}
       </figure>
     );
   }
@@ -206,7 +210,7 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
           {guide && (
             <ul className="tldr">
               {guide.tldr.map((t) => (
-                <li key={t}>{t}</li>
+                <li key={t}><Rich text={t} /></li>
               ))}
             </ul>
           )}
@@ -243,7 +247,25 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
         </div>
       </section>
 
-      <section className="section wrap">
+      <nav className="hero-jump wrap" aria-label="On this page">
+        {[
+          ["plan", "Game plan"],
+          ["stats", "Stats"],
+          ["abilities", "Abilities"],
+          ["builds", "Builds"],
+          data?.skills ? ["ability-order", "Ability order"] : null,
+          data?.published.length ? ["proven", "Proven builds"] : null,
+          counters[hero.id] ? ["matchups", "Matchups"] : null,
+          guide?.farming?.length ? ["farming", "Farming"] : null,
+          guide ? ["mistakes", "Mistakes"] : null,
+        ]
+          .filter((x): x is string[] => !!x)
+          .map(([id, name]) => (
+            <a key={id} href={`#${id}`}>{name}</a>
+          ))}
+      </nav>
+
+      <section className="section wrap" id="plan">
         <h2>Your match, stop by stop</h2>
         <p className="section-intro">Where to be and what you&apos;re trying to do at each stage. Pick a stop.</p>
         <SubwayLine
@@ -262,23 +284,23 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
                     <>
                       <div>
                         <h3>Where to be</h3>
-                        <p className="big">{g.where}</p>
+                        <p className="big"><Rich text={g.where} /></p>
                       </div>
                       <div>
                         <h3>Your goal</h3>
-                        <p className="big">{g.goal}</p>
+                        <p className="big"><Rich text={g.goal} /></p>
                       </div>
                       <div className="phase-do">
                         <h3>What to do</h3>
                         <ul>
                           {g.do.map((d) => (
-                            <li key={d}>{d}</li>
+                            <li key={d}><Rich text={d} /></li>
                           ))}
                         </ul>
                       </div>
                       <div className="phase-do">
                         <h3>Power spike</h3>
-                        <p className="spike">{g.spike}</p>
+                        <p className="spike"><Rich text={g.spike} plain /></p>
                       </div>
                     </>
                   ) : (
@@ -291,7 +313,15 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
         />
       </section>
 
-      <section className="section wrap">
+      {hero.stats && (
+        <section className="section wrap" id="stats">
+          <h2>Base stats</h2>
+          <p className="section-intro">Level 1, before items. Bars compare {hero.name} with every other hero.</p>
+          <BaseStats hero={hero} />
+        </section>
+      )}
+
+      <section className="section wrap" id="abilities">
         <h2>Abilities</h2>
         <p className="section-intro">What each one does, and how to actually use it.</p>
         <div className="abilities">
@@ -309,7 +339,7 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
                 {guide?.abilities[a.slot] && (
                   <ul className="how">
                     {guide.abilities[a.slot].map((t) => (
-                      <li key={t}>{t}</li>
+                      <li key={t}><Rich text={t} /></li>
                     ))}
                   </ul>
                 )}
@@ -357,7 +387,7 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
       </section>
 
       {data?.skills && (
-        <section className="section wrap">
+        <section className="section wrap" id="ability-order">
           <h2>Ability order</h2>
           {data.skills.maxFirst?.length ? (
             <>
@@ -390,7 +420,7 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
       )}
 
       {data?.published.length ? (
-        <section className="section wrap">
+        <section className="section wrap" id="proven">
           <h2>Proven builds to import</h2>
           <p className="section-intro">
             Builds from the in-game browser that high-rank players actually used, ranked by results. In the shop, open
@@ -405,7 +435,7 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
       ) : null}
 
       {counters[hero.id] && (
-        <section className="section wrap">
+        <section className="section wrap" id="matchups">
           <h2>Matchups</h2>
           <p className="section-intro">{hero.name}&apos;s win rate against each enemy hero in high-rank games.</p>
           <Matchups hero={hero} />
@@ -425,7 +455,7 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
                         <p key={m.hero} className="matchup-note">
                           {e && <img src={e.images.small} alt="" />}
                           <span>
-                            <strong>{m.hero}:</strong> {m.why}
+                            <strong>{m.hero}:</strong> <Rich text={m.why} />
                           </span>
                         </p>
                       );
@@ -438,11 +468,11 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
       )}
 
       {guide?.farming?.length ? (
-        <section className="section wrap">
+        <section className="section wrap" id="farming">
           <h2>Farming as {hero.name}</h2>
           <ul className="how farming-list">
             {guide.farming.map((f) => (
-              <li key={f}>{f}</li>
+              <li key={f}><Rich text={f} /></li>
             ))}
           </ul>
           <p className="stat-note">
@@ -452,7 +482,7 @@ export default async function HeroPage({ params }: PageProps<"/heroes/[slug]">) 
       ) : null}
 
       {guide && (
-        <section className="section wrap">
+        <section className="section wrap" id="mistakes">
           <h2>Common mistakes</h2>
           <MistakeList mistakes={guide.mistakes} />
         </section>

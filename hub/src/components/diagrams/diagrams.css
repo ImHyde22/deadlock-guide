@@ -95,3 +95,15 @@
 @keyframes np-chan { 0%, 5% { opacity: 0; } 10%, 48% { opacity: 1; } 55%, 100% { opacity: 0; } }
 
 .ta-you { opacity: 0.8; }
+
+/* Shared by the spec engine (engine.tsx). */
+.dg-svg {
+  --dg-you: var(--hero, var(--brass));
+  --dg-ally: var(--soul);
+  --dg-enemy: #e0685a;
+  --dg-neutral: #8d9693;
+  --dg-cold: #7cc6f2;
+  --dg-fire: #ff7a3d;
+  --dg-dark: #a395d6;
+}
+.dg-tag { font: 800 13px var(--font-b); paint-order: stroke; stroke: var(--ink); stroke-width: 3px; }

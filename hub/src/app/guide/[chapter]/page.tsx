@@ -37,6 +37,16 @@ export default async function ChapterPage({ params }: PageProps<"/guide/[chapter
             </li>
           ))}
         </ol>
+        <ul className="colour-key" aria-label="Colour key">
+          <h2>Colour key</h2>
+          <li><span className="t t-soul">Souls</span></li>
+          <li><span className="t t-weapon">Weapon</span>, <span className="t t-spirit">spirit</span>, <span className="t t-vit">health</span></li>
+          <li><span className="t t-obj">Objectives</span> and bosses</li>
+          <li><span className="t t-farm">Farming</span> spots</li>
+          <li><span className="t t-move">Movement</span>: ziplines, pads</li>
+          <li>Lanes: <span className="t t-lane-york">York</span>, <span className="t t-lane-broadway">Broadway</span>, <span className="t t-lane-greenwich">Greenwich</span></li>
+          <li><span className="in-link">Underlined</span>: a link</li>
+        </ul>
       </nav>
 
       <article className="guide-article">
@@ -66,9 +76,11 @@ export default async function ChapterPage({ params }: PageProps<"/guide/[chapter
         {c.sections.map((s) => (
           <section key={s.id} id={s.id} className="chapter-section">
             <h2>{s.title}</h2>
-            {s.blocks.map((b, i) => (
-              <Block key={i} block={b} />
-            ))}
+            <div className="blocks">
+              {s.blocks.map((b, i) => (
+                <Block key={i} block={b} />
+              ))}
+            </div>
           </section>
         ))}
 

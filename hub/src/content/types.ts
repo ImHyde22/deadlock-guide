@@ -1,5 +1,6 @@
 // Shapes for all hand-written content. Live numbers (stats, items, builds) come from src/data;
 // these files hold the advice. Keep sentences short: one idea per line, readable mid-match.
+import type { PicKey } from "./pics";
 
 export type PhaseKey = "laning" | "mid" | "late";
 
@@ -41,7 +42,11 @@ export type WhoWhenWhy = {
 
 export type Fact = { label: string; value: string };
 
-export type GuideBlock =
+/** Optional `id` on any block makes it a link target: [text](chapter#id). */
+type Anchor = { id?: string };
+
+export type GuideBlock = Anchor &
+  (
   | { kind: "text"; body: string }
   | { kind: "points"; title?: string; points: string[] }
   | { kind: "facts"; title?: string; facts: Fact[] }
@@ -49,7 +54,10 @@ export type GuideBlock =
   | { kind: "steps"; title?: string; steps: { name: string; detail: string }[] }
   | { kind: "visual"; visual: VisualKey; caption: string }
   | { kind: "tip"; body: string }
-  | { kind: "compare"; title?: string; columns: string[]; rows: { label: string; cells: string[] }[] };
+  | { kind: "compare"; title?: string; columns: string[]; rows: { label: string; cells: string[] }[] }
+  /** A picture of the thing being explained. Keep the caption to one short line. */
+  | { kind: "pic"; pic: PicKey; caption: string }
+  );
 
 export type GuideSection = { id: string; title: string; blocks: GuideBlock[] };
 

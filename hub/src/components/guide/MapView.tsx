@@ -25,11 +25,11 @@ const LAYER_INFO: Record<MapLayer, { name: string; color: string }> = {
   shops: { name: "Shops", color: "#ece3cf" },
   objectives: { name: "Guardians and bases", color: "#d76a5a" },
   midboss: { name: "Mid-Boss", color: "#e2b04a" },
-  urn: { name: "Soul Urn sites", color: "#8fe8dc" },
-  camps: { name: "Haunt camps", color: "#b88af0" },
+  urn: { name: "Soul Urn sites", color: "#f0876d" },
+  camps: { name: "Haunt camps", color: "#f0cf6a" },
   boxes: { name: "Crates", color: "#c48a4a" },
-  statues: { name: "Buff Containers", color: "#f0d36a" },
-  sinners: { name: "Sinner's Sacrifice", color: "#ff7ab6" },
+  statues: { name: "Buff Containers", color: "#e8a23a" },
+  sinners: { name: "Sinner's Sacrifice", color: "#f0cf6a" },
   route: { name: "Example box route", color: "#8fe8dc" },
   movement: { name: "Teleporters and jump pads", color: "#9fc6ff" },
 };
@@ -104,20 +104,20 @@ export function MapView({ layers, focus }: { layers: MapLayer[]; focus?: string 
           {has("boxes") && (
             <>
               {map.crates.map((p, i) => <rect key={`c${i}`} x={xy(p)[0] - 3} y={xy(p)[1] - 3} width="6" height="6" fill="#c48a4a" />)}
-              {map.toughCrates.map((p, i) => <rect key={`tc${i}`} x={xy(p)[0] - 5} y={xy(p)[1] - 5} width="10" height="10" fill="#ece3cf" stroke="#0d1d1b" strokeWidth="1.5" />)}
+              {map.toughCrates.map((p, i) => <rect key={`tc${i}`} x={xy(p)[0] - 5} y={xy(p)[1] - 5} width="10" height="10" fill="#ece3cf" stroke="#0e1011" strokeWidth="1.5" />)}
             </>
           )}
-          {has("statues") && map.buffContainers.map((p, i) => <circle key={`b${i}`} cx={xy(p)[0]} cy={xy(p)[1]} r="5" fill="#f0d36a" stroke="#0d1d1b" strokeWidth="1.5" />)}
+          {has("statues") && map.buffContainers.map((p, i) => <circle key={`b${i}`} cx={xy(p)[0]} cy={xy(p)[1]} r="5" fill="#e8a23a" stroke="#0e1011" strokeWidth="1.5" />)}
           {has("camps") &&
             camps.map((c) => (
               <g key={c.name}>
-                <circle cx={xy(c.at)[0]} cy={xy(c.at)[1]} r={tierR[c.kind] ?? 8} fill="#b88af0" fillOpacity="0.35" stroke="#b88af0" strokeWidth="3" />
-                {c.kind === "strong" && <circle cx={xy(c.at)[0]} cy={xy(c.at)[1]} r="4" fill="#b88af0" />}
+                <circle cx={xy(c.at)[0]} cy={xy(c.at)[1]} r={tierR[c.kind] ?? 8} fill="#f0cf6a" fillOpacity="0.35" stroke="#f0cf6a" strokeWidth="3" />
+                {c.kind === "strong" && <circle cx={xy(c.at)[0]} cy={xy(c.at)[1]} r="4" fill="#f0cf6a" />}
               </g>
             ))}
           {has("sinners") &&
             vaults.map((c) => (
-              <path key={c.name} d={`M${xy(c.at)[0]} ${xy(c.at)[1] - 11} l11 11 l-11 11 l-11 -11z`} fill="#ff7ab6" stroke="#0d1d1b" strokeWidth="2" />
+              <path key={c.name} d={`M${xy(c.at)[0]} ${xy(c.at)[1] - 11} l11 11 l-11 11 l-11 -11z`} fill="#f0cf6a" stroke="#0e1011" strokeWidth="2" />
             ))}
           {has("route") && ROUTE.length > 0 && (
             <polyline points={ROUTE.map((p) => xy(p).join(",")).join(" ")} fill="none" stroke="#8fe8dc" strokeWidth="4" strokeDasharray="10 8" className="mv-route" />
@@ -127,7 +127,7 @@ export function MapView({ layers, focus }: { layers: MapLayer[]; focus?: string 
           )}
           {has("route") && ROUTE.slice(1, -1).map((p, i) => (
             <g key={`r${i}`}>
-              <circle cx={xy(p)[0]} cy={xy(p)[1]} r="11" fill="#0d1d1b" stroke="#8fe8dc" strokeWidth="2.5" />
+              <circle cx={xy(p)[0]} cy={xy(p)[1]} r="11" fill="#0e1011" stroke="#8fe8dc" strokeWidth="2.5" />
               <text x={xy(p)[0]} y={xy(p)[1] + 5} textAnchor="middle" className="mv-step">{i + 1}</text>
             </g>
           ))}
@@ -135,7 +135,7 @@ export function MapView({ layers, focus }: { layers: MapLayer[]; focus?: string 
             <>
               {map.urnPads.map((p, i) => (
                 <g key={`p${i}`}>
-                  <circle cx={xy(p)[0]} cy={xy(p)[1]} r="17" fill="#8fe8dc" fillOpacity="0.25" stroke="#8fe8dc" strokeWidth="4" />
+                  <circle cx={xy(p)[0]} cy={xy(p)[1]} r="17" fill="#f0876d" fillOpacity="0.25" stroke="#f0876d" strokeWidth="4" />
                   <text x={xy(p)[0]} y={xy(p)[1] - 26} textAnchor="middle" className="mv-label">Urn site</text>
                 </g>
               ))}
@@ -144,14 +144,14 @@ export function MapView({ layers, focus }: { layers: MapLayer[]; focus?: string 
           {has("shops") &&
             map.shops.map((s, i) => (
               <g key={`s${i}`}>
-                <rect x={xy(s.at)[0] - 9} y={xy(s.at)[1] - 9} width="18" height="18" rx="3" fill={s.kind === "secret" ? "#ece3cf" : "#0d1d1b"} stroke="#ece3cf" strokeWidth="3" />
+                <rect x={xy(s.at)[0] - 9} y={xy(s.at)[1] - 9} width="18" height="18" rx="3" fill={s.kind === "secret" ? "#ece3cf" : "#0e1011"} stroke="#ece3cf" strokeWidth="3" />
                 {s.kind === "secret" && <text x={xy(s.at)[0]} y={xy(s.at)[1] + 30} textAnchor="middle" className="mv-label">Secret shop</text>}
               </g>
             ))}
           {has("objectives") && (
             <>
               {guardians.map((g, i) => (
-                <path key={`g${i}`} d={`M${xy(g.at)[0] + 16} ${xy(g.at)[1] - 12} l10 -10 l10 10 l-10 10z`} fill={g.team === 0 ? "#e7b659" : "#5b79e6"} stroke="#0d1d1b" strokeWidth="2" />
+                <path key={`g${i}`} d={`M${xy(g.at)[0] + 16} ${xy(g.at)[1] - 12} l10 -10 l10 10 l-10 10z`} fill={g.team === 0 ? "#e7b659" : "#5b79e6"} stroke="#0e1011" strokeWidth="2" />
               ))}
               {bases.map((b) => (
                 <g key={b.team}>

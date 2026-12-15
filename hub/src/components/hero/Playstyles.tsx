@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Rich } from "@/components/Rich";
 import type { Hero, DataStyle, HeroPlaystyles } from "@/lib/data";
 import { getItem, itemByName, itemSlug, pct, mmss } from "@/lib/data";
 import type { Playstyle, PhaseKey } from "@/content/types";
@@ -42,7 +43,7 @@ function ItemNoteCard({ name, why, data }: { name: string; why: string; data?: {
         <p className="path-name">
           {item.name} <span className="path-cost">{item.cost.toLocaleString("en-US")}</span>
         </p>
-        <p className="path-why">{why}</p>
+        <p className="path-why"><Rich text={why} /></p>
         {data && (
           <p className="path-data">
             {Math.round(data.pick * 100)}% of these players buy it, around {mmss(data.buyAt)}
@@ -91,7 +92,7 @@ function StylePanel({
     style.skillOrder && (!consensus || style.skillOrder[0]?.toLowerCase() !== consensus[0]?.toLowerCase());
   return (
     <div className="style-panel">
-      <p className="style-idea">{style.idea}</p>
+      <p className="style-idea"><Rich text={style.idea} plain /></p>
       {data ? (
         <div className="style-proof">
           <div className="proof-num">
@@ -112,7 +113,7 @@ function StylePanel({
           <h3>Why it works</h3>
           <ul>
             {style.why.map((w) => (
-              <li key={w}>{w}</li>
+              <li key={w}><Rich text={w} /></li>
             ))}
           </ul>
         </div>
@@ -120,7 +121,7 @@ function StylePanel({
           <h3>How to play it</h3>
           <ul>
             {style.howToPlay.map((w) => (
-              <li key={w}>{w}</li>
+              <li key={w}><Rich text={w} /></li>
             ))}
           </ul>
         </div>
@@ -176,7 +177,7 @@ function StylePanel({
           <h3>Weak against</h3>
           <ul>
             {style.weakAgainst.map((w) => (
-              <li key={w}>{w}</li>
+              <li key={w}><Rich text={w} /></li>
             ))}
           </ul>
         </div>

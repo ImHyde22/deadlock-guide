@@ -5,9 +5,9 @@ export const map: GuideChapter = {
   title: "The map",
   question: "Where is everything, and how do I get around fast?",
   tldr: [
-    "Three lanes: York (yellow), Broadway (blue, the middle) and Greenwich (green). Your base is always at the bottom of the minimap.",
-    "Between the lanes are four districts full of camps, boxes and Sinner's Sacrifices.",
-    "Ziplines, teleporters and jump pads move you far faster than running.",
+    "Three lanes, four jungle districts between them, your base always at the bottom of the minimap.",
+    "Ziplines, teleporters and jump pads beat running everywhere.",
+    "Secret shops serve both teams and stay open all match.",
   ],
   sections: [
     {
@@ -17,7 +17,7 @@ export const map: GuideChapter = {
         {
           kind: "visual",
           visual: "map-overview",
-          caption: "Find the three coloured lanes first, then the four districts between them and the two teleporter pairs.",
+          caption: "Lanes first, then the four districts and two teleporter pairs.",
         },
         {
           kind: "facts",
@@ -30,7 +30,7 @@ export const map: GuideChapter = {
         },
         {
           kind: "text",
-          body: "The map is mirrored in spirit but not exactly. Both sides have similar routes and farm.",
+          body: "Both sides have similar routes and farm, but it's not an exact mirror.",
         },
       ],
     },
@@ -41,20 +41,21 @@ export const map: GuideChapter = {
         {
           kind: "facts",
           facts: [
-            { label: "The Hidden King", value: "Base: Hidden King's Court, an orange run-down factory. Sees York on the left, Greenwich on the right." },
-            { label: "The Archmother", value: "Base: The Guided Hand, a blue museum. Sees Greenwich on the left, York on the right." },
+            { label: "The Hidden King", value: "Hidden King's Court, an orange run-down factory. York on its left." },
+            { label: "The Archmother", value: "The Guided Hand, a blue museum. Greenwich on its left." },
           ],
         },
         {
           kind: "points",
           title: "Your spawn room",
           points: [
-            "Heals you for 6% of max health plus 60 health every second.",
-            "Has a shop that covers the whole room.",
-            "Has a Soul Well that drips small soul orbs from around 2:30–3:00.",
+            "Heals 6% of max health plus 60 health per second.",
+            "A shop covers the whole room.",
+            "A Soul Well drips small [soul orbs](souls#sources) from around 2:30–3:00.",
             "Four turrets shoot any enemy who walks in.",
           ],
         },
+        { kind: "pic", pic: "base", caption: "Your base: spawn, heal and shop in safety." },
       ],
     },
     {
@@ -66,14 +67,12 @@ export const map: GuideChapter = {
           columns: ["Where", "Who can use it"],
           rows: [
             { label: "Base shop (2)", cells: ["Your spawn room", "Your team"] },
-            { label: "Lane shop (6)", cells: ["Next to each Lane Guardian", "That team only. Closes for good when its Guardian dies."] },
-            { label: "Secret shop (2)", cells: ["Underground, between Broadway and each side lane. Look for stairs or an open manhole.", "Both teams"] },
+            { label: "Lane shop (6)", cells: ["Next to each Lane Guardian", "That team only, until its [Guardian](objectives#guardian) dies"] },
+            { label: "Secret shop (2)", cells: ["Underground between Broadway and each side lane, down stairs or an open manhole", "Both teams"] },
           ],
         },
-        {
-          kind: "text",
-          body: "Stand inside the yellow rectangle to buy. Once your lane shops close, the secret shops are your closest buy point away from base.",
-        },
+        { kind: "pic", pic: "shop", caption: "Stand inside the yellow rectangle to buy." },
+        { kind: "pic", pic: "secret-shop", caption: "The secret shop: your nearest buy point once lane shops close." },
       ],
     },
     {
@@ -82,28 +81,35 @@ export const map: GuideChapter = {
       blocks: [
         {
           kind: "facts",
+          id: "ziplines",
           title: "Ziplines",
           facts: [
-            { label: "Route", value: "One per lane, base to base, coloured like the lane" },
+            { label: "Route", value: "One per lane, base to base" },
             { label: "Reach", value: "Only as far as your troopers have pushed" },
             { label: "Boost (F)", value: "+80% speed for 32 s. Unlocks at 6:00, 6 min cooldown." },
           ],
         },
+        { kind: "pic", pic: "zipline", caption: "Each lane's zipline is coloured like the lane." },
         {
           kind: "text",
-          body: "**Getting hit by an enemy hero in your first 3 s on a zipline knocks you off.** You take 15% of your max health and are stunned for 2.5 s when you land. After 3 s you're immune (blue glow). Damage over time doesn't knock you off.",
+          body: "**Any enemy hero hit in your first 3 s on a zipline knocks you off**: 15% max health and a 2.5 s stun on landing. After that you glow blue and are immune. Damage over time doesn't count.",
         },
         {
           kind: "points",
+          id: "shortcuts",
           title: "Shortcuts",
           points: [
-            "Teleporters: 4, in 2 linked pairs next to the secret shops. Fastest way across the map. Enemies chasing you can follow.",
-            "Jump pads (air vents): 17. Fling you sideways, often faster than a zipline for short rotations.",
-            "Ropes: 17. Take you straight up to rooftops.",
-            "Tunnel vents: only Rat King, Rem, Calico and Mo & Krill can use them, through abilities.",
-            "Steam vents: 47. Hide you and speed up regen. How to use them is in Fighting.",
+            "Teleporters: 2 linked pairs by the secret shops. Fastest way across the map; chasers can follow.",
+            "Jump pads: 17. Often beat a zipline for short rotations.",
+            "Ropes: 17, straight up to rooftops.",
+            "Tunnel vents: only Rat King, Rem, Calico and Mo & Krill, through abilities.",
+            "Steam vents: 47. Hide you and speed up regen. How to use them is in [fighting](fighting#steam-vents).",
           ],
         },
+        { kind: "pic", pic: "teleporter", caption: "Step in, come out at its linked pair." },
+        { kind: "pic", pic: "jump-pad", caption: "A jump pad (air vent) flings you sideways." },
+        { kind: "pic", pic: "rope", caption: "Ropes hang from rooftops." },
+        { kind: "pic", pic: "vent", caption: "A tunnel vent, for a few heroes only." },
       ],
     },
     {
@@ -112,14 +118,14 @@ export const map: GuideChapter = {
       blocks: [
         {
           kind: "text",
-          body: "The districts are the jungle: no troopers, no Guardians, just camps, boxes and Sinner's Sacrifices.",
+          body: "The districts are the jungle: no troopers or Guardians, just [camps](farming#camps), boxes and Sinner's Sacrifices.",
         },
         {
           kind: "compare",
           columns: ["Side", "What's there"],
           rows: [
-            { label: "Haunted Lot", cells: ["Hidden King, left", "A garage with two Sinner's Sacrifices, a basketball court camp, a Barrel Mimic camp"] },
-            { label: "Chinatown", cells: ["Hidden King, right", "The Bell Tower: three Sinner's Sacrifices on top, reached by one central rope. Ringing the bell is heard map-wide."] },
+            { label: "Haunted Lot", cells: ["Hidden King, left", "A garage with two Sinner's Sacrifices; basketball court and Barrel Mimic camps"] },
+            { label: "Chinatown", cells: ["Hidden King, right", "The [Bell Tower](sinners#bell-tower): three Sinner's Sacrifices on top, one rope up. The bell is heard map-wide."] },
             { label: "Theater District", cells: ["Archmother side", "Stage Hand camps, breakables, a Medium camp in a tunnel below"] },
             { label: "Plaza District", cells: ["Archmother side", "The Sunken Plaza: two Sinner's Sacrifice sites, two camps, and purple fog that blocks sight and sound and drains stamina"] },
           ],
@@ -128,9 +134,9 @@ export const map: GuideChapter = {
           kind: "points",
           title: "Also worth knowing",
           points: [
-            "The Mid-Boss lives in a sewer pit under Times Square, on Broadway.",
-            "Two sky bridges near the Urn spots hold the bridge buffs.",
-            "Juke rooms are dead-end rooms with a shadowy figure in the doorway, good for losing a chaser.",
+            "The [Mid-Boss](midboss#where) lives in a sewer pit under Times Square, on Broadway.",
+            "Two sky bridges near the Urn spots hold the [bridge buffs](farming#bridge-buffs).",
+            "Juke rooms (dead ends with a shadowy figure in the doorway) help lose a chaser.",
           ],
         },
       ],
@@ -141,11 +147,7 @@ export const map: GuideChapter = {
       blocks: [
         {
           kind: "text",
-          body: "About 36 floating heals sit in high places. They appear at 2:30 and come back 2 minutes after someone takes one.",
-        },
-        {
-          kind: "tip",
-          body: "Learn the two or three snacks near your lane. Grabbing one can save a trip to base during laning.",
+          body: "About 36 floating heals sit up high, from 2:30, returning 2 minutes after use. **Learn the few near your lane**; one can save a trip to base.",
         },
       ],
     },
