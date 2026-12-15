@@ -1,0 +1,688 @@
+[
+ {
+  "id": 1070614,
+  "name": "Spirit apollo kaplooey",
+  "language": 0,
+  "updated": 1797299436,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game (core build)",
+    "optional": false,
+    "items": [
+     1439347412,
+     1998374645,
+     968099481,
+     7409189
+    ]
+   },
+   {
+    "name": "Mid Game (Core build)",
+    "optional": false,
+    "items": [
+     395944548,
+     2121044373,
+     2947183272,
+     380806748,
+     3261353684
+    ]
+   },
+   {
+    "name": "Late Game (core build)",
+    "optional": false,
+    "items": [
+     3005970438,
+     343572757,
+     2142980412,
+     2519598785,
+     3577481646,
+     915014646,
+     3361811174,
+     3028234315
+    ]
+   },
+   {
+    "name": "Counter picks (Buy Spirit Or Bullet resist always)",
+    "optional": false,
+    "items": [
+     2163598980,
+     3140772621,
+     1250307611,
+     3731635960,
+     1414025773,
+     2922054143,
+     2061878743,
+     2603935618,
+     3270001687,
+     1955841979,
+     3357231760
+    ]
+   },
+   {
+    "name": "EARLY BUYS (Annotated)",
+    "optional": false,
+    "items": [
+     1219329868,
+     2081037738,
+     3399065363,
+     2447176615,
+     3970837787,
+     1976391348
+    ]
+   },
+   {
+    "name": "SCAMS DONT BUY",
+    "optional": false,
+    "items": [
+     754480263,
+     1193964439,
+     3633614685,
+     3585132399,
+     876563814,
+     1797283378
+    ]
+   },
+   {
+    "name": "Amazing apollo items, replacements annotated",
+    "optional": false,
+    "items": [
+     3812615317,
+     2417568017,
+     811521119,
+     710436191
+    ]
+   }
+  ]
+ },
+ {
+  "id": 730841,
+  "name": "Cac2510 Apollo",
+  "language": 0,
+  "updated": 1797295103,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game/ Laning",
+    "optional": false,
+    "items": [
+     968099481,
+     7409189,
+     754480263,
+     1976391348,
+     1998374645,
+     876563814,
+     3970837787,
+     2603935618,
+     3812615317,
+     2519598785,
+     1193964439,
+     3270001687
+    ]
+   },
+   {
+    "name": "alternative 4.8k spike for green",
+    "optional": false,
+    "items": [
+     2059712766,
+     1414025773,
+     3633614685
+    ]
+   },
+   {
+    "name": "IF YOU WANT GUN SPIKE",
+    "optional": true,
+    "items": [
+     1144549437,
+     989206714
+    ]
+   },
+   {
+    "name": "Other Possible buys",
+    "optional": true,
+    "items": [
+     2081037738,
+     2533252781,
+     2121044373
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     343572757,
+     380806748,
+     3261353684,
+     395944548,
+     3028234315,
+     3005970438,
+     2417568017,
+     915014646,
+     3577481646
+    ]
+   },
+   {
+    "name": "USEFUL Greens",
+    "optional": true,
+    "items": [
+     4204808176,
+     1047818222,
+     3731635960,
+     3140772621,
+     2163598980,
+     3491236900,
+     3357231760,
+     1955841979
+    ]
+   }
+  ]
+ },
+ {
+  "id": 756865,
+  "name": "#1 Spirit Apollo ziitex. 12/14",
+  "language": 0,
+  "updated": 1797289384,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     1998374645,
+     968099481,
+     1976391348,
+     754480263,
+     7409189,
+     3970837787,
+     876563814,
+     2603935618,
+     3812615317
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     4204808176,
+     2829638276,
+     1644605047
+    ]
+   },
+   {
+    "name": "Mid Game and Late Game",
+    "optional": false,
+    "items": [
+     3270001687,
+     3731635960,
+     2121044373,
+     2519598785,
+     343572757,
+     2533252781
+    ]
+   },
+   {
+    "name": "buy b4 25k",
+    "optional": true,
+    "items": [
+     3028234315,
+     3491236900,
+     1955841979
+    ]
+   },
+   {
+    "name": "not always needed but good",
+    "optional": true,
+    "items": [
+     1047818222,
+     1813726886
+    ]
+   },
+   {
+    "name": "Late upgrades/options",
+    "optional": true,
+    "items": [
+     3577481646,
+     2417568017,
+     915014646,
+     951866250,
+     2142980412,
+     1193964439,
+     3005970438,
+     3357231760,
+     1797283378,
+     3361811174
+    ]
+   },
+   {
+    "name": "possible buys/slop",
+    "optional": true,
+    "items": [
+     2922054143,
+     2081037738,
+     380806748,
+     3261353684,
+     2061878743,
+     619484391,
+     1254091416,
+     2617435668,
+     3074274290,
+     1235347618,
+     1414025773,
+     2163598980,
+     1378931225,
+     1250307611,
+     2820116164,
+     1662311306,
+     2800629741
+    ]
+   }
+  ]
+ },
+ {
+  "id": 997379,
+  "name": "ziitex gun apollo test",
+  "language": 0,
+  "updated": 1797289312,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1342610602,
+     1009965641,
+     2064029594,
+     3647584222,
+     1235347618,
+     3970837787,
+     2603935618,
+     1976391348,
+     84321454,
+     2971868509,
+     3812615317,
+     3696726732,
+     2739107182,
+     2717651715,
+     2221211450,
+     1055679805
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     4204808176,
+     2829638276,
+     3731635960,
+     2163598980
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": true,
+    "items": [
+     1414025773,
+     3270001687,
+     3261353684,
+     3028234315,
+     3491236900,
+     1047818222,
+     1955841979,
+     1371725689,
+     2037039379,
+     3884003354,
+     673001892,
+     1282141666,
+     2142980412,
+     3357231760,
+     1250307611,
+     3361811174
+    ]
+   },
+   {
+    "name": "gun options",
+    "optional": true,
+    "items": [
+     1770441818,
+     1414319208,
+     2095565695,
+     2481177645
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070123,
+  "name": "Best Itani Lo Sahn",
+  "language": 0,
+  "updated": 1797285740,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game L R",
+    "optional": false,
+    "items": [
+     1998374645,
+     968099481,
+     3399065363,
+     7409189,
+     3074274290,
+     754480263,
+     3970837787
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": true,
+    "items": [
+     2829638276,
+     1439347412
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     876563814,
+     380806748,
+     4139877411,
+     3261353684,
+     334300056,
+     2121044373
+    ]
+   },
+   {
+    "name": "Post Lane Utility",
+    "optional": true,
+    "items": [
+     3731635960,
+     805079544,
+     112198670,
+     1644605047,
+     1047818222
+    ]
+   },
+   {
+    "name": "Late Game - Boundless>Spirit Burn",
+    "optional": false,
+    "items": [
+     2519598785,
+     343572757,
+     2081037738,
+     1193964439,
+     395944548,
+     3005970438,
+     3577481646
+    ]
+   },
+   {
+    "name": "Buy when needed",
+    "optional": true,
+    "items": [
+     2947183272,
+     3028234315,
+     1955841979,
+     3357231760,
+     915014646,
+     951866250,
+     3491236900,
+     3140772621,
+     2820116164,
+     2603935618
+    ]
+   }
+  ]
+ },
+ {
+  "id": 722352,
+  "name": "HYBRID DUELIST APOLLO - deadlocked.gg",
+  "language": 0,
+  "updated": 1797276535,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     1437614329,
+     465043967,
+     1342610602,
+     1998374645,
+     26002154,
+     754480263
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     2603935618,
+     4204808176,
+     2829638276,
+     1009965641,
+     1672893796,
+     4139877411
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     3190916303,
+     1252627263,
+     2566692615,
+     2095565695,
+     2481177645,
+     380806748
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     3731635960,
+     2163598980,
+     1047818222,
+     3270001687,
+     1414025773,
+     3140772621,
+     334300056,
+     1414319208
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     2121044373,
+     3261353684,
+     1193964439,
+     2519598785,
+     800008313
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     1955841979,
+     3491236900,
+     3357231760,
+     2533252781,
+     343572757,
+     915014646,
+     2407781327,
+     3028234315
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069601,
+  "name": "Apollo-Camino",
+  "language": 0,
+  "updated": 1797272368,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     968099481,
+     754480263,
+     1439347412,
+     1998374645,
+     7409189,
+     2947183272,
+     876563814,
+     3970837787
+    ]
+   },
+   {
+    "name": "Early Game (Healbane for the green spike is actually good)",
+    "optional": true,
+    "items": [
+     1009965641,
+     2829638276,
+     26002154,
+     2603935618
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     380806748,
+     2081037738,
+     2121044373,
+     395944548
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     3140772621,
+     2163598980,
+     334300056
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     3261353684,
+     1193964439,
+     2519598785,
+     3005970438,
+     343572757,
+     3577481646
+    ]
+   },
+   {
+    "name": "Late Game- situational",
+    "optional": true,
+    "items": [
+     915014646,
+     2533252781,
+     1955841979,
+     3028234315,
+     3812615317,
+     1976391348,
+     951866250,
+     3491236900,
+     865846625,
+     1797283378
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069603,
+  "name": "Furioso-Replica",
+  "language": 0,
+  "updated": 1797271929,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game L R",
+    "optional": false,
+    "items": [
+     1998374645,
+     968099481,
+     7409189,
+     2566692615,
+     3074274290,
+     1439347412,
+     2947183272,
+     876563814,
+     380806748,
+     3261353684,
+     754480263,
+     1193964439
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2519598785,
+     343572757,
+     2121044373,
+     2081037738,
+     3005970438,
+     915014646
+    ]
+   },
+   {
+    "name": "Needed greens.",
+    "optional": false,
+    "items": [
+     3731635960,
+     1427630806,
+     1797283378
+    ]
+   },
+   {
+    "name": "Optional Greens",
+    "optional": true,
+    "items": [
+     1047818222,
+     3361811174,
+     1955841979,
+     3140772621,
+     1644605047,
+     951866250,
+     3357231760,
+     3491236900,
+     3812615317,
+     1976391348
+    ]
+   },
+   {
+    "name": "Basicly Late/needed",
+    "optional": false,
+    "items": [
+     3577481646,
+     3028234315
+    ]
+   },
+   {
+    "name": "BREAK INCASE OF VINDECTA",
+    "optional": true,
+    "items": [
+     1254091416
+    ]
+   }
+  ]
+ }
+]

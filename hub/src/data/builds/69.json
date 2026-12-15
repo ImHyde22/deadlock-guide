@@ -1,0 +1,868 @@
+[
+ {
+  "id": 722348,
+  "name": "NO VACANCY - deadlocked.gg",
+  "language": 0,
+  "updated": 1797297641,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     3776945997,
+     1998374645,
+     754480263,
+     3633614685,
+     3399065363,
+     3074274290,
+     968099481
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     3077079169,
+     2064029594,
+     1672893796,
+     857669956,
+     3970837787,
+     2603935618,
+     2829638276,
+     3862866912,
+     1813726886
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     3585132399,
+     2121044373,
+     787198704,
+     1193964439,
+     7409189,
+     3261353684
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     1254091416,
+     619484391,
+     1047818222,
+     1644605047,
+     2163598980,
+     3140772621,
+     1378931225
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     2519598785,
+     3361811174,
+     343572757,
+     3577481646,
+     915014646
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     2617435668,
+     1152158042,
+     1662311306,
+     951866250,
+     1955841979,
+     3357231760,
+     2533252781,
+     3491236900
+    ]
+   }
+  ]
+ },
+ {
+  "id": 932276,
+  "name": "buildlock.io | Zeno The Doorman | Night Shift #58 NA",
+  "language": 0,
+  "updated": 1797295770,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game",
+    "optional": false,
+    "items": [
+     3077079169,
+     2064029594,
+     395867183,
+     1710079648,
+     1763073141,
+     3776945997,
+     112198670
+    ]
+   },
+   {
+    "name": "Mid Game",
+    "optional": false,
+    "items": [
+     787198704,
+     754480263,
+     1998374645,
+     1414025773,
+     1644605047
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     2121044373,
+     951866250,
+     343572757,
+     1193964439,
+     2519598785,
+     3261353684,
+     915014646
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923625,
+  "name": "DOORMAN BELL BOMBER [52% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289596,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     3776945997,
+     1998374645,
+     754480263,
+     968099481,
+     3633614685
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3077079169,
+     1672893796,
+     3970837787,
+     112198670,
+     4204808176,
+     3074274290
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     7409189,
+     2121044373,
+     1193964439,
+     380806748,
+     3261353684
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     3585132399,
+     787198704,
+     1804594021,
+     1292979587,
+     2108215830
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     343572757,
+     3577481646,
+     2519598785,
+     915014646,
+     630839635,
+     3361811174
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     2163598980,
+     951866250,
+     3731635960,
+     1662311306,
+     1414025773,
+     1254091416,
+     2617435668
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070221,
+  "name": "EFS3C - Doorman by Wowa",
+  "language": 0,
+  "updated": 1797288395,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3776945997,
+     968099481,
+     7409189,
+     1998374645,
+     754480263,
+     380806748,
+     3633614685,
+     3399065363,
+     1763073141
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     1710079648,
+     2829638276
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2121044373,
+     1798666702,
+     1254091416,
+     787198704,
+     1193964439,
+     3261353684,
+     3585132399,
+     2519598785
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     343572757,
+     915014646,
+     1813726886,
+     1152158042,
+     2820116164
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3361811174
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1003855,
+  "name": "Hospitality is a hands on business [MELEE DOORMAN]",
+  "language": 0,
+  "updated": 1797286376,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "buy this first",
+    "optional": false,
+    "items": [
+     3862866912
+    ]
+   },
+   {
+    "name": "MORE BELLS",
+    "optional": false,
+    "items": [
+     3776945997,
+     787198704
+    ]
+   },
+   {
+    "name": "Spirit punches",
+    "optional": false,
+    "items": [
+     465043967,
+     3190916303
+    ]
+   },
+   {
+    "name": "SNEAK ATTACK",
+    "optional": false,
+    "items": [
+     98582110,
+     1798666702
+    ]
+   },
+   {
+    "name": "roam",
+    "optional": false,
+    "items": [
+     3633614685,
+     3585132399,
+     2481177645
+    ]
+   },
+   {
+    "name": "15 sec ult",
+    "optional": false,
+    "items": [
+     1813726886,
+     1152158042
+    ]
+   },
+   {
+    "name": "MORE melee dmg and range",
+    "optional": false,
+    "items": [
+     26002154,
+     800008313
+    ]
+   },
+   {
+    "name": "More melee dmg",
+    "optional": false,
+    "items": [
+     1342610602,
+     2095565695,
+     2678489038
+    ]
+   },
+   {
+    "name": "More spirit power",
+    "optional": false,
+    "items": [
+     968099481,
+     7409189,
+     2519598785
+    ]
+   },
+   {
+    "name": "totem of undying",
+    "optional": true,
+    "items": [
+     3361811174
+    ]
+   },
+   {
+    "name": "More ult",
+    "optional": true,
+    "items": [
+     677738769
+    ]
+   },
+   {
+    "name": "MORE MELEE DMG AT ANY COST",
+    "optional": true,
+    "items": [
+     393974127,
+     3791587546,
+     365620721
+    ]
+   },
+   {
+    "name": "LESS BULLET RESIST",
+    "optional": true,
+    "items": [
+     2971868509
+    ]
+   },
+   {
+    "name": "chud doorman gun",
+    "optional": true,
+    "items": [
+     3077079169,
+     2064029594
+    ]
+   },
+   {
+    "name": "Anti air",
+    "optional": true,
+    "items": [
+     1254091416,
+     1371725689
+    ]
+   },
+   {
+    "name": "anti hard carry",
+    "optional": true,
+    "items": [
+     3491236900,
+     3028234315
+    ]
+   },
+   {
+    "name": "Fire and Ice",
+    "optional": true,
+    "items": [
+     1932939246,
+     1976391348,
+     3812615317
+    ]
+   },
+   {
+    "name": "faster cooldowns",
+    "optional": false,
+    "items": [
+     380806748,
+     3261353684,
+     915014646
+    ]
+   },
+   {
+    "name": "More ability range",
+    "optional": true,
+    "items": [
+     754480263,
+     1193964439
+    ]
+   },
+   {
+    "name": "more duration",
+    "optional": true,
+    "items": [
+     2951612397,
+     2717651715
+    ]
+   },
+   {
+    "name": "Base movement speed and money",
+    "optional": true,
+    "items": [
+     3399065363,
+     3074274290
+    ]
+   },
+   {
+    "name": "movement",
+    "optional": true,
+    "items": [
+     4139877411,
+     334300056,
+     3270001687,
+     3403085434
+    ]
+   },
+   {
+    "name": "I like parry for some reason",
+    "optional": false,
+    "items": [
+     1414025773,
+     4204808176
+    ]
+   },
+   {
+    "name": "Anti stun",
+    "optional": true,
+    "items": [
+     1047818222,
+     3357231760,
+     951866250
+    ]
+   },
+   {
+    "name": "More sustain in fights",
+    "optional": true,
+    "items": [
+     2059712766,
+     1437614329,
+     1252627263,
+     1235347618,
+     3970837787,
+     3140772621,
+     2163598980,
+     2407781327
+    ]
+   },
+   {
+    "name": "To make someones life harder",
+    "optional": true,
+    "items": [
+     619484391,
+     2061878743,
+     2142980412,
+     2617435668
+    ]
+   },
+   {
+    "name": "More bell/ult dmg",
+    "optional": true,
+    "items": [
+     1998374645,
+     2121044373,
+     3577481646
+    ]
+   },
+   {
+    "name": "Egg",
+    "optional": true,
+    "items": [
+     2462046703
+    ]
+   },
+   {
+    "name": "Useless items only good for heavy melee cancels",
+    "optional": true,
+    "items": [
+     1409190604,
+     1055679805
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070125,
+  "name": "twitch.tv/rope_maxxing [Door maxxing build",
+  "language": 8,
+  "updated": 1797285547,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game | L - R",
+    "optional": false,
+    "items": [
+     3776945997,
+     1998374645,
+     3399065363,
+     3074274290,
+     2064029594,
+     754480263
+    ]
+   },
+   {
+    "name": "Категория 5",
+    "optional": false,
+    "items": [
+     2163598980,
+     3140772621,
+     1414025773,
+     3731635960
+    ]
+   },
+   {
+    "name": "Mid Game | L - R",
+    "optional": false,
+    "items": [
+     1813726886,
+     1798666702,
+     3261353684,
+     1371725689,
+     1193964439,
+     2519598785,
+     3361811174,
+     1152158042,
+     915014646
+    ]
+   },
+   {
+    "name": "Late Game | L - R",
+    "optional": false,
+    "items": [
+     787198704,
+     2121044373,
+     343572757,
+     3577481646,
+     630839635
+    ]
+   },
+   {
+    "name": "Situation",
+    "optional": true,
+    "items": [
+     3357231760,
+     951866250,
+     865958998,
+     2617435668,
+     619484391,
+     3270001687,
+     4204808176,
+     1254091416,
+     3294954488
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069990,
+  "name": "hybrid doorguy Queeg",
+  "language": 0,
+  "updated": 1797281837,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3077079169,
+     1672893796,
+     2064029594,
+     3776945997,
+     1998374645,
+     968099481,
+     2447176615
+    ]
+   },
+   {
+    "name": "Buy this or sell grit",
+    "optional": true,
+    "items": [
+     1644605047
+    ]
+   },
+   {
+    "name": "geen",
+    "optional": true,
+    "items": [
+     3585132399,
+     1235347618,
+     3970837787
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3294954488,
+     2121044373,
+     381961617,
+     1292979587,
+     787198704,
+     3791587546
+    ]
+   },
+   {
+    "name": "For Funsies",
+    "optional": true,
+    "items": [
+     365620721,
+     2142980412
+    ]
+   },
+   {
+    "name": "Actives",
+    "optional": true,
+    "items": [
+     1813726886,
+     2061878743,
+     1254091416,
+     1932939246
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     865846625,
+     951866250,
+     1250307611,
+     3884003354,
+     2519598785,
+     2226497419,
+     673001892,
+     2221211450,
+     677738769
+    ]
+   },
+   {
+    "name": "Counter Buy",
+    "optional": true,
+    "items": [
+     2603935618,
+     3731635960,
+     3140772621,
+     2163598980,
+     3491236900,
+     3028234315,
+     1955841979,
+     2037039379,
+     1282141666,
+     3361811174,
+     3812615317
+    ]
+   },
+   {
+    "name": "Test (don't look)",
+    "optional": true,
+    "items": [
+     3977876567,
+     395867183,
+     2481177645,
+     26002154,
+     2010028405,
+     499683006,
+     4053935515,
+     1009965641,
+     709540378,
+     690458959
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069512,
+  "name": "Israeli Doorman",
+  "language": 0,
+  "updated": 1797281594,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane",
+    "optional": false,
+    "items": [
+     1976391348,
+     1813726886
+    ]
+   },
+   {
+    "name": "Hotel",
+    "optional": false,
+    "items": [
+     754480263,
+     1998374645,
+     2121044373
+    ]
+   },
+   {
+    "name": "Green",
+    "optional": false,
+    "items": [
+     3074274290,
+     3970837787
+    ]
+   },
+   {
+    "name": "Control",
+    "optional": false,
+    "items": [
+     2951612397,
+     2717651715
+    ]
+   },
+   {
+    "name": "Return",
+    "optional": false,
+    "items": [
+     1102081447,
+     493591231
+    ]
+   },
+   {
+    "name": "Power",
+    "optional": false,
+    "items": [
+     968099481,
+     7409189,
+     2519598785
+    ]
+   },
+   {
+    "name": "Lock",
+    "optional": true,
+    "items": [
+     1254091416,
+     3812615317,
+     1152158042
+    ]
+   },
+   {
+    "name": "Shield",
+    "optional": true,
+    "items": [
+     112198670,
+     805079544,
+     1644605047
+    ]
+   },
+   {
+    "name": "Sustain",
+    "optional": true,
+    "items": [
+     2603935618,
+     3633614685,
+     3585132399
+    ]
+   },
+   {
+    "name": "Resist",
+    "optional": true,
+    "items": [
+     2163598980,
+     3140772621,
+     2820116164
+    ]
+   },
+   {
+    "name": "Reach",
+    "optional": true,
+    "items": [
+     1193964439,
+     3776945997,
+     787198704
+    ]
+   },
+   {
+    "name": "Damage",
+    "optional": true,
+    "items": [
+     343572757,
+     3577481646,
+     3361811174
+    ]
+   },
+   {
+    "name": "Stamina",
+    "optional": true,
+    "items": [
+     393974127,
+     811521119,
+     710436191
+    ]
+   },
+   {
+    "name": "Timers",
+    "optional": true,
+    "items": [
+     380806748,
+     3261353684,
+     915014646
+    ]
+   },
+   {
+    "name": "Chinease",
+    "optional": true,
+    "items": [
+     865958998
+    ]
+   }
+  ]
+ }
+]

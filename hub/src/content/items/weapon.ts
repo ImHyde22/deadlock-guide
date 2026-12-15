@@ -1,0 +1,395 @@
+import type { ItemNote } from "../types";
+
+// Weapon (orange) items. Facts come from src/data/items.json; advice is written for newer players.
+export const weaponNotes: Record<string, ItemNote> = {
+  /* ---------------------------------------------------------------- */
+  /* Tier 1                                                            */
+  /* ---------------------------------------------------------------- */
+
+  "Close Quarters": {
+    plain: "More gun damage when you are near your target, plus some resistance to melee hits.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning, on heroes who fight up close with shotguns, melee or short-range guns.",
+    weakTo: "Wasted on long-range heroes, and against enemies who kite you at range.",
+    tip: "Point Blank shares its close-range bonus, so this is a natural first step toward it.",
+  },
+  "Extended Magazine": {
+    plain: "A bigger magazine and a little extra gun damage.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning on heroes with small magazines, or as a cheap first gun item.",
+    tip: "More bullets per reload also means more chances to trigger every on-hit item you buy later.",
+  },
+  "Headshot Booster": {
+    plain: "Every few seconds, your next headshot on a hero hits much harder. Also gives a bit of health.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning, if you can reliably hit heads on your lane opponent.",
+    weakTo: "Little value on heroes who can't headshot (Deadman Danny, Graves, Paige) or if your aim is shaky.",
+    tip: "Headhunter is the bigger version: same idea with healing and a speed burst.",
+  },
+  "High-Velocity Rounds": {
+    plain: "Your bullets fly faster, so they arrive sooner and are easier to land, plus a little gun damage.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning on heroes with slow projectiles, where you keep missing moving targets.",
+    lookFor: "Shots landing behind a strafing enemy instead of on them.",
+    weakTo: "Little point on heroes whose bullets already travel fast.",
+  },
+  "Monster Rounds": {
+    plain: "More damage to troopers, Haunts and objectives, less damage taken from them, and faster health regen out of combat.",
+    purposes: ["farming"],
+    buyWhen: "Early, if your plan is to farm lanes and Haunts quickly.",
+    lookFor: "An enemy McGinnis whose turrets keep holding your lane or a fight spot.",
+    counters: ["Turrets and summons: McGinnis"],
+    weakTo: "Does nothing against heroes. Skip it if you are fighting all game, not farming.",
+    tip: "Cultist Sacrifice carries the same farming bonuses, so this is a cheap step toward it.",
+  },
+  "Rapid Rounds": {
+    plain: "You shoot a bit faster.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning on gun heroes, as a plain damage boost or a component.",
+    tip: "Fire rate makes every on-hit item better, so it pairs well with Tesla Bullets or Toxic Bullets later.",
+  },
+  "Restorative Shot": {
+    plain: "Every few seconds, your next bullet heals you. Hitting a hero heals more than hitting troopers or Haunts.",
+    purposes: ["sustain"],
+    buyWhen: "Laning, when you are losing small chunks of health trading shots and need to stay in lane.",
+    lookFor: "Having to walk back to base early because poke wore you down.",
+    weakTo: "Falls off by mid game; sell it when you need the slot.",
+    tip: "Tag the enemy hero when it is ready, not a trooper: the hero heal is much larger.",
+  },
+
+  /* ---------------------------------------------------------------- */
+  /* Tier 2                                                            */
+  /* ---------------------------------------------------------------- */
+
+  "Active Reload": {
+    plain: "Tap reload again at the right moment to finish the reload instantly and get a short burst of fire rate, bullet lifesteal and move speed.",
+    purposes: ["gun-damage", "sustain"],
+    buyWhen: "Early mid game on gun heroes who reload often during fights.",
+    weakTo: "Only pays off if you actually hit the timing; missing it gives you nothing.",
+    tip: "Practice the timing on troopers first, then use it to win back-and-forth gun duels.",
+  },
+  "Fleetfoot": {
+    plain: "You no longer slow down while shooting. The active gives a short burst of move speed and slow resistance.",
+    purposes: ["mobility", "counter"],
+    buyWhen: "Laning or early mid game when you want to strafe while shooting, or the enemy slows you a lot.",
+    lookFor: "Getting caught by slows and dying while trying to walk away.",
+    counters: ["Slows", "Kiting fights where moving while shooting decides the duel"],
+    tip: "Press it to chase or escape, not just at the start of a fight.",
+  },
+  "Intensifying Magazine": {
+    plain: "Your gun damage keeps rising the longer you hold down the trigger.",
+    purposes: ["gun-damage"],
+    buyWhen: "Mid game on heroes with large magazines who fire long, steady streams.",
+    weakTo: "Poor on heroes with short bursts or slow single shots; every reload resets the ramp.",
+    tip: "Pair it with magazine size so the ramp has time to reach full power.",
+  },
+  "Kinetic Dash": {
+    plain: "Dash-jumping gives you extra fire rate and bonus bullets until you reload. Also adds stamina.",
+    purposes: ["gun-damage", "mobility"],
+    buyWhen: "Laning or early mid game if you already dash-jump into fights.",
+    weakTo: "Wasted if you don't dash-jump before shooting.",
+    tip: "Dash-jump right before you peek a fight, not after you start shooting.",
+  },
+  "Long Range": {
+    plain: "Big gun damage bonus when you are far from your target.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning or early mid game on heroes who shoot from a distance.",
+    weakTo: "Does nothing in close brawls or against divers who close the gap.",
+    tip: "Sharpshooter carries the same range bonus, so this leads into it.",
+  },
+  "Melee Charge": {
+    plain: "Every few seconds, your next heavy melee hits harder and reaches further. Also gives some bullet resist.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning on melee-focused heroes, or anyone who finishes trades with a heavy melee.",
+    weakTo: "Opponents who wait to parry your heavy melee.",
+    tip: "Crushing Fists shares its heavy melee bonus, so this is the step toward it.",
+  },
+  "Mystic Shot": {
+    plain: "Every few seconds, your next bullet deals extra spirit damage. Also gives a little spirit power.",
+    purposes: ["spirit-damage"],
+    buyWhen: "Laning on hybrid heroes who shoot often but also want spirit power.",
+    tip: "Its bonus hit is spirit damage, so it gets through enemy bullet resist.",
+  },
+  "Opening Rounds": {
+    plain: "Extra gun damage against enemies who are above half health.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning or early mid game on heroes who start fights with a burst from full health.",
+    weakTo: "Weak if your role is finishing off low-health targets.",
+    tip: "Good on burst heroes whose first volley decides the fight.",
+  },
+  "Recharging Rush": {
+    plain: "Dealing a big chunk of gun damage quickly gives back a charge on each of your charge-based abilities.",
+    purposes: ["cooldowns", "gun-damage"],
+    buyWhen: "Mid game, only on heroes whose abilities use charges.",
+    weakTo: "Does almost nothing on heroes without charged abilities.",
+  },
+  "Slowing Bullets": {
+    plain: "Each bullet adds a bit of slow, so a target you keep shooting moves and dashes less.",
+    purposes: ["crowd-control"],
+    buyWhen: "Laning or early mid game when slippery enemies keep escaping your shots.",
+    lookFor: "Enemies walking out of your range with low health.",
+    counters: ["Mobile heroes who kite or flee"],
+    weakTo: "Enemies with slow resistance from items like Fleetfoot.",
+    tip: "Weighted Shots has the same slow with much more damage, so this leads into it.",
+  },
+  "Spirit Shredder": {
+    plain: "Your bullets lower the target's spirit resist, and you and your allies heal a little from spirit damage dealt to them.",
+    purposes: ["spirit-damage", "support"],
+    buyWhen: "Mid game on hybrid heroes, or on gun heroes whose team has heavy spirit damage.",
+    lookFor: "Your casters hitting a target but not quite killing it.",
+    tip: "Spirit Rend is the upgrade, adding more shred on headshots.",
+  },
+  "Split Shot": {
+    plain: "Active: your gun fires several bullets at once for a few seconds. Hitting more than one hero with a shot stacks extra gun damage.",
+    purposes: ["gun-damage"],
+    buyWhen: "Mid game on gun heroes who fight groups in teamfights.",
+    lookFor: "Enemies grouping up tightly in fights.",
+    weakTo: "Weak in one-on-one fights, where the stacking bonus never builds.",
+  },
+  "Stalker": {
+    plain: "Hitting an enemy up close wounds them: they take spirit damage over time, lose some bullet resist and are revealed through walls. You get a little extra speed. Your footsteps also get quieter.",
+    purposes: ["gun-damage"],
+    buyWhen: "Laning or early mid game on close-range divers and melee heroes.",
+    lookFor: "Wounded enemies escaping around corners, or you need to sneak up on targets.",
+    weakTo: "Useless if you can't get close.",
+  },
+  "Swift Striker": {
+    plain: "A solid boost to fire rate and a bit more sprint speed.",
+    purposes: ["gun-damage"],
+    buyWhen: "Early mid game on gun heroes, as a straightforward damage step.",
+  },
+  "Titanic Magazine": {
+    plain: "Doubles your magazine size and adds gun damage.",
+    purposes: ["gun-damage"],
+    buyWhen: "Early mid game on gun heroes who run out of bullets mid-fight.",
+    lookFor: "Reloading in the middle of fights or before finishing a target.",
+  },
+  "Weakening Headshot": {
+    plain: "Headshots lower the target's bullet resist for a while, so everyone's bullets hurt them more. Also gives health.",
+    purposes: ["gun-damage"],
+    buyWhen: "Mid game on gun heroes with good aim, especially if your team also deals gun damage.",
+    lookFor: "Enemies stacking bullet resist and shrugging off your gun.",
+    counters: ["Bullet resist"],
+    weakTo: "Little use if you can't land headshots, or on heroes who can't headshot.",
+    tip: "Crippling Headshot is the upgrade: more shred plus spirit resist and anti-heal.",
+  },
+
+  /* ---------------------------------------------------------------- */
+  /* Tier 3                                                            */
+  /* ---------------------------------------------------------------- */
+
+  "Alchemical Fire": {
+    plain: "Active: throw a flask that leaves a fire zone, burning enemies more the longer they stay and lowering their bullet resist.",
+    purposes: ["gun-damage", "spirit-damage"],
+    buyWhen: "Mid game on gun or hybrid heroes who fight in groups and need area damage.",
+    lookFor: "Enemies standing still to channel, hold a choke, or fight over an objective.",
+    weakTo: "Half as effective on troopers and Haunts, so it isn't a farming tool.",
+    tip: "Throw it at the start of a fight so the bullet resist cut boosts your whole team.",
+  },
+  "Ballistic Enchantment": {
+    plain: "Pick one of your abilities: it gets more range, and hitting heroes with it gives you a gun damage buff per hero hit.",
+    purposes: ["gun-damage"],
+    buyWhen: "Mid game on hybrid heroes who open fights with an ability and then shoot.",
+    weakTo: "Weak on heroes whose abilities rarely hit multiple heroes or hit at all.",
+    tip: "Put it on an area ability you can land on several heroes at once.",
+  },
+  "Berserker": {
+    plain: "Your gun damage grows as you take damage, up to a cap. Also gives some bullet resist.",
+    purposes: ["gun-damage", "survival"],
+    buyWhen: "Mid game on frontline gun or melee heroes who stay in fights and soak hits.",
+    weakTo: "Pointless on backline heroes who avoid taking damage.",
+  },
+  "Blood Tribute": {
+    plain: "Toggle: drain your own health over time to gain fire rate, move speed and debuff resistance.",
+    purposes: ["gun-damage", "counter"],
+    buyWhen: "Mid game on gun heroes with good lifesteal or healing to cover the drain.",
+    lookFor: "Enemy stuns, slows and other debuffs keeping you from fighting.",
+    counters: ["Debuffs like slows, stuns and silences"],
+    weakTo: "Anti-heal, since it turns the drain into pure loss.",
+    tip: "Turn it off when you leave a fight, or you lose health for nothing.",
+  },
+  "Burst Fire": {
+    plain: "When your bullet hits a hero, you briefly get a large boost to fire rate and move speed.",
+    purposes: ["gun-damage", "mobility"],
+    buyWhen: "Mid game on gun carries, as a core damage step.",
+    tip: "The first hit on a hero starts the buff, so open with an accurate shot.",
+  },
+  "Cultist Sacrifice": {
+    plain: "Active: consume an enemy trooper or Haunt for extra souls and a long buff. Also boosts damage to and protection from troopers and Haunts.",
+    purposes: ["farming"],
+    buyWhen: "Around 10 minutes, on heroes whose plan is to farm fast and scale.",
+    lookFor: "You have time to farm and want to speed up your next big item.",
+    weakTo: "Long cooldown; poor value if you are always fighting instead of farming.",
+    tip: "Use it on a big Haunt or trooper whenever it is ready, so the long cooldown keeps cycling.",
+  },
+  "Escalating Resilience": {
+    plain: "Each bullet that hits a hero gives you a stack of bullet resist, building up to a cap. Also gives ammo, health and gun damage.",
+    purposes: ["survival", "gun-damage"],
+    buyWhen: "Mid game on gun heroes who trade shots with other gun heroes.",
+    lookFor: "Losing straight gun duels to enemy carries.",
+    counters: ["Enemy gun damage"],
+    weakTo: "Does nothing against spirit damage.",
+  },
+  "Express Shot": {
+    plain: "Every few seconds, your next shot fires twice with much more damage and bullet speed, using extra ammo.",
+    purposes: ["gun-damage"],
+    buyWhen: "Mid game on heroes with slow, heavy shots who want more burst.",
+    tip: "Fire it at heads for the biggest burst.",
+  },
+  "Headhunter": {
+    plain: "Every few seconds, your next headshot on a hero deals big bonus damage, heals you and gives a short speed boost.",
+    purposes: ["gun-damage", "sustain"],
+    buyWhen: "Mid game on accurate gun heroes who duel.",
+    weakTo: "Wasted on heroes who can't headshot or if you rarely hit heads.",
+  },
+  "Heroic Aura": {
+    plain: "Gives nearby allies bullet resist. The active gives nearby allies a burst of move speed and fire rate.",
+    purposes: ["support", "survival"],
+    buyWhen: "Mid game when your team groups for fights and objectives.",
+    lookFor: "Your team taking heavy gun damage in grouped fights.",
+    counters: ["Enemy gun damage"],
+    weakTo: "Weak if your team plays split up.",
+    tip: "Press it as your team commits to a fight or a chase.",
+  },
+  "Hollow Point": {
+    plain: "While you are above most of your health, you deal more gun damage and your bullets lower enemy bullet resist. Also gives health and out-of-combat regen.",
+    purposes: ["gun-damage"],
+    buyWhen: "Mid game on gun heroes who start fights healthy, often from range.",
+    weakTo: "Turns off once you take damage, so it suffers against poke and in long brawls.",
+  },
+  "Hunter's Aura": {
+    plain: "Nearby enemies lose bullet resist and fire rate. If only one enemy hero is near you, the effect is doubled.",
+    purposes: ["gun-damage", "survival"],
+    buyWhen: "Mid game on close-range heroes who dive or duel.",
+    lookFor: "Getting into one-on-one fights against gun heroes.",
+    counters: ["Close-range gun damage"],
+    weakTo: "Weak if you can't get close.",
+  },
+  "Point Blank": {
+    plain: "Big gun damage boost when close to your target, and your bullets slow them. Also gives health and melee resist.",
+    purposes: ["gun-damage", "crowd-control"],
+    buyWhen: "Mid game on close-range or melee heroes.",
+    weakTo: "Long-range heroes and enemies who kite you.",
+  },
+  "Shadow Weave": {
+    plain: "Active: become stealthed and fast. Taking damage briefly reveals you, and attacking from stealth gives a damage boost.",
+    purposes: ["mobility", "utility"],
+    buyWhen: "Mid game on divers and assassins who want to flank or escape.",
+    lookFor: "Enemies seeing you coming before you can reach their backline.",
+    weakTo: "Area damage reveals you while stealthed.",
+    tip: "Wait a few seconds in stealth before attacking: the ambush bonus builds up over time.",
+  },
+  "Sharpshooter": {
+    plain: "Big gun damage bonus at long range, plus longer falloff, faster bullets and scope zoom. You move slightly slower.",
+    purposes: ["gun-damage"],
+    buyWhen: "Mid game on long-range gun heroes who fight from a distance.",
+    weakTo: "Useless when divers get on you.",
+  },
+  "Spirit Rend": {
+    plain: "Your bullets lower the target's spirit resist and give your team spirit lifesteal against them. Headshots lower their spirit resist further.",
+    purposes: ["spirit-damage", "support"],
+    buyWhen: "Mid game on hybrid heroes, or gun heroes with spirit-heavy teammates.",
+    tip: "Headshot stacks add up, so focus one target.",
+  },
+  "Tesla Bullets": {
+    plain: "Your bullets sometimes shock the target, and the shock jumps to nearby enemies.",
+    purposes: ["gun-damage", "farming"],
+    buyWhen: "Around 10 minutes on fast-firing gun heroes.",
+    tip: "Great for clearing troopers in groups. Capacitor is the upgrade.",
+  },
+  "Toxic Bullets": {
+    plain: "Your bullets build a bleed that burns a percentage of the target's max health and cuts the healing they receive.",
+    purposes: ["anti-heal", "gun-damage", "counter"],
+    buyWhen: "Mid game on gun heroes when the enemy relies on healing or has lots of health.",
+    lookFor: "Enemies healing back to full between fights.",
+    counters: [
+      "Healers and lifesteal: Abrams, Rem, Nurse Harrow, Infernus, Viscous",
+      "High-health tanks",
+    ],
+    weakTo: "Lower value if your team already has anti-heal on the main targets.",
+  },
+  "Weighted Shots": {
+    plain: "Each bullet adds slow, and you deal much more gun damage. You become harder to debuff but lose some stamina recovery and move speed.",
+    purposes: ["gun-damage", "crowd-control"],
+    buyWhen: "Mid game on gun heroes who need to stop targets escaping.",
+    lookFor: "Enemies escaping fights with low health.",
+    counters: ["Mobile heroes who kite or flee"],
+    weakTo: "Enemies with slow resistance.",
+  },
+
+  /* ---------------------------------------------------------------- */
+  /* Tier 4                                                            */
+  /* ---------------------------------------------------------------- */
+
+  "Armor Piercer": {
+    plain: "Most of your bullets ignore enemy bullet resist and pierce through enemies.",
+    purposes: ["gun-damage", "counter"],
+    buyWhen: "Late game when enemies stack bullet resist against your gun.",
+    lookFor: "Tanks and bruisers shrugging off your gun.",
+    counters: ["Bullet resist stacks"],
+    weakTo: "Pointless if enemies have little bullet resist.",
+  },
+  "Capacitor": {
+    plain: "Your bullets sometimes shock and chain to nearby enemies. The active hits a target, slows them heavily, blocks stamina use and silences their movement items and abilities.",
+    purposes: ["crowd-control", "gun-damage"],
+    buyWhen: "Late game on gun heroes who need to stop mobile targets escaping.",
+    lookFor: "Enemies dashing or teleporting out of fights.",
+    counters: ["Mobility heroes: Lash, Pocket, Calico"],
+    weakTo: "Long cooldown; missing the shot wastes it.",
+  },
+  "Crippling Headshot": {
+    plain: "Headshots lower the target's bullet resist, spirit resist and healing received.",
+    purposes: ["gun-damage", "anti-heal", "counter"],
+    buyWhen: "Late game on accurate gun heroes against healers or tanks.",
+    lookFor: "Enemies healing up mid-fight or stacking resist.",
+    counters: ["Healers and lifesteal", "Bullet and spirit resist stacks"],
+    weakTo: "Little use if you can't land headshots.",
+  },
+  "Crushing Fists": {
+    plain: "Melee restores ammo and applies stacking bullet resist reduction. Heavy melee gives two stacks; reaching max stacks stuns them.",
+    purposes: ["gun-damage", "crowd-control"],
+    buyWhen: "Late game on melee-focused heroes.",
+    weakTo: "Opponents who parry.",
+  },
+  "Frenzy": {
+    plain: "Below half health you get a burst of fire rate, lifesteal and debuff resistance for a while.",
+    purposes: ["gun-damage", "survival"],
+    buyWhen: "Late game on gun heroes who fight at low health.",
+    weakTo: "Burst that kills you from above half health.",
+  },
+  "Glass Cannon": {
+    plain: "Huge gun damage at the cost of max health. Each hero kill adds permanent fire rate, up to a cap; dying removes one stack.",
+    purposes: ["gun-damage"],
+    buyWhen: "Late game on gun carries who are ahead and can stay alive.",
+    weakTo: "Burst and focus fire; dying repeatedly loses stacks.",
+  },
+  "Lucky Shot": {
+    plain: "A share of your bullets are empowered and deal extra gun damage. Also gives more ammo.",
+    purposes: ["gun-damage"],
+    buyWhen: "Late game on gun carries who fire many bullets.",
+  },
+  "Ricochet": {
+    plain: "Your bullets bounce to nearby enemies, applying your on-hit effects and dealing part of the damage.",
+    purposes: ["gun-damage"],
+    buyWhen: "Late game on gun carries who fight groups and already have on-hit items.",
+    weakTo: "Weak in one-on-one fights.",
+  },
+  "Silencer": {
+    plain: "Your bullets build up a silence on the target. After it ends, they can't be silenced by it again for a short time. Also gives spirit resist.",
+    purposes: ["crowd-control", "counter"],
+    buyWhen: "Late game on gun heroes when the enemy relies on abilities to fight or escape.",
+    lookFor: "Ability-reliant heroes who keep escaping or bursting your team.",
+    counters: ["Ability-reliant heroes: Apollo, Calico, Celeste, Rem, The Doorman"],
+    weakTo: "Heroes who fight with their gun more than abilities.",
+  },
+  "Spellslinger": {
+    plain: "Using abilities or items in combat gives stacking fire rate and reload speed.",
+    purposes: ["gun-damage", "cooldowns"],
+    buyWhen: "Late game on hybrid heroes who cast often and shoot between casts.",
+  },
+  "Spiritual Overflow": {
+    plain: "Shooting heroes charges up bonus fire rate, spirit power and spirit lifesteal.",
+    purposes: ["gun-damage", "spirit-damage"],
+    buyWhen: "Late game on hybrid heroes who mix shooting with abilities.",
+  },
+};

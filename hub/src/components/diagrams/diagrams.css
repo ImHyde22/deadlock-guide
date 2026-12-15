@@ -1,0 +1,97 @@
+/* All diagram loops run 4s so they read as a calm, repeating demo. */
+
+/* Pillow Toss */
+.pt-pillow {
+  fill: var(--paper);
+  offset-path: path("M70 132 Q150 20 220 135");
+  offset-rotate: 0deg;
+  animation: pt-fly 4s ease-in infinite;
+}
+@keyframes pt-fly {
+  0%, 8% { offset-distance: 0%; opacity: 1; }
+  38% { offset-distance: 100%; opacity: 1; }
+  40%, 100% { offset-distance: 100%; opacity: 0; }
+}
+.pt-hit { fill: none; stroke: var(--spirit); stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: pt-hit 4s ease-out infinite; opacity: 0; }
+@keyframes pt-hit {
+  0%, 37% { opacity: 0; transform: scale(0.4); }
+  40% { opacity: 1; }
+  55%, 100% { opacity: 0; transform: scale(2); }
+}
+.pt-enemy { animation: pt-knock 4s cubic-bezier(0.2, 0.8, 0.3, 1) infinite; }
+@keyframes pt-knock {
+  0%, 38% { transform: translateX(0); }
+  55%, 85% { transform: translateX(56px); }
+  100% { transform: translateX(0); }
+}
+.pt-cd { fill: var(--soul); font: 700 13px var(--font-b); opacity: 0; animation: pt-cd 4s infinite; }
+@keyframes pt-cd {
+  0%, 40% { opacity: 0; transform: translateY(6px); }
+  48%, 80% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; }
+}
+
+/* Tag Along */
+.ta-rem {
+  fill: var(--hero);
+  offset-path: path("M50 160 Q130 20 222 112");
+  offset-rotate: 0deg;
+  animation: ta-jump 4s ease-in-out infinite;
+}
+@keyframes ta-jump {
+  0%, 10% { offset-distance: 0%; }
+  40%, 88% { offset-distance: 100%; }
+  100% { offset-distance: 0%; }
+}
+.ta-hp { fill: var(--vitality); transform-box: fill-box; transform-origin: left; animation: ta-hp 4s infinite; }
+@keyframes ta-hp {
+  0%, 40% { transform: scaleX(0.3); }
+  48% { transform: scaleX(0.7); }
+  85% { transform: scaleX(0.95); }
+  100% { transform: scaleX(0.3); }
+}
+.ta-ring { fill: none; stroke: var(--vitality); stroke-width: 3; transform-box: fill-box; transform-origin: center; opacity: 0; animation: ta-ring 4s ease-out infinite; }
+@keyframes ta-ring {
+  0%, 40% { opacity: 0; transform: scale(0.6); }
+  43% { opacity: 1; }
+  65%, 100% { opacity: 0; transform: scale(2.4); }
+}
+
+/* Lil Helpers */
+.lh-helper { fill: var(--soul); offset-rotate: 0deg; animation: lh-go 4s ease-in-out infinite; }
+.lh-h1 { offset-path: path("M160 150 L50 60"); }
+.lh-h2 { offset-path: path("M160 150 L160 44"); animation-delay: 0.25s; }
+.lh-h3 { offset-path: path("M160 150 L268 72"); animation-delay: 0.5s; }
+@keyframes lh-go {
+  0%, 5% { offset-distance: 0%; opacity: 0; }
+  10% { opacity: 1; }
+  40%, 85% { offset-distance: 100%; opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0; }
+}
+.lh-box { fill: #8a6a3e; stroke: var(--brass); animation: lh-box 4s infinite; }
+@keyframes lh-box { 0%, 42% { opacity: 1; } 50%, 90% { opacity: 0.15; } 100% { opacity: 1; } }
+.lh-souls { fill: var(--soul); font: 700 13px var(--font-b); opacity: 0; animation: lh-souls 4s infinite; }
+@keyframes lh-souls { 0%, 44% { opacity: 0; transform: translateY(6px); } 55%, 85% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+.lh-trooper { fill: #6f9fd8; }
+.lh-buff { fill: none; stroke: var(--vitality); stroke-width: 2.5; opacity: 0; animation: lh-fade 4s infinite 0.25s; }
+.lh-speed { stroke: var(--vitality); stroke-width: 2.5; stroke-linecap: round; opacity: 0; animation: lh-fade 4s infinite 0.5s; }
+@keyframes lh-fade { 0%, 42% { opacity: 0; } 50%, 88% { opacity: 1; } 100% { opacity: 0; } }
+
+/* Naptime */
+.np-cone { fill: var(--hero); transform-box: view-box; transform-origin: 44px 110px; animation: np-cone 4s ease-out infinite; }
+@keyframes np-cone {
+  0%, 5% { transform: scaleX(0); opacity: 0.1; }
+  45% { transform: scaleX(1); opacity: 0.35; }
+  55% { opacity: 0.55; }
+  65%, 100% { transform: scaleX(1); opacity: 0; }
+}
+.np-enemies { animation: np-sleep 4s infinite; }
+@keyframes np-sleep { 0%, 50% { opacity: 1; } 58%, 92% { opacity: 0.45; } 100% { opacity: 1; } }
+.np-z { fill: var(--paper); font: 800 16px var(--font-d); opacity: 0; animation: np-z 4s infinite; }
+.np-z2 { animation-delay: 0.2s; }
+.np-z3 { animation-delay: 0.4s; font-size: 20px; }
+@keyframes np-z { 0%, 55% { opacity: 0; transform: translateY(8px); } 65%, 88% { opacity: 1; transform: translateY(-6px); } 100% { opacity: 0; } }
+.np-chan { fill: var(--paper-dim); font: 600 12px var(--font-b); animation: np-chan 4s infinite; }
+@keyframes np-chan { 0%, 5% { opacity: 0; } 10%, 48% { opacity: 1; } 55%, 100% { opacity: 0; } }
+
+.ta-you { opacity: 0.8; }

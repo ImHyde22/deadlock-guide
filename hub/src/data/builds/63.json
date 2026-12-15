@@ -1,0 +1,695 @@
+[
+ {
+  "id": 1070287,
+  "name": "Saucy santa build",
+  "language": 0,
+  "updated": 1797290271,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     968099481,
+     1998374645,
+     84321454,
+     754480263,
+     7409189,
+     3633614685,
+     1672893796,
+     3731635960,
+     4139877411
+    ]
+   },
+   {
+    "name": "pick 1",
+    "optional": false,
+    "items": [
+     1644605047,
+     805079544,
+     112198670
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     334300056,
+     2121044373,
+     668299740,
+     4104549924,
+     3696726732,
+     2519598785,
+     343572757
+    ]
+   },
+   {
+    "name": "rlly good",
+    "optional": true,
+    "items": [
+     1378931225,
+     1414025773,
+     1047818222,
+     2059712766,
+     2603935618
+    ]
+   },
+   {
+    "name": "Late Survival",
+    "optional": false,
+    "items": [
+     2533252781,
+     951866250,
+     3361811174,
+     1955841979,
+     1662311306,
+     2820116164
+    ]
+   },
+   {
+    "name": "Late Damage",
+    "optional": false,
+    "items": [
+     1144549437,
+     4075861416,
+     2226497419,
+     915014646,
+     3884003354,
+     1282141666
+    ]
+   },
+   {
+    "name": "stuff",
+    "optional": true,
+    "items": [
+     1219329868,
+     857669956,
+     1813726886,
+     380806748,
+     3261353684,
+     1193964439,
+     3919289022
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923608,
+  "name": "MINA BITE AND BURN [55% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289532,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     968099481,
+     1998374645,
+     84321454,
+     754480263,
+     7409189,
+     4139877411
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     1672893796,
+     3633614685,
+     1219329868,
+     1644605047,
+     2059712766
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     334300056,
+     2121044373,
+     1144549437,
+     3261353684,
+     343572757,
+     4075861416
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     3731635960,
+     1193964439,
+     380806748,
+     1414025773,
+     876563814,
+     4104549924
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     2533252781,
+     2226497419,
+     2820116164,
+     3361811174,
+     915014646,
+     2519598785,
+     3919289022
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     951866250,
+     1955841979,
+     3884003354,
+     3812615317,
+     2142980412
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070153,
+  "name": "i want youur blood!",
+  "language": 0,
+  "updated": 1797286127,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game (spirit itmes on high priority)",
+    "optional": false,
+    "items": [
+     968099481,
+     1998374645,
+     380806748,
+     754480263,
+     1548066885,
+     3862866912,
+     3077079169,
+     2829638276,
+     4139877411,
+     4204808176,
+     876563814
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     7409189,
+     1150006784,
+     1219329868,
+     2121044373,
+     2356412290,
+     4104549924,
+     1144549437,
+     2566692615,
+     334300056,
+     3731635960,
+     3585132399
+    ]
+   },
+   {
+    "name": "Mid Game items",
+    "optional": true,
+    "items": [
+     4075861416,
+     989206714,
+     2447176615,
+     2947183272,
+     2739107182
+    ]
+   },
+   {
+    "name": "Late Game (or 30 min mark) you should have these items *not L to R!*",
+    "optional": false,
+    "items": [
+     3261353684,
+     1193964439,
+     2519598785,
+     343572757,
+     915014646,
+     2533252781,
+     2142980412,
+     2226497419,
+     951866250,
+     1282141666
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069954,
+  "name": "MINA SOLVED - BALLISTIC BAT",
+  "language": 0,
+  "updated": 1797281112,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "the method",
+    "optional": false,
+    "items": [
+     968099481,
+     7409189,
+     1235347618,
+     84321454,
+     2971868509,
+     334300056,
+     4104549924
+    ]
+   },
+   {
+    "name": "lebron",
+    "optional": false,
+    "items": [
+     3294954488
+    ]
+   },
+   {
+    "name": "whenever u need it",
+    "optional": true,
+    "items": [
+     3731635960
+    ]
+   },
+   {
+    "name": "the mid gaem",
+    "optional": false,
+    "items": [
+     380806748,
+     3696726732,
+     2221211450,
+     2519598785,
+     3261353684,
+     2226497419,
+     3919289022
+    ]
+   },
+   {
+    "name": "its 2 late... for them",
+    "optional": false,
+    "items": [
+     3884003354,
+     2480592370,
+     915014646
+    ]
+   },
+   {
+    "name": "situational",
+    "optional": true,
+    "items": [
+     673001892,
+     3491236900,
+     951866250,
+     1414025773,
+     1662311306,
+     3357231760,
+     1955841979
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069900,
+  "name": "Rake Frenzy - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797279524,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     968099481,
+     1998374645,
+     84321454,
+     7409189,
+     754480263
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     4139877411,
+     1672893796,
+     334300056,
+     3731635960,
+     2121044373,
+     1144549437
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     3633614685,
+     112198670,
+     668299740,
+     4104549924
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     2519598785,
+     4075861416,
+     343572757,
+     1193964439,
+     3261353684
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     3696726732,
+     380806748,
+     3361811174,
+     2533252781,
+     951866250
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     1644605047,
+     1955841979,
+     1047818222,
+     1378931225,
+     2820116164
+    ]
+   },
+   {
+    "name": "How to play Rake Frenzy",
+    "optional": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 722343,
+  "name": "SPIRIT ASSASSIN MINA - deadlocked.gg",
+  "language": 0,
+  "updated": 1797276525,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     968099481,
+     1998374645,
+     84321454,
+     7409189,
+     4139877411,
+     754480263,
+     1672893796
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     3633614685,
+     1644605047,
+     112198670,
+     805079544,
+     2829638276,
+     668299740,
+     4104549924
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     2121044373,
+     334300056,
+     3731635960,
+     2519598785,
+     1144549437
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     3696726732,
+     380806748,
+     1414025773,
+     1047818222,
+     2163598980,
+     3140772621,
+     876563814
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     343572757,
+     1193964439,
+     3261353684,
+     4075861416,
+     2533252781
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     3361811174,
+     2226497419,
+     3919289022,
+     915014646,
+     951866250,
+     1955841979,
+     2820116164
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069684,
+  "name": "/hum",
+  "language": 0,
+  "updated": 1797274074,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     1672893796,
+     1998374645,
+     4139877411,
+     754480263,
+     84321454,
+     968099481,
+     380806748,
+     2121044373,
+     334300056
+    ]
+   },
+   {
+    "name": "If needed / Bad Lane",
+    "optional": true,
+    "items": [
+     3862866912,
+     4204808176
+    ]
+   },
+   {
+    "name": "Gun Spike (optional)",
+    "optional": true,
+    "items": [
+     668299740,
+     4104549924,
+     1144549437,
+     4075861416
+    ]
+   },
+   {
+    "name": "One of These (green spike)",
+    "optional": false,
+    "items": [
+     112198670,
+     805079544,
+     1644605047,
+     2603935618
+    ]
+   },
+   {
+    "name": "Rush if needed",
+    "optional": false,
+    "items": [
+     3361811174,
+     951866250,
+     3028234315
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     1292979587,
+     7409189,
+     630839635,
+     2519598785,
+     3261353684,
+     343572757
+    ]
+   },
+   {
+    "name": "End Game",
+    "optional": false,
+    "items": [
+     1193964439,
+     915014646,
+     2226497419,
+     3577481646
+    ]
+   },
+   {
+    "name": "Counterbuys",
+    "optional": true,
+    "items": [
+     2922054143,
+     1813726886,
+     1254091416,
+     619484391,
+     2061878743,
+     1955841979,
+     3491236900,
+     3731635960
+    ]
+   },
+   {
+    "name": "Seems good but idk / Untested",
+    "optional": true,
+    "items": [
+     2533252781,
+     493591231,
+     2820116164,
+     2037039379,
+     1055679805,
+     1371725689,
+     865846625
+    ]
+   }
+  ]
+ },
+ {
+  "id": 993823,
+  "name": "deli lordnm edit",
+  "language": 0,
+  "updated": 1797273896,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     968099481,
+     1998374645,
+     84321454,
+     754480263,
+     7409189,
+     3633614685,
+     1672893796,
+     3731635960,
+     4139877411
+    ]
+   },
+   {
+    "name": "pick 1",
+    "optional": false,
+    "items": [
+     112198670,
+     1644605047,
+     805079544
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     334300056,
+     2121044373,
+     4104549924,
+     2519598785,
+     343572757
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1414025773,
+     1047818222,
+     2603935618
+    ]
+   },
+   {
+    "name": "good",
+    "optional": true,
+    "items": [
+     3696726732,
+     4075861416,
+     395867183
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1193964439,
+     2533252781,
+     915014646,
+     951866250,
+     1955841979,
+     3491236900,
+     3361811174,
+     2820116164,
+     1282141666,
+     2226497419,
+     3884003354,
+     2480592370
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1219329868,
+     1813726886,
+     380806748,
+     3261353684,
+     2922054143,
+     3919289022
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": []
+   }
+  ]
+ }
+]

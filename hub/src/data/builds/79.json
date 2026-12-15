@@ -1,0 +1,723 @@
+[
+ {
+  "id": 1070413,
+  "name": "Pillow Princess Slam Down",
+  "language": 0,
+  "updated": 1797293569,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1998374645,
+     3776945997,
+     754480263,
+     968099481,
+     7409189,
+     380806748
+    ]
+   },
+   {
+    "name": "Heals",
+    "optional": false,
+    "items": [
+     1710079648,
+     2829638276,
+     1672893796,
+     2566692615,
+     1427630806,
+     2956256701,
+     1662311306,
+     857669956
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     787198704,
+     2121044373,
+     395944548,
+     1193964439,
+     2081037738,
+     3261353684
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     3491236900,
+     2163598980,
+     3140772621,
+     1254091416,
+     3144988365,
+     1955841979,
+     3028234315,
+     2061878743
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     3005970438,
+     343572757,
+     3577481646,
+     2519598785,
+     915014646
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1068890,
+  "name": "TH Eternus REM",
+  "language": 0,
+  "updated": 1797290600,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3077079169,
+     1672893796,
+     857669956,
+     3399065363,
+     3074274290,
+     2059712766,
+     754480263,
+     3776945997,
+     1998374645
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     787198704,
+     968099481,
+     2121044373,
+     7409189,
+     2519598785,
+     3577481646,
+     1662311306
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     343572757,
+     1193964439,
+     3361811174,
+     915014646,
+     673001892,
+     1396247347,
+     2152872419
+    ]
+   },
+   {
+    "name": "Optionals",
+    "optional": false,
+    "items": [
+     2566692615,
+     1644605047,
+     112198670,
+     805079544,
+     1235347618,
+     2603935618
+    ]
+   },
+   {
+    "name": "Might be needed late game",
+    "optional": false,
+    "items": [
+     1955841979,
+     951866250,
+     3270001687,
+     3731635960,
+     1414025773,
+     2163598980,
+     3140772621,
+     1113837674,
+     3005970438,
+     677738769
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070170,
+  "name": "Ган рем",
+  "language": 8,
+  "updated": 1797286502,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3077079169,
+     4204808176,
+     2064029594,
+     3776945997,
+     1998374645,
+     1763073141,
+     4104549924,
+     1235347618
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     1672893796,
+     805079544,
+     1644605047,
+     112198670
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     84321454,
+     2971868509,
+     2447176615
+    ]
+   },
+   {
+    "name": "Категория 5",
+    "optional": false,
+    "items": [
+     2739107182,
+     2678489038,
+     1396247347,
+     1113837674,
+     3884003354,
+     2480592370
+    ]
+   },
+   {
+    "name": "Категория 4",
+    "optional": false,
+    "items": [
+     1150006784,
+     1342610602,
+     2463960640,
+     3731635960,
+     1414025773
+    ]
+   },
+   {
+    "name": "Категория Б",
+    "optional": false,
+    "items": [
+     3919289022,
+     1427630806,
+     1055679805,
+     2142980412,
+     673001892,
+     2221211450
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1067650,
+  "name": "rem w/ a glock in his rari",
+  "language": 0,
+  "updated": 1797285684,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "CORE L-R ish",
+    "optional": false,
+    "items": [
+     668299740,
+     3077079169,
+     2064029594,
+     1548066885,
+     2356412290,
+     381961617,
+     3399065363,
+     499683006,
+     1235347618,
+     2447176615,
+     1409190604,
+     84321454,
+     4104549924,
+     1798666702,
+     365620721,
+     2678489038,
+     2739107182,
+     690458959,
+     1396247347,
+     1055679805,
+     1282141666,
+     1427630806,
+     865846625,
+     339443430
+    ]
+   },
+   {
+    "name": "firerate ig",
+    "optional": true,
+    "items": [
+     1292979587
+    ]
+   },
+   {
+    "name": "shotgun",
+    "optional": true,
+    "items": [
+     3647584222
+    ]
+   },
+   {
+    "name": "anti spirit",
+    "optional": true,
+    "items": [
+     112198670,
+     2163598980,
+     1955841979
+    ]
+   },
+   {
+    "name": "too much bullet resist (rat king)",
+    "optional": true,
+    "items": [
+     673001892,
+     3884003354
+    ]
+   },
+   {
+    "name": "too much healing",
+    "optional": true,
+    "items": [
+     2603935618,
+     3696726732,
+     3144988365,
+     2037039379
+    ]
+   },
+   {
+    "name": "anti bullet",
+    "optional": true,
+    "items": [
+     2463960640,
+     3140772621,
+     3491236900
+    ]
+   },
+   {
+    "name": "too much melee (rare)",
+    "optional": true,
+    "items": [
+     4204808176,
+     1250307611
+    ]
+   },
+   {
+    "name": "situational gun stuff",
+    "optional": true,
+    "items": [
+     1113837674,
+     2480592370,
+     2221211450
+    ]
+   },
+   {
+    "name": "crazy ult",
+    "optional": true,
+    "items": [
+     493591231,
+     677738769
+    ]
+   },
+   {
+    "name": "cc/haze",
+    "optional": true,
+    "items": [
+     951866250
+    ]
+   },
+   {
+    "name": "random items",
+    "optional": true,
+    "items": [
+     2820116164,
+     3361811174,
+     2407781327,
+     3919289022
+    ]
+   },
+   {
+    "name": "become haze :)",
+    "optional": true,
+    "items": [
+     2061878743,
+     2142980412,
+     3812615317
+    ]
+   },
+   {
+    "name": "shcmoovment",
+    "optional": true,
+    "items": [
+     3270001687,
+     3977876567,
+     334300056,
+     865958998,
+     2800629741,
+     3403085434,
+     2059712766,
+     600033864,
+     857669956,
+     1150006784
+    ]
+   },
+   {
+    "name": "headshot 223",
+    "optional": true,
+    "items": [
+     4053935515
+    ]
+   },
+   {
+    "name": "Cheap early aoe",
+    "optional": true,
+    "items": [
+     811521119
+    ]
+   },
+   {
+    "name": "more 1v1 stuff",
+    "optional": true,
+    "items": [
+     2481177645,
+     3791587546,
+     3361075077
+    ]
+   },
+   {
+    "name": "pushing wave",
+    "optional": true,
+    "items": [
+     2108215830,
+     2956256701
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070025,
+  "name": "Lane Janitor Rem",
+  "language": 0,
+  "updated": 1797282638,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2462046703,
+     2800629741
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1925087134,
+     2566692615,
+     1427630806,
+     2971868509,
+     2081037738
+    ]
+   },
+   {
+    "name": "Category 7",
+    "optional": false,
+    "items": [
+     3005970438,
+     2519598785
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2108215830,
+     1932939246,
+     2956256701
+    ]
+   },
+   {
+    "name": "Category 4",
+    "optional": false,
+    "items": [
+     395944548,
+     2417568017
+    ]
+   },
+   {
+    "name": "Category 5",
+    "optional": false,
+    "items": [
+     1009965641,
+     1998374645,
+     3361075077
+    ]
+   },
+   {
+    "name": "Category 6",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "Category 8",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1011864,
+  "name": "twitch.tv/xnbfn",
+  "language": 0,
+  "updated": 1797282362,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     2064029594,
+     3776945997,
+     1998374645,
+     1672893796,
+     1150006784,
+     968099481,
+     7409189,
+     3970837787,
+     2566692615,
+     857669956,
+     787198704,
+     2121044373
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     1662311306,
+     1414025773,
+     2519598785,
+     3577481646,
+     343572757,
+     3361811174,
+     630839635,
+     2417568017,
+     380806748,
+     3261353684,
+     915014646,
+     1427630806
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1932939246,
+     2108215830,
+     1813726886,
+     619484391,
+     3144988365,
+     1254091416,
+     2061878743,
+     2142980412,
+     1152158042,
+     2617435668,
+     2603935618,
+     1804594021
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069999,
+  "name": "2bStron9er ~ GUN REM is BROKEN NOW ~ [PRO]",
+  "language": 8,
+  "updated": 1797282144,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Ранний этап",
+    "optional": false,
+    "items": [
+     3077079169,
+     1235347618,
+     2064029594,
+     4104549924,
+     1548066885,
+     2356412290,
+     499683006
+    ]
+   },
+   {
+    "name": "Категория 4",
+    "optional": true,
+    "items": [
+     3977876567
+    ]
+   },
+   {
+    "name": "Середина матча",
+    "optional": false,
+    "items": [
+     3399065363,
+     2447176615,
+     3403085434,
+     3331811235,
+     2152872419,
+     84321454,
+     365620721
+    ]
+   },
+   {
+    "name": "Категория 5",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     3361811174
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1055679805,
+     1396247347,
+     3919289022,
+     2480592370,
+     1113837674
+    ]
+   },
+   {
+    "name": "Категория 6",
+    "optional": true,
+    "items": [
+     673001892,
+     1955841979,
+     1250307611,
+     1047818222,
+     3357231760,
+     2037039379,
+     1282141666,
+     2617435668
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1054348,
+  "name": "Pillow Recharge - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797281204,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     3077079169,
+     2064029594,
+     3776945997,
+     1672893796
+    ]
+   },
+   {
+    "name": "Early Game / Lane – Situational",
+    "optional": true,
+    "items": [
+     2922054143,
+     3399065363,
+     1998374645,
+     3074274290
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     968099481,
+     857669956,
+     2566692615,
+     787198704,
+     754480263,
+     7409189
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     1710079648,
+     4139877411,
+     1150006784,
+     2956256701,
+     2121044373
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     380806748,
+     1662311306,
+     3261353684
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     630839635,
+     2617435668,
+     2717651715,
+     1193964439,
+     2519598785
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     1254091416,
+     1804594021,
+     1644605047,
+     1047818222,
+     1414025773
+    ]
+   },
+   {
+    "name": "How to play Pillow Recharge",
+    "optional": true,
+    "items": []
+   }
+  ]
+ }
+]

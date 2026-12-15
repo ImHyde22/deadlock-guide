@@ -1,0 +1,681 @@
+[
+ {
+  "id": 1070509,
+  "name": "SHAZZA GABE NEWELL BUILD",
+  "language": 0,
+  "updated": 1797296379,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1710079648
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     2829638276,
+     3776945997,
+     3633614685,
+     3077079169,
+     2064029594,
+     84321454,
+     857669956,
+     1932939246
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1235347618,
+     2603935618,
+     876563814
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2566692615,
+     787198704,
+     1193964439,
+     2519598785,
+     1662311306,
+     343572757
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1414025773,
+     3731635960,
+     2163598980,
+     1804594021,
+     2956256701,
+     865958998
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     3919289022,
+     2226497419,
+     1396247347,
+     673001892,
+     1427630806,
+     3491236900
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3357231760,
+     1955841979,
+     3028234315,
+     1250307611
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1798666702,
+     2617435668
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923538,
+  "name": "KELVIN BEAM AND DOME [62% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289514,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     3776945997,
+     2829638276,
+     968099481,
+     3399065363,
+     3074274290,
+     1998374645,
+     754480263
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3970837787,
+     2603935618,
+     2566692615,
+     1009965641
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     380806748,
+     2951612397,
+     3261353684,
+     1193964439,
+     2717651715
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     395944548,
+     876563814,
+     2081037738,
+     787198704,
+     2447176615,
+     7409189,
+     2121044373
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     343572757,
+     915014646,
+     1427630806,
+     3577481646,
+     3005970438,
+     2519598785,
+     677738769
+    ]
+   },
+   {
+    "name": "Stay alive",
+    "optional": true,
+    "items": [
+     3028234315,
+     1955841979,
+     951866250,
+     1250307611,
+     3357231760
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070034,
+  "name": "TOP #1 Kelvin Damage! (foreskin edition)",
+  "language": 0,
+  "updated": 1797282860,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Core Early (first 10-12k souls) Left TO Right (up then down)",
+    "optional": false,
+    "items": [
+     3776945997,
+     968099481,
+     3074274290,
+     1813726886,
+     754480263,
+     3970837787
+    ]
+   },
+   {
+    "name": "Optional Early",
+    "optional": true,
+    "items": [
+     2108215830,
+     1009965641,
+     1925087134,
+     380806748,
+     1998374645
+    ]
+   },
+   {
+    "name": "Optional Early Healing",
+    "optional": true,
+    "items": [
+     2566692615,
+     2829638276,
+     1235347618,
+     805079544,
+     1047818222,
+     4204808176
+    ]
+   },
+   {
+    "name": "Mid game (12-22k souls) Left TO Right",
+    "optional": false,
+    "items": [
+     7409189,
+     2081037738,
+     3005970438,
+     2951612397,
+     2519598785,
+     1292979587,
+     2121044373
+    ]
+   },
+   {
+    "name": "Optional Mid-Late Game",
+    "optional": false,
+    "items": [
+     1254091416,
+     2061878743,
+     619484391,
+     3144988365,
+     1150006784,
+     1219329868,
+     787198704,
+     395944548,
+     112198670,
+     1644605047,
+     2163598980,
+     3140772621,
+     1378931225,
+     3491236900,
+     876563814,
+     3731635960,
+     1414025773,
+     334300056,
+     1804594021,
+     2603935618
+    ]
+   },
+   {
+    "name": "Late game (40+ Souls)",
+    "optional": false,
+    "items": [
+     2717651715,
+     1193964439,
+     343572757,
+     951866250,
+     3577481646,
+     3261353684,
+     2417568017,
+     2533252781,
+     2617435668,
+     915014646
+    ]
+   },
+   {
+    "name": "Gween ULTIMATE",
+    "optional": false,
+    "items": [
+     865846625,
+     1955841979,
+     3357231760,
+     1662311306,
+     2820116164,
+     1797283378,
+     3028234315,
+     3361811174,
+     1250307611,
+     2947183272
+    ]
+   },
+   {
+    "name": "Optional (Purple)",
+    "optional": true,
+    "items": [
+     2971868509,
+     3812615317,
+     677738769,
+     2462046703,
+     493591231,
+     1152158042,
+     1427630806,
+     2142980412
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069969,
+  "name": "Its christmas time.",
+  "language": 0,
+  "updated": 1797281193,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane Core",
+    "optional": false,
+    "items": [
+     3776945997,
+     3970837787,
+     968099481,
+     2064029594,
+     2566692615,
+     2603935618,
+     3074274290,
+     1150006784,
+     787198704,
+     2081037738,
+     876563814
+    ]
+   },
+   {
+    "name": "IF lane is not winnable",
+    "optional": false,
+    "items": [
+     2462046703
+    ]
+   },
+   {
+    "name": "Tempo Mid Game Buys",
+    "optional": false,
+    "items": [
+     7409189,
+     3261353684,
+     1193964439,
+     3005970438
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1797283378,
+     2519598785,
+     343572757,
+     1427630806,
+     3028234315
+    ]
+   },
+   {
+    "name": "Hyper Late Game",
+    "optional": true,
+    "items": [
+     1662311306,
+     1250307611,
+     3491236900,
+     2417568017,
+     915014646
+    ]
+   },
+   {
+    "name": "All optional items, buy depending on the game",
+    "optional": true,
+    "items": [
+     112198670,
+     3361075077,
+     1925087134,
+     1710079648,
+     1414025773,
+     1932939246,
+     3144988365,
+     3731635960,
+     2142980412,
+     3577481646,
+     3357231760,
+     1955841979,
+     2717651715,
+     3585132399
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069829,
+  "name": "Gud kelvin",
+  "language": 0,
+  "updated": 1797278072,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     876563814,
+     2566692615,
+     3776945997,
+     968099481,
+     754480263,
+     7409189,
+     1998374645
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2951612397,
+     2717651715,
+     1193964439,
+     787198704,
+     395944548,
+     3261353684,
+     2121044373
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1427630806,
+     1797283378,
+     1250307611,
+     343572757,
+     915014646,
+     2519598785
+    ]
+   },
+   {
+    "name": "extra",
+    "optional": false,
+    "items": [
+     3140772621,
+     2163598980,
+     951866250,
+     1644605047,
+     2447176615,
+     380806748,
+     2081037738,
+     1254091416
+    ]
+   }
+  ]
+ },
+ {
+  "id": 722326,
+  "name": "THE CARRY MACHINE - deadlocked.gg",
+  "language": 0,
+  "updated": 1797276504,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     3776945997,
+     968099481,
+     754480263,
+     7409189,
+     3074274290,
+     3970837787
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     2829638276,
+     1710079648,
+     2566692615,
+     1998374645
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     395944548,
+     2603935618,
+     2081037738,
+     876563814,
+     2951612397,
+     787198704,
+     3261353684
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     2121044373,
+     1047818222,
+     2163598980,
+     3140772621,
+     1378931225
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     2519598785,
+     3005970438,
+     343572757,
+     1193964439,
+     2717651715,
+     915014646,
+     1797283378
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     3357231760,
+     1427630806,
+     865846625,
+     1662311306,
+     1955841979,
+     3491236900,
+     2417568017
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069752,
+  "name": "HERE'S SHONNY!!! (krisper's special)",
+  "language": 0,
+  "updated": 1797276030,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lanes and shiiiiii",
+    "optional": false,
+    "items": [
+     2829638276,
+     3776945997,
+     968099481,
+     1439347412,
+     2566692615,
+     754480263,
+     876563814,
+     380806748
+    ]
+   },
+   {
+    "name": "MAKE THEM PAY",
+    "optional": true,
+    "items": [
+     1254091416,
+     2603935618,
+     3491236900,
+     1955841979,
+     1414025773,
+     2061878743,
+     619484391,
+     1813726886
+    ]
+   },
+   {
+    "name": "in the middle of it all",
+    "optional": false,
+    "items": [
+     3074274290,
+     2947183272,
+     3261353684,
+     787198704,
+     1427630806,
+     1193964439,
+     7409189,
+     2081037738
+    ]
+   },
+   {
+    "name": "Late stuff",
+    "optional": false,
+    "items": [
+     915014646,
+     2519598785,
+     2717651715,
+     3577481646,
+     3005970438,
+     395944548,
+     343572757
+    ]
+   },
+   {
+    "name": "great to have!",
+    "optional": true,
+    "items": [
+     3190916303,
+     2121044373,
+     1150006784,
+     3361811174,
+     865846625
+    ]
+   },
+   {
+    "name": "active heals",
+    "optional": true,
+    "items": [
+     1710079648,
+     2956256701,
+     1804594021,
+     2059712766
+    ]
+   },
+   {
+    "name": "EGG.",
+    "optional": true,
+    "items": [
+     2462046703
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069679,
+  "name": "Szatańskie pięsści",
+  "language": 12,
+  "updated": 1797273926,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1437614329,
+     3633614685,
+     968099481,
+     26002154,
+     1998374645,
+     465043967,
+     395867183
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     1252627263,
+     7409189,
+     1763073141,
+     2081037738,
+     3970837787,
+     2951612397,
+     3190916303,
+     800008313
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2519598785,
+     3005970438,
+     2407781327,
+     2717651715,
+     3919289022,
+     2121044373
+    ]
+   }
+  ]
+ }
+]

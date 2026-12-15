@@ -1,0 +1,764 @@
+[
+ {
+  "id": 317846,
+  "name": "Vyper - Hybrid Build [58% WR] [tracklock.gg]",
+  "language": 0,
+  "updated": 1797293103,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1342610602,
+     1235347618,
+     968099481,
+     7409189,
+     84321454,
+     2971868509,
+     811521119,
+     668299740
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3647584222,
+     2739107182,
+     334300056,
+     3919289022
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     3357231760,
+     2163598980,
+     1113837674,
+     673001892
+    ]
+   },
+   {
+    "name": "Defensives",
+    "optional": true,
+    "items": [
+     112198670,
+     3731635960,
+     1644605047,
+     1955841979,
+     3491236900
+    ]
+   },
+   {
+    "name": "Early Options",
+    "optional": true,
+    "items": [
+     1672893796,
+     1009965641,
+     499683006,
+     4104549924,
+     2407033488
+    ]
+   },
+   {
+    "name": "Late Options",
+    "optional": true,
+    "items": [
+     2095565695,
+     710436191,
+     1055679805,
+     2480592370,
+     1396247347
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070043,
+  "name": "Deespo Main Build DAGGERS",
+  "language": 0,
+  "updated": 1797282992,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game L>R",
+    "optional": false,
+    "items": [
+     3776945997,
+     3633614685,
+     968099481,
+     787198704,
+     380806748
+    ]
+   },
+   {
+    "name": "Mid Game L>R",
+    "optional": false,
+    "items": [
+     3970837787,
+     3585132399,
+     1292979587,
+     2081037738,
+     876563814,
+     3261353684
+    ]
+   },
+   {
+    "name": "Late Game L>R",
+    "optional": false,
+    "items": [
+     915014646,
+     2519598785,
+     3005970438,
+     1797283378,
+     3577481646
+    ]
+   },
+   {
+    "name": "SITUATIONAL",
+    "optional": false,
+    "items": [
+     3140772621,
+     2163598980,
+     1644605047,
+     3731635960,
+     343572757,
+     2121044373,
+     630839635
+    ]
+   }
+  ]
+ },
+ {
+  "id": 722341,
+  "name": "CARRY LIZARD [NEW PATCH] - deadlocked.gg",
+  "language": 0,
+  "updated": 1797276523,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     1342610602,
+     968099481,
+     668299740,
+     7409189,
+     84321454,
+     3647584222
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     2971868509,
+     4104549924,
+     1672893796,
+     112198670,
+     1644605047,
+     4139877411,
+     2829638276,
+     2603935618
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     1235347618,
+     2739107182,
+     811521119,
+     499683006,
+     1047818222,
+     3919289022
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     2163598980,
+     3731635960,
+     334300056,
+     1414025773,
+     2095565695,
+     3140772621,
+     1378931225,
+     3585132399
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     3357231760,
+     1055679805,
+     1396247347,
+     2480592370,
+     1113837674
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     710436191,
+     673001892,
+     2519598785,
+     2037039379,
+     865846625,
+     1955841979,
+     951866250,
+     3491236900
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069690,
+  "name": "You'll Cowards Don't Even Smoke Crack (Vyper)",
+  "language": 0,
+  "updated": 1797274279,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game Wiggle Worm",
+    "optional": false,
+    "items": [
+     1009965641,
+     1342610602,
+     668299740,
+     2829638276,
+     1672893796
+    ]
+   },
+   {
+    "name": "Split Shot",
+    "optional": false,
+    "items": [
+     3647584222
+    ]
+   },
+   {
+    "name": "It's green stuff",
+    "optional": false,
+    "items": [
+     112198670,
+     876563814,
+     499683006
+    ]
+   },
+   {
+    "name": "More gun / Gun Upgrades",
+    "optional": false,
+    "items": [
+     4104549924,
+     2407033488,
+     2971868509,
+     84321454,
+     2739107182,
+     811521119
+    ]
+   },
+   {
+    "name": "The Holy Trinity",
+    "optional": false,
+    "items": [
+     2480592370,
+     365620721,
+     2226497419
+    ]
+   },
+   {
+    "name": "T3Venom",
+    "optional": false,
+    "items": [
+     2519598785
+    ]
+   },
+   {
+    "name": "Bigger Greens (Don't build too many)",
+    "optional": false,
+    "items": [
+     2163598980,
+     334300056,
+     3585132399,
+     3357231760,
+     2037039379
+    ]
+   },
+   {
+    "name": "Even more big gun",
+    "optional": false,
+    "items": [
+     1396247347,
+     1113837674,
+     673001892
+    ]
+   },
+   {
+    "name": "Upgrade your stuff or sell it idk",
+    "optional": false,
+    "items": [
+     3919289022,
+     710436191
+    ]
+   },
+   {
+    "name": "Dumb Counter greens you will have to buy eventually",
+    "optional": false,
+    "items": [
+     1414025773,
+     3731635960,
+     1047818222
+    ]
+   },
+   {
+    "name": "Evil Sneaky Snake Technology",
+    "optional": false,
+    "items": [
+     865958998,
+     1798666702
+    ]
+   },
+   {
+    "name": "Never buy L-R that shit sucks",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069686,
+  "name": "Slither",
+  "language": 0,
+  "updated": 1797274087,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane",
+    "optional": false,
+    "items": [
+     1342610602,
+     1235347618,
+     811521119,
+     3647584222,
+     4139877411,
+     334300056
+    ]
+   },
+   {
+    "name": "Lane Optional",
+    "optional": true,
+    "items": [
+     968099481,
+     7409189,
+     2971868509,
+     84321454
+    ]
+   },
+   {
+    "name": "Mid Core",
+    "optional": false,
+    "items": [
+     2739107182,
+     2221211450,
+     3919289022
+    ]
+   },
+   {
+    "name": "Gun Optional",
+    "optional": true,
+    "items": [
+     2407033488,
+     3696726732,
+     4104549924
+    ]
+   },
+   {
+    "name": "6k Gun",
+    "optional": false,
+    "items": [
+     1113837674,
+     2480592370,
+     710436191,
+     673001892,
+     339443430,
+     365620721,
+     3884003354,
+     1396247347,
+     2226497419
+    ]
+   },
+   {
+    "name": "6k Green",
+    "optional": false,
+    "items": [
+     3357231760,
+     2820116164,
+     1055679805,
+     1250307611,
+     3361811174,
+     1955841979,
+     2037039379,
+     3491236900
+    ]
+   },
+   {
+    "name": "Sprit",
+    "optional": true,
+    "items": [
+     754480263,
+     343572757,
+     1813726886,
+     2519598785,
+     3812615317,
+     2800629741,
+     1254091416,
+     2417568017
+    ]
+   },
+   {
+    "name": "Green Optionals",
+    "optional": true,
+    "items": [
+     3731635960,
+     1047818222,
+     2603935618,
+     805079544,
+     1378931225,
+     3140772621,
+     112198670,
+     1644605047,
+     2163598980
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069571,
+  "name": "Gooses gun vyper [:",
+  "language": 0,
+  "updated": 1797271263,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Start your lane",
+    "optional": false,
+    "items": [
+     1342610602,
+     1235347618,
+     968099481,
+     7409189,
+     84321454,
+     2971868509
+    ]
+   },
+   {
+    "name": "Green",
+    "optional": true,
+    "items": [
+     2829638276,
+     1672893796
+    ]
+   },
+   {
+    "name": "Towards the end of lane",
+    "optional": false,
+    "items": [
+     811521119,
+     3403085434,
+     3585132399
+    ]
+   },
+   {
+    "name": "Wobo Combo",
+    "optional": false,
+    "items": [
+     2739107182,
+     3919289022,
+     2480592370
+    ]
+   },
+   {
+    "name": "ONLY BUY AFTER RICO",
+    "optional": true,
+    "items": [
+     3647584222,
+     2163598980
+    ]
+   },
+   {
+    "name": "Starting to finish the build",
+    "optional": false,
+    "items": [
+     710436191,
+     1396247347,
+     2226497419
+    ]
+   },
+   {
+    "name": "Defensive T4s",
+    "optional": false,
+    "items": [
+     1113837674,
+     2037039379,
+     865846625
+    ]
+   },
+   {
+    "name": "Stun-lock ALMOST ALWAYS BUY UNSTOP STAT",
+    "optional": true,
+    "items": [
+     3357231760,
+     951866250
+    ]
+   },
+   {
+    "name": "I dont like these.",
+    "optional": true,
+    "items": [
+     1282141666,
+     673001892,
+     365620721
+    ]
+   },
+   {
+    "name": "VERY niche",
+    "optional": true,
+    "items": [
+     3884003354,
+     3491236900,
+     1813726886,
+     2462046703,
+     1976391348,
+     2519598785
+    ]
+   },
+   {
+    "name": "If enemy has slows, buy enduring before fortitude",
+    "optional": true,
+    "items": [
+     3399065363,
+     2447176615,
+     1250307611
+    ]
+   },
+   {
+    "name": "Replace  fortitude",
+    "optional": true,
+    "items": [
+     334300056,
+     3731635960,
+     1055679805
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069565,
+  "name": "lash lover",
+  "language": 0,
+  "updated": 1797271101,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game L -> R",
+    "optional": false,
+    "items": [
+     1342610602,
+     3633614685,
+     668299740,
+     811521119,
+     4104549924,
+     3647584222
+    ]
+   },
+   {
+    "name": "usually burst first but fort first is ok",
+    "optional": false,
+    "items": [
+     2739107182,
+     3919289022,
+     3585132399,
+     710436191
+    ]
+   },
+   {
+    "name": "bread and butter",
+    "optional": false,
+    "items": [
+     365620721,
+     3357231760
+    ]
+   },
+   {
+    "name": "REAL bad lane",
+    "optional": true,
+    "items": [
+     2829638276,
+     1009965641
+    ]
+   },
+   {
+    "name": "some green items if your a baby",
+    "optional": true,
+    "items": [
+     1672893796,
+     4204808176,
+     499683006,
+     334300056,
+     3270001687,
+     3731635960,
+     2163598980,
+     1235347618,
+     3140772621
+    ]
+   },
+   {
+    "name": "Late Game prio L -> R",
+    "optional": false,
+    "items": [
+     1113837674,
+     2480592370,
+     1282141666,
+     1396247347,
+     1055679805,
+     951866250,
+     673001892,
+     2226497419,
+     865846625,
+     2519598785,
+     2095565695
+    ]
+   },
+   {
+    "name": "idk why people but these apart from bullet res shredder (buy if you think you need it tho)",
+    "optional": false,
+    "items": [
+     3696726732,
+     2407033488,
+     968099481,
+     2971868509,
+     7409189
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1036547,
+  "name": "Drive by Gorganing bih",
+  "language": 0,
+  "updated": 1797270762,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Ow",
+    "optional": false,
+    "items": [
+     2829638276,
+     1672893796,
+     4204808176
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     1342610602,
+     668299740,
+     1235347618,
+     3399065363,
+     2447176615,
+     2407033488,
+     1644605047,
+     3647584222,
+     2739107182,
+     2095565695,
+     2678489038
+    ]
+   },
+   {
+    "name": "Kills",
+    "optional": true,
+    "items": [
+     3074274290,
+     365620721
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2037039379,
+     2480592370,
+     1113837674,
+     673001892,
+     334300056,
+     951866250,
+     1396247347,
+     1055679805
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     2617435668,
+     619484391,
+     1254091416,
+     2603935618,
+     2061878743,
+     499683006,
+     865846625
+    ]
+   },
+   {
+    "name": "Category 6",
+    "optional": true,
+    "items": [
+     493591231,
+     1152158042,
+     1798666702,
+     709540378,
+     2064029594,
+     2481177645,
+     98582110,
+     3977876567,
+     84321454,
+     787198704,
+     3919289022,
+     3696726732
+    ]
+   },
+   {
+    "name": "Greens",
+    "optional": true,
+    "items": [
+     2163598980,
+     1378931225,
+     112198670,
+     805079544,
+     1047818222,
+     3357231760,
+     3731635960,
+     1955841979,
+     3491236900,
+     1414025773,
+     3270001687
+    ]
+   }
+  ]
+ }
+]

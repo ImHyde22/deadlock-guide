@@ -1,0 +1,732 @@
+[
+ {
+  "id": 923536,
+  "name": "INFERNUS REND AND BURN [54% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289504,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     968099481,
+     1548066885,
+     7409189,
+     2951612397,
+     876563814,
+     2081037738
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     1672893796,
+     2603935618,
+     3776945997,
+     112198670,
+     805079544,
+     2829638276
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     3696726732,
+     1144549437,
+     2717651715,
+     3005970438,
+     4075861416
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     2356412290,
+     2447176615,
+     3270001687,
+     1047818222,
+     3731635960,
+     1414025773
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     2226497419,
+     2519598785,
+     1113837674,
+     343572757,
+     1797283378,
+     865846625
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     2037039379,
+     1955841979,
+     951866250,
+     3357231760,
+     2163598980,
+     1250307611
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1068483,
+  "name": "MansGotTans",
+  "language": 0,
+  "updated": 1797284523,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1548066885,
+     668299740,
+     2356412290,
+     2739107182,
+     968099481,
+     3776945997,
+     3399065363,
+     7409189,
+     2951612397,
+     84321454,
+     876563814
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2603935618,
+     2447176615,
+     3696726732,
+     2519598785,
+     3005970438,
+     787198704
+    ]
+   },
+   {
+    "name": "Utility",
+    "optional": true,
+    "items": [
+     1925087134,
+     1813726886,
+     1254091416,
+     2922054143,
+     2061878743
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1250307611,
+     2226497419,
+     2717651715,
+     1113837674,
+     3919289022
+    ]
+   },
+   {
+    "name": "thats some GOOD shit",
+    "optional": true,
+    "items": [
+     951866250,
+     3491236900,
+     2037039379,
+     865846625,
+     2480592370,
+     343572757,
+     3884003354,
+     1219329868,
+     2142980412,
+     2081037738
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070001,
+  "name": "Gunfernus Afterburn",
+  "language": 0,
+  "updated": 1797282205,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     668299740,
+     968099481,
+     1548066885,
+     7409189,
+     2603935618,
+     1144549437,
+     2356412290
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": true,
+    "items": [
+     2829638276,
+     1710079648,
+     4204808176,
+     1235347618
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2081037738,
+     876563814,
+     3696726732,
+     4104549924,
+     4075861416,
+     3005970438,
+     2739107182
+    ]
+   },
+   {
+    "name": "Cooldowns",
+    "optional": true,
+    "items": [
+     2951612397,
+     3776945997,
+     2717651715,
+     787198704
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2519598785,
+     2480592370,
+     2226497419,
+     865846625,
+     3919289022,
+     1055679805,
+     3884003354
+    ]
+   },
+   {
+    "name": "Early Counters",
+    "optional": true,
+    "items": [
+     1925087134,
+     3731635960,
+     1414025773
+    ]
+   },
+   {
+    "name": "Resists",
+    "optional": true,
+    "items": [
+     112198670,
+     951866250,
+     2037039379,
+     3491236900,
+     1955841979,
+     2163598980,
+     1378931225
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     1254091416,
+     2533252781,
+     3357231760,
+     3270001687
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069489,
+  "name": "Burning Backshots Infernus Spirit Build",
+  "language": 0,
+  "updated": 1797280725,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     968099481,
+     1548066885,
+     668299740,
+     4104549924,
+     7409189,
+     2951612397,
+     84321454,
+     2356412290,
+     2081037738,
+     876563814,
+     2739107182,
+     2717651715,
+     3696726732,
+     2480592370,
+     2519598785,
+     343572757,
+     2226497419,
+     3005970438,
+     3919289022,
+     865846625
+    ]
+   },
+   {
+    "name": "Other Gun",
+    "optional": true,
+    "items": [
+     26002154,
+     1144549437,
+     1770441818,
+     4075861416,
+     3884003354,
+     800008313
+    ]
+   },
+   {
+    "name": "Other Gun",
+    "optional": true,
+    "items": [
+     2922054143,
+     1813726886,
+     1254091416,
+     2061878743,
+     1414025773,
+     3731635960
+    ]
+   },
+   {
+    "name": "Other Spirit",
+    "optional": true,
+    "items": [
+     465043967,
+     3776945997,
+     1998374645,
+     380806748,
+     3261353684,
+     3190916303,
+     2121044373,
+     787198704,
+     1292979587,
+     493591231,
+     915014646
+    ]
+   },
+   {
+    "name": "Other Greens",
+    "optional": true,
+    "items": [
+     3633614685,
+     3399065363,
+     1437614329,
+     2447176615,
+     2603935618,
+     1252627263,
+     3585132399,
+     2163598980,
+     1371725689,
+     1250307611,
+     3028234315,
+     1955841979
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069911,
+  "name": "noob infernus",
+  "language": 0,
+  "updated": 1797279696,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1548066885,
+     668299740,
+     3776945997,
+     2829638276,
+     2356412290
+    ]
+   },
+   {
+    "name": "optional",
+    "optional": false,
+    "items": [
+     968099481
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     84321454,
+     7409189,
+     1144549437,
+     876563814,
+     2603935618
+    ]
+   },
+   {
+    "name": "optional",
+    "optional": false,
+    "items": [
+     2447176615,
+     4104549924,
+     2951612397
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     3005970438,
+     2480592370,
+     2226497419,
+     3919289022,
+     865846625
+    ]
+   },
+   {
+    "name": "optional",
+    "optional": false,
+    "items": [
+     1427630806,
+     2519598785,
+     343572757
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1051958,
+  "name": "Toxic Afterburn - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797279208,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     968099481,
+     668299740,
+     7409189,
+     1548066885,
+     2603935618,
+     4104549924
+    ]
+   },
+   {
+    "name": "Early Game / Lane – Situational",
+    "optional": true,
+    "items": [
+     2829638276,
+     1672893796,
+     1235347618
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     787198704,
+     2356412290,
+     876563814,
+     2951612397,
+     2081037738,
+     3696726732
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     3776945997,
+     3970837787,
+     2739107182,
+     1644605047,
+     2447176615
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     3731635960,
+     2717651715,
+     2226497419,
+     3005970438
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     2519598785,
+     2480592370,
+     1144549437,
+     2163598980
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     1414025773,
+     1378931225,
+     1955841979,
+     1047818222
+    ]
+   },
+   {
+    "name": "How to play Toxic Afterburn",
+    "optional": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 949174,
+  "name": "twitch.tv/rumple32_ Ult Infernus",
+  "language": 0,
+  "updated": 1797278505,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     1672893796,
+     968099481,
+     1009965641,
+     1710079648,
+     2603935618,
+     876563814,
+     787198704,
+     2081037738,
+     805079544,
+     112198670,
+     2356412290,
+     1150006784
+    ]
+   },
+   {
+    "name": "Core late",
+    "optional": false,
+    "items": [
+     2226497419,
+     3731635960,
+     3270001687,
+     2533252781,
+     3005970438
+    ]
+   },
+   {
+    "name": "Late options",
+    "optional": true,
+    "items": [
+     3261353684,
+     1955841979,
+     3491236900,
+     915014646,
+     2519598785,
+     1193964439
+    ]
+   },
+   {
+    "name": "Bis defensives",
+    "optional": true,
+    "items": [
+     951866250,
+     3028234315,
+     1371725689,
+     1797283378,
+     3361811174
+    ]
+   },
+   {
+    "name": "Other dmg options",
+    "optional": true,
+    "items": [
+     4104549924,
+     4075861416,
+     3696726732,
+     673001892,
+     2480592370,
+     3884003354
+    ]
+   },
+   {
+    "name": "Imbue",
+    "optional": true,
+    "items": [
+     754480263,
+     380806748,
+     2951612397,
+     2717651715
+    ]
+   },
+   {
+    "name": "Other",
+    "optional": true,
+    "items": [
+     3970837787,
+     1644605047,
+     2447176615,
+     1414025773,
+     1378931225,
+     2820116164,
+     2163598980
+    ]
+   }
+  ]
+ },
+ {
+  "id": 756887,
+  "name": "twitch.tv/rumple32_ Dash Fernus",
+  "language": 0,
+  "updated": 1797278492,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1672893796,
+     968099481,
+     1009965641,
+     1710079648,
+     2603935618,
+     876563814,
+     787198704,
+     2081037738,
+     1548066885,
+     805079544,
+     112198670
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     2829638276
+    ]
+   },
+   {
+    "name": "If needed",
+    "optional": true,
+    "items": [
+     3270001687,
+     3731635960,
+     1414025773,
+     2447176615
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     668299740,
+     3696726732,
+     2356412290,
+     4104549924,
+     2226497419,
+     4075861416,
+     3005970438,
+     2533252781
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2480592370,
+     673001892,
+     3491236900,
+     3884003354,
+     1955841979,
+     2519598785
+    ]
+   },
+   {
+    "name": "Alternate Defensive options",
+    "optional": true,
+    "items": [
+     2163598980,
+     3357231760,
+     2417568017,
+     3028234315,
+     1250307611,
+     1113837674
+    ]
+   },
+   {
+    "name": "Dmg upgrades",
+    "optional": true,
+    "items": [
+     2739107182,
+     989206714,
+     710436191,
+     343572757
+    ]
+   },
+   {
+    "name": "Defensives late",
+    "optional": true,
+    "items": [
+     1047818222,
+     1644605047,
+     3970837787,
+     1378931225,
+     3140772621,
+     1797283378,
+     1662311306,
+     951866250
+    ]
+   },
+   {
+    "name": "Other",
+    "optional": true,
+    "items": [
+     754480263,
+     7409189,
+     1925087134,
+     2951612397,
+     1813726886,
+     380806748,
+     2717651715,
+     1193964439,
+     677738769,
+     2820116164
+    ]
+   }
+  ]
+ }
+]

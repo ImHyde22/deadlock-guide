@@ -1,0 +1,833 @@
+[
+ {
+  "id": 870132,
+  "name": "Rep's Mega Ass Baby Lane 0 Kills Holliday",
+  "language": 0,
+  "updated": 1797290042,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Bouncing on it",
+    "optional": false,
+    "items": [
+     968099481,
+     3776945997,
+     84321454,
+     3399065363,
+     3074274290,
+     787198704,
+     4139877411,
+     334300056
+    ]
+   },
+   {
+    "name": "FIIIIIIIIIIIIIIIINE",
+    "optional": true,
+    "items": [
+     1710079648,
+     3862866912,
+     1672893796,
+     1644605047
+    ]
+   },
+   {
+    "name": "Cowboy Thanos",
+    "optional": false,
+    "items": [
+     380806748,
+     1292979587,
+     1998374645,
+     2951612397,
+     2717651715,
+     3261353684,
+     2121044373,
+     3919289022,
+     2081037738,
+     3005970438,
+     915014646,
+     2519598785
+    ]
+   },
+   {
+    "name": "Bang (4.8k gun)",
+    "optional": true,
+    "items": [
+     1763073141,
+     2010028405,
+     395867183,
+     1932939246,
+     4053935515,
+     3884003354
+    ]
+   },
+   {
+    "name": "Man I fucking hate that guy",
+    "optional": true,
+    "items": [
+     1925087134,
+     1813726886,
+     1254091416,
+     619484391,
+     2142980412,
+     2617435668
+    ]
+   },
+   {
+    "name": "When i'm feeding",
+    "optional": true,
+    "items": [
+     857669956,
+     1662311306,
+     1047818222,
+     1955841979,
+     3361811174,
+     2447176615,
+     1250307611,
+     3491236900,
+     951866250,
+     1378931225
+    ]
+   },
+   {
+    "name": "Forbidden Tech",
+    "optional": false,
+    "items": [
+     1804594021,
+     1371725689
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923535,
+  "name": "HOLLIDAY BARREL SPAM [55% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289500,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     3862866912,
+     3776945997,
+     968099481,
+     787198704,
+     1763073141,
+     4139877411
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     1672893796,
+     465043967,
+     3077079169,
+     1009965641,
+     3399065363,
+     3970837787
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     2951612397,
+     380806748,
+     2717651715,
+     3261353684
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     2081037738,
+     2121044373,
+     3585132399,
+     1414025773,
+     334300056,
+     1813726886,
+     2603935618
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     3005970438,
+     343572757,
+     3577481646,
+     915014646,
+     2820116164,
+     2519598785
+    ]
+   },
+   {
+    "name": "Stay alive",
+    "optional": true,
+    "items": [
+     3361811174,
+     951866250,
+     1955841979,
+     3731635960,
+     1644605047,
+     2163598980
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1067888,
+  "name": "spirit",
+  "language": 0,
+  "updated": 1797283266,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Laning",
+    "optional": false,
+    "items": [
+     3776945997,
+     968099481,
+     3399065363,
+     7409189
+    ]
+   },
+   {
+    "name": "Roaming",
+    "optional": false,
+    "items": [
+     3074274290,
+     787198704,
+     1998374645,
+     4139877411,
+     1763073141,
+     1144549437
+    ]
+   },
+   {
+    "name": "Mid-Game",
+    "optional": false,
+    "items": [
+     4075861416,
+     2519598785,
+     334300056,
+     2121044373
+    ]
+   },
+   {
+    "name": "Late-Game",
+    "optional": false,
+    "items": [
+     3731635960,
+     2081037738,
+     2951612397,
+     3005970438
+    ]
+   },
+   {
+    "name": "Later-Game",
+    "optional": false,
+    "items": [
+     2717651715,
+     1770441818,
+     343572757,
+     3884003354
+    ]
+   },
+   {
+    "name": "Latest-Game",
+    "optional": false,
+    "items": [
+     3361811174,
+     915014646,
+     677738769,
+     3261353684,
+     380806748
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "bullshit",
+    "optional": true,
+    "items": [
+     1254091416,
+     619484391,
+     2061878743,
+     2617435668,
+     1644605047,
+     4204808176,
+     112198670,
+     2163598980,
+     951866250,
+     1813726886,
+     2226497419,
+     1925087134,
+     1219329868,
+     2533252781,
+     3361075077,
+     1672893796,
+     805079544,
+     1378931225,
+     1414025773,
+     2447176615,
+     1113837674,
+     1662311306,
+     1804594021,
+     1371725689,
+     1047818222,
+     1710079648,
+     2922054143,
+     1009965641,
+     1932939246,
+     3696726732,
+     2108215830,
+     710436191,
+     1152158042,
+     2142980412,
+     3862866912,
+     2037039379,
+     1055679805,
+     2480592370,
+     1396247347,
+     365620721,
+     3491236900,
+     865846625,
+     1250307611,
+     1955841979,
+     2221211450,
+     2800629741,
+     3357231760
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1067053,
+  "name": "This town, just ain't big enough..",
+  "language": 0,
+  "updated": 1797277497,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "LANER (choose)",
+    "optional": true,
+    "items": [
+     3862866912,
+     1672893796
+    ]
+   },
+   {
+    "name": "Early.",
+    "optional": false,
+    "items": [
+     3776945997,
+     3970837787,
+     787198704
+    ]
+   },
+   {
+    "name": "CHOOSE",
+    "optional": false,
+    "items": [
+     7409189,
+     1813726886
+    ]
+   },
+   {
+    "name": "erm",
+    "optional": false,
+    "items": [
+     4139877411,
+     1976391348
+    ]
+   },
+   {
+    "name": "No Enchanters?",
+    "optional": true,
+    "items": [
+     1644605047,
+     112198670
+    ]
+   },
+   {
+    "name": "Yeah!",
+    "optional": false,
+    "items": [
+     1763073141
+    ]
+   },
+   {
+    "name": "Choose",
+    "optional": false,
+    "items": [
+     1414025773,
+     3731635960
+    ]
+   },
+   {
+    "name": "The courageous",
+    "optional": false,
+    "items": [
+     3190916303,
+     334300056,
+     2121044373,
+     26002154,
+     3812615317,
+     2951612397,
+     2717651715,
+     3357231760
+    ]
+   },
+   {
+    "name": "Laterrr",
+    "optional": false,
+    "items": [
+     2417568017,
+     865958998,
+     3361811174,
+     915014646
+    ]
+   },
+   {
+    "name": "para/cheees chasers",
+    "optional": true,
+    "items": [
+     1955841979,
+     3270001687
+    ]
+   },
+   {
+    "name": "I NEED HELPPP",
+    "optional": true,
+    "items": [
+     4204808176,
+     395944548,
+     1710079648
+    ]
+   },
+   {
+    "name": "rare",
+    "optional": true,
+    "items": [
+     619484391
+    ]
+   },
+   {
+    "name": "Other items you may want",
+    "optional": true,
+    "items": [
+     2603935618,
+     343572757,
+     2533252781,
+     2519598785,
+     1798666702,
+     677738769,
+     2142980412,
+     3005970438,
+     2820116164
+    ]
+   },
+   {
+    "name": "hmm..",
+    "optional": true,
+    "items": [
+     1932939246,
+     2152872419,
+     395867183,
+     2064029594
+    ]
+   },
+   {
+    "name": "Test!!!",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069748,
+  "name": "Копия «[ABL (TWITCH ABLKZ)]»",
+  "language": 8,
+  "updated": 1797275980,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3077079169,
+     3776945997,
+     1235347618,
+     787198704,
+     2971868509,
+     1763073141,
+     3331811235
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     2152872419,
+     4104549924,
+     2356412290,
+     1770441818,
+     2678489038,
+     365620721,
+     499683006,
+     1055679805,
+     2221211450,
+     1396247347
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1955841979,
+     2037039379,
+     3491236900
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     673001892,
+     1113837674,
+     2480592370,
+     3884003354
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069727,
+  "name": "Gun Holliday",
+  "language": 0,
+  "updated": 1797275414,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     3862866912,
+     3776945997,
+     787198704,
+     84321454,
+     1235347618,
+     668299740,
+     4104549924
+    ]
+   },
+   {
+    "name": "struggling",
+    "optional": true,
+    "items": [
+     112198670,
+     1644605047
+    ]
+   },
+   {
+    "name": "Lane options",
+    "optional": true,
+    "items": [
+     1672893796,
+     4204808176,
+     2922054143
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     1998374645,
+     2356412290,
+     3331811235,
+     2152872419,
+     2678489038,
+     2108215830,
+     2221211450
+    ]
+   },
+   {
+    "name": "greens",
+    "optional": false,
+    "items": [
+     3731635960,
+     1414025773,
+     3585132399
+    ]
+   },
+   {
+    "name": "Spirit options",
+    "optional": true,
+    "items": [
+     2121044373,
+     2717651715
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1396247347,
+     1055679805,
+     3919289022,
+     2226497419,
+     1282141666,
+     1955841979,
+     951866250
+    ]
+   },
+   {
+    "name": "Situational",
+    "optional": true,
+    "items": [
+     673001892,
+     1113837674,
+     365620721,
+     3884003354,
+     710436191
+    ]
+   },
+   {
+    "name": "Counter Items",
+    "optional": true,
+    "items": [
+     2163598980,
+     1925087134,
+     2061878743,
+     2617435668,
+     1378931225,
+     2603935618,
+     2037039379,
+     3491236900,
+     1813726886,
+     1152158042,
+     1254091416,
+     2533252781
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1037842,
+  "name": "GunDash Holliday L->R",
+  "language": 0,
+  "updated": 1797269906,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Sell Later",
+    "optional": true,
+    "items": [
+     1009965641
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     2010028405,
+     3776945997,
+     1235347618,
+     787198704,
+     2971868509,
+     1763073141,
+     3077079169,
+     668299740,
+     4139877411
+    ]
+   },
+   {
+    "name": "Optional",
+    "optional": true,
+    "items": [
+     3731635960
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     334300056,
+     4104549924,
+     2356412290,
+     2152872419,
+     84321454,
+     2678489038,
+     499683006,
+     1055679805
+    ]
+   },
+   {
+    "name": "Optional Mid Game",
+    "optional": true,
+    "items": [
+     1770441818,
+     1292979587,
+     4053935515,
+     1414025773
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2221211450,
+     1396247347,
+     3919289022,
+     365620721,
+     3884003354
+    ]
+   },
+   {
+    "name": "Optional Late Game",
+    "optional": true,
+    "items": [
+     915014646,
+     673001892,
+     1113837674,
+     2480592370,
+     2037039379,
+     3491236900,
+     1955841979
+    ]
+   },
+   {
+    "name": "Optional",
+    "optional": true,
+    "items": [
+     2800629741
+    ]
+   }
+  ]
+ },
+ {
+  "id": 866325,
+  "name": "951 tempo holliday",
+  "language": 6,
+  "updated": 1797263446,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3862866912,
+     3776945997
+    ]
+   },
+   {
+    "name": "pick 1",
+    "optional": true,
+    "items": [
+     7409189,
+     1813726886
+    ]
+   },
+   {
+    "name": "类别 8",
+    "optional": false,
+    "items": [
+     787198704,
+     1763073141,
+     3633614685,
+     4139877411,
+     3731635960,
+     1219329868,
+     380806748
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     3261353684,
+     1798666702,
+     2717651715,
+     2142980412,
+     915014646,
+     2617435668,
+     951866250,
+     3361811174,
+     2820116164,
+     2519598785
+    ]
+   },
+   {
+    "name": "dmg",
+    "optional": true,
+    "items": [
+     1144549437,
+     395867183,
+     2121044373,
+     343572757,
+     3005970438,
+     3884003354
+    ]
+   },
+   {
+    "name": "life",
+    "optional": true,
+    "items": [
+     1414025773,
+     2163598980,
+     334300056,
+     1955841979,
+     3491236900,
+     2533252781,
+     3270001687
+    ]
+   },
+   {
+    "name": "support",
+    "optional": true,
+    "items": [
+     1662311306
+    ]
+   },
+   {
+    "name": "bigball",
+    "optional": true,
+    "items": [
+     2951612397
+    ]
+   },
+   {
+    "name": "类别 9",
+    "optional": true,
+    "items": [
+     3970837787,
+     2603935618,
+     1235347618
+    ]
+   }
+  ]
+ }
+]

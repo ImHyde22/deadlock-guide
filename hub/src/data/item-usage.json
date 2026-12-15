@@ -1,0 +1,7244 @@
+{
+ "7409189": {
+  "matches": 53671,
+  "winRate": 0.5034189785917907,
+  "buyAt": 756,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.996,
+    "winRate": 0.472
+   },
+   {
+    "id": 77,
+    "pickRate": 0.994,
+    "winRate": 0.515
+   },
+   {
+    "id": 1,
+    "pickRate": 0.97,
+    "winRate": 0.482
+   },
+   {
+    "id": 85,
+    "pickRate": 0.943,
+    "winRate": 0.528
+   },
+   {
+    "id": 86,
+    "pickRate": 0.879,
+    "winRate": 0.513
+   },
+   {
+    "id": 78,
+    "pickRate": 0.873,
+    "winRate": 0.459
+   },
+   {
+    "id": 17,
+    "pickRate": 0.853,
+    "winRate": 0.455
+   },
+   {
+    "id": 76,
+    "pickRate": 0.791,
+    "winRate": 0.517
+   }
+  ]
+ },
+ "26002154": {
+  "matches": 15947,
+  "winRate": 0.5043581864927572,
+  "buyAt": 786,
+  "heroes": [
+   {
+    "id": 6,
+    "pickRate": 0.975,
+    "winRate": 0.506
+   },
+   {
+    "id": 72,
+    "pickRate": 0.582,
+    "winRate": 0.533
+   },
+   {
+    "id": 64,
+    "pickRate": 0.515,
+    "winRate": 0.498
+   },
+   {
+    "id": 16,
+    "pickRate": 0.388,
+    "winRate": 0.509
+   },
+   {
+    "id": 65,
+    "pickRate": 0.305,
+    "winRate": 0.449
+   },
+   {
+    "id": 27,
+    "pickRate": 0.122,
+    "winRate": 0.559
+   },
+   {
+    "id": 35,
+    "pickRate": 0.089,
+    "winRate": 0.511
+   },
+   {
+    "id": 19,
+    "pickRate": 0.055,
+    "winRate": 0.498
+   }
+  ]
+ },
+ "84321454": {
+  "matches": 31356,
+  "winRate": 0.5095037632351065,
+  "buyAt": 520,
+  "heroes": [
+   {
+    "id": 7,
+    "pickRate": 1,
+    "winRate": 0.47
+   },
+   {
+    "id": 63,
+    "pickRate": 0.998,
+    "winRate": 0.473
+   },
+   {
+    "id": 25,
+    "pickRate": 0.962,
+    "winRate": 0.509
+   },
+   {
+    "id": 31,
+    "pickRate": 0.902,
+    "winRate": 0.543
+   },
+   {
+    "id": 18,
+    "pickRate": 0.88,
+    "winRate": 0.468
+   },
+   {
+    "id": 58,
+    "pickRate": 0.761,
+    "winRate": 0.538
+   },
+   {
+    "id": 87,
+    "pickRate": 0.57,
+    "winRate": 0.529
+   },
+   {
+    "id": 8,
+    "pickRate": 0.283,
+    "winRate": 0.493
+   }
+  ]
+ },
+ "98582110": {
+  "matches": 30281,
+  "winRate": 0.49971929592813974,
+  "buyAt": 392,
+  "heroes": [
+   {
+    "id": 64,
+    "pickRate": 0.972,
+    "winRate": 0.495
+   },
+   {
+    "id": 16,
+    "pickRate": 0.97,
+    "winRate": 0.493
+   },
+   {
+    "id": 80,
+    "pickRate": 0.968,
+    "winRate": 0.507
+   },
+   {
+    "id": 6,
+    "pickRate": 0.816,
+    "winRate": 0.505
+   },
+   {
+    "id": 15,
+    "pickRate": 0.772,
+    "winRate": 0.508
+   },
+   {
+    "id": 72,
+    "pickRate": 0.757,
+    "winRate": 0.493
+   },
+   {
+    "id": 27,
+    "pickRate": 0.589,
+    "winRate": 0.497
+   },
+   {
+    "id": 20,
+    "pickRate": 0.032,
+    "winRate": 0.41
+   }
+  ]
+ },
+ "112198670": {
+  "matches": 18085,
+  "winRate": 0.5022394249377937,
+  "buyAt": 768,
+  "heroes": [
+   {
+    "id": 81,
+    "pickRate": 0.845,
+    "winRate": 0.521
+   },
+   {
+    "id": 86,
+    "pickRate": 0.833,
+    "winRate": 0.519
+   },
+   {
+    "id": 58,
+    "pickRate": 0.309,
+    "winRate": 0.532
+   },
+   {
+    "id": 35,
+    "pickRate": 0.3,
+    "winRate": 0.483
+   },
+   {
+    "id": 63,
+    "pickRate": 0.293,
+    "winRate": 0.455
+   },
+   {
+    "id": 7,
+    "pickRate": 0.292,
+    "winRate": 0.494
+   },
+   {
+    "id": 76,
+    "pickRate": 0.282,
+    "winRate": 0.474
+   },
+   {
+    "id": 87,
+    "pickRate": 0.275,
+    "winRate": 0.502
+   }
+  ]
+ },
+ "334300056": {
+  "matches": 22411,
+  "winRate": 0.512337691312302,
+  "buyAt": 1043,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.983,
+    "winRate": 0.474
+   },
+   {
+    "id": 17,
+    "pickRate": 0.866,
+    "winRate": 0.471
+   },
+   {
+    "id": 76,
+    "pickRate": 0.779,
+    "winRate": 0.515
+   },
+   {
+    "id": 31,
+    "pickRate": 0.681,
+    "winRate": 0.556
+   },
+   {
+    "id": 58,
+    "pickRate": 0.572,
+    "winRate": 0.557
+   },
+   {
+    "id": 14,
+    "pickRate": 0.552,
+    "winRate": 0.507
+   },
+   {
+    "id": 10,
+    "pickRate": 0.267,
+    "winRate": 0.511
+   },
+   {
+    "id": 85,
+    "pickRate": 0.209,
+    "winRate": 0.488
+   }
+  ]
+ },
+ "339443430": {
+  "matches": 759,
+  "winRate": 0.6495388669301713,
+  "buyAt": 1818,
+  "heroes": [
+   {
+    "id": 80,
+    "pickRate": 0.054,
+    "winRate": 0.643
+   },
+   {
+    "id": 84,
+    "pickRate": 0.041,
+    "winRate": 0.615
+   },
+   {
+    "id": 65,
+    "pickRate": 0.025,
+    "winRate": 0.594
+   },
+   {
+    "id": 66,
+    "pickRate": 0.022,
+    "winRate": 0.75
+   },
+   {
+    "id": 58,
+    "pickRate": 0.017,
+    "winRate": 0.553
+   },
+   {
+    "id": 64,
+    "pickRate": 0.014,
+    "winRate": 0.629
+   },
+   {
+    "id": 25,
+    "pickRate": 0.012,
+    "winRate": 0.75
+   },
+   {
+    "id": 72,
+    "pickRate": 0.008,
+    "winRate": 0.667
+   }
+  ]
+ },
+ "343572757": {
+  "matches": 18805,
+  "winRate": 0.5650624833820792,
+  "buyAt": 1640,
+  "heroes": [
+   {
+    "id": 50,
+    "pickRate": 0.776,
+    "winRate": 0.493
+   },
+   {
+    "id": 63,
+    "pickRate": 0.708,
+    "winRate": 0.533
+   },
+   {
+    "id": 4,
+    "pickRate": 0.438,
+    "winRate": 0.578
+   },
+   {
+    "id": 60,
+    "pickRate": 0.394,
+    "winRate": 0.573
+   },
+   {
+    "id": 17,
+    "pickRate": 0.373,
+    "winRate": 0.542
+   },
+   {
+    "id": 85,
+    "pickRate": 0.329,
+    "winRate": 0.576
+   },
+   {
+    "id": 77,
+    "pickRate": 0.305,
+    "winRate": 0.612
+   },
+   {
+    "id": 10,
+    "pickRate": 0.205,
+    "winRate": 0.611
+   }
+  ]
+ },
+ "365620721": {
+  "matches": 2142,
+  "winRate": 0.5732959850606909,
+  "buyAt": 1492,
+  "heroes": [
+   {
+    "id": 14,
+    "pickRate": 0.116,
+    "winRate": 0.575
+   },
+   {
+    "id": 58,
+    "pickRate": 0.082,
+    "winRate": 0.621
+   },
+   {
+    "id": 16,
+    "pickRate": 0.066,
+    "winRate": 0.624
+   },
+   {
+    "id": 17,
+    "pickRate": 0.053,
+    "winRate": 0.579
+   },
+   {
+    "id": 10,
+    "pickRate": 0.05,
+    "winRate": 0.548
+   },
+   {
+    "id": 65,
+    "pickRate": 0.038,
+    "winRate": 0.564
+   },
+   {
+    "id": 35,
+    "pickRate": 0.032,
+    "winRate": 0.554
+   },
+   {
+    "id": 69,
+    "pickRate": 0.028,
+    "winRate": 0.508
+   }
+  ]
+ },
+ "380806748": {
+  "matches": 36855,
+  "winRate": 0.5132817799484466,
+  "buyAt": 1127,
+  "heroes": [
+   {
+    "id": 52,
+    "pickRate": 0.876,
+    "winRate": 0.467
+   },
+   {
+    "id": 4,
+    "pickRate": 0.83,
+    "winRate": 0.513
+   },
+   {
+    "id": 85,
+    "pickRate": 0.826,
+    "winRate": 0.528
+   },
+   {
+    "id": 50,
+    "pickRate": 0.672,
+    "winRate": 0.467
+   },
+   {
+    "id": 17,
+    "pickRate": 0.655,
+    "winRate": 0.464
+   },
+   {
+    "id": 11,
+    "pickRate": 0.631,
+    "winRate": 0.541
+   },
+   {
+    "id": 10,
+    "pickRate": 0.549,
+    "winRate": 0.509
+   },
+   {
+    "id": 77,
+    "pickRate": 0.543,
+    "winRate": 0.515
+   }
+  ]
+ },
+ "381961617": {
+  "matches": 8653,
+  "winRate": 0.5073384953195423,
+  "buyAt": 510,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.751,
+    "winRate": 0.504
+   },
+   {
+    "id": 20,
+    "pickRate": 0.485,
+    "winRate": 0.52
+   },
+   {
+    "id": 3,
+    "pickRate": 0.187,
+    "winRate": 0.516
+   },
+   {
+    "id": 58,
+    "pickRate": 0.052,
+    "winRate": 0.469
+   },
+   {
+    "id": 76,
+    "pickRate": 0.02,
+    "winRate": 0.489
+   },
+   {
+    "id": 66,
+    "pickRate": 0.018,
+    "winRate": 0.514
+   },
+   {
+    "id": 1,
+    "pickRate": 0.008,
+    "winRate": 0.563
+   },
+   {
+    "id": 64,
+    "pickRate": 0.006,
+    "winRate": 0.488
+   }
+  ]
+ },
+ "393974127": {
+  "matches": 7436,
+  "winRate": 0.5104895104895105,
+  "buyAt": 949,
+  "heroes": [
+   {
+    "id": 80,
+    "pickRate": 0.578,
+    "winRate": 0.533
+   },
+   {
+    "id": 65,
+    "pickRate": 0.518,
+    "winRate": 0.471
+   },
+   {
+    "id": 72,
+    "pickRate": 0.096,
+    "winRate": 0.493
+   },
+   {
+    "id": 84,
+    "pickRate": 0.063,
+    "winRate": 0.557
+   },
+   {
+    "id": 19,
+    "pickRate": 0.054,
+    "winRate": 0.529
+   },
+   {
+    "id": 64,
+    "pickRate": 0.038,
+    "winRate": 0.572
+   },
+   {
+    "id": 16,
+    "pickRate": 0.036,
+    "winRate": 0.553
+   },
+   {
+    "id": 25,
+    "pickRate": 0.034,
+    "winRate": 0.508
+   }
+  ]
+ },
+ "395867183": {
+  "matches": 13086,
+  "winRate": 0.49488002445361456,
+  "buyAt": 700,
+  "heroes": [
+   {
+    "id": 86,
+    "pickRate": 0.805,
+    "winRate": 0.512
+   },
+   {
+    "id": 27,
+    "pickRate": 0.767,
+    "winRate": 0.495
+   },
+   {
+    "id": 35,
+    "pickRate": 0.586,
+    "winRate": 0.478
+   },
+   {
+    "id": 76,
+    "pickRate": 0.518,
+    "winRate": 0.508
+   },
+   {
+    "id": 17,
+    "pickRate": 0.456,
+    "winRate": 0.476
+   },
+   {
+    "id": 50,
+    "pickRate": 0.164,
+    "winRate": 0.498
+   },
+   {
+    "id": 31,
+    "pickRate": 0.159,
+    "winRate": 0.532
+   },
+   {
+    "id": 10,
+    "pickRate": 0.142,
+    "winRate": 0.476
+   }
+  ]
+ },
+ "395944548": {
+  "matches": 13357,
+  "winRate": 0.5194280152728906,
+  "buyAt": 865,
+  "heroes": [
+   {
+    "id": 81,
+    "pickRate": 0.889,
+    "winRate": 0.517
+   },
+   {
+    "id": 18,
+    "pickRate": 0.859,
+    "winRate": 0.48
+   },
+   {
+    "id": 66,
+    "pickRate": 0.643,
+    "winRate": 0.519
+   },
+   {
+    "id": 88,
+    "pickRate": 0.468,
+    "winRate": 0.555
+   },
+   {
+    "id": 77,
+    "pickRate": 0.449,
+    "winRate": 0.554
+   },
+   {
+    "id": 76,
+    "pickRate": 0.387,
+    "winRate": 0.533
+   },
+   {
+    "id": 12,
+    "pickRate": 0.273,
+    "winRate": 0.443
+   },
+   {
+    "id": 27,
+    "pickRate": 0.241,
+    "winRate": 0.504
+   }
+  ]
+ },
+ "465043967": {
+  "matches": 26089,
+  "winRate": 0.49768101498715933,
+  "buyAt": 471,
+  "heroes": [
+   {
+    "id": 27,
+    "pickRate": 0.919,
+    "winRate": 0.49
+   },
+   {
+    "id": 16,
+    "pickRate": 0.89,
+    "winRate": 0.492
+   },
+   {
+    "id": 64,
+    "pickRate": 0.87,
+    "winRate": 0.5
+   },
+   {
+    "id": 15,
+    "pickRate": 0.861,
+    "winRate": 0.5
+   },
+   {
+    "id": 72,
+    "pickRate": 0.743,
+    "winRate": 0.488
+   },
+   {
+    "id": 35,
+    "pickRate": 0.584,
+    "winRate": 0.505
+   },
+   {
+    "id": 88,
+    "pickRate": 0.21,
+    "winRate": 0.553
+   },
+   {
+    "id": 80,
+    "pickRate": 0.128,
+    "winRate": 0.525
+   }
+  ]
+ },
+ "493591231": {
+  "matches": 1481,
+  "winRate": 0.5516542876434841,
+  "buyAt": 1731,
+  "heroes": [
+   {
+    "id": 8,
+    "pickRate": 0.166,
+    "winRate": 0.548
+   },
+   {
+    "id": 20,
+    "pickRate": 0.1,
+    "winRate": 0.541
+   },
+   {
+    "id": 85,
+    "pickRate": 0.083,
+    "winRate": 0.54
+   },
+   {
+    "id": 2,
+    "pickRate": 0.06,
+    "winRate": 0.609
+   },
+   {
+    "id": 87,
+    "pickRate": 0.024,
+    "winRate": 0.466
+   },
+   {
+    "id": 60,
+    "pickRate": 0.019,
+    "winRate": 0.645
+   },
+   {
+    "id": 67,
+    "pickRate": 0.013,
+    "winRate": 0.551
+   },
+   {
+    "id": 15,
+    "pickRate": 0.008,
+    "winRate": 0.417
+   }
+  ]
+ },
+ "499683006": {
+  "matches": 14381,
+  "winRate": 0.5261803768861693,
+  "buyAt": 1007,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.528,
+    "winRate": 0.514
+   },
+   {
+    "id": 58,
+    "pickRate": 0.378,
+    "winRate": 0.539
+   },
+   {
+    "id": 65,
+    "pickRate": 0.296,
+    "winRate": 0.473
+   },
+   {
+    "id": 3,
+    "pickRate": 0.281,
+    "winRate": 0.548
+   },
+   {
+    "id": 8,
+    "pickRate": 0.25,
+    "winRate": 0.499
+   },
+   {
+    "id": 20,
+    "pickRate": 0.225,
+    "winRate": 0.489
+   },
+   {
+    "id": 25,
+    "pickRate": 0.168,
+    "winRate": 0.548
+   },
+   {
+    "id": 14,
+    "pickRate": 0.129,
+    "winRate": 0.548
+   }
+  ]
+ },
+ "600033864": {
+  "matches": 3478,
+  "winRate": 0.4974123059229442,
+  "buyAt": 989,
+  "heroes": [
+   {
+    "id": 50,
+    "pickRate": 0.823,
+    "winRate": 0.475
+   },
+   {
+    "id": 31,
+    "pickRate": 0.07,
+    "winRate": 0.581
+   },
+   {
+    "id": 60,
+    "pickRate": 0.033,
+    "winRate": 0.472
+   },
+   {
+    "id": 11,
+    "pickRate": 0.029,
+    "winRate": 0.646
+   },
+   {
+    "id": 25,
+    "pickRate": 0.007,
+    "winRate": 0.556
+   },
+   {
+    "id": 15,
+    "pickRate": 0.005,
+    "winRate": 0.528
+   }
+  ]
+ },
+ "619484391": {
+  "matches": 1156,
+  "winRate": 0.5051903114186851,
+  "buyAt": 1044,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.086,
+    "winRate": 0.504
+   },
+   {
+    "id": 79,
+    "pickRate": 0.039,
+    "winRate": 0.424
+   },
+   {
+    "id": 16,
+    "pickRate": 0.026,
+    "winRate": 0.606
+   },
+   {
+    "id": 86,
+    "pickRate": 0.02,
+    "winRate": 0.5
+   },
+   {
+    "id": 67,
+    "pickRate": 0.012,
+    "winRate": 0.467
+   },
+   {
+    "id": 31,
+    "pickRate": 0.012,
+    "winRate": 0.556
+   },
+   {
+    "id": 80,
+    "pickRate": 0.011,
+    "winRate": 0.439
+   },
+   {
+    "id": 15,
+    "pickRate": 0.009,
+    "winRate": 0.459
+   }
+  ]
+ },
+ "630839635": {
+  "matches": 1889,
+  "winRate": 0.5468501852832186,
+  "buyAt": 1482,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.248,
+    "winRate": 0.602
+   },
+   {
+    "id": 10,
+    "pickRate": 0.107,
+    "winRate": 0.503
+   },
+   {
+    "id": 76,
+    "pickRate": 0.061,
+    "winRate": 0.493
+   },
+   {
+    "id": 84,
+    "pickRate": 0.059,
+    "winRate": 0.676
+   },
+   {
+    "id": 20,
+    "pickRate": 0.037,
+    "winRate": 0.508
+   },
+   {
+    "id": 8,
+    "pickRate": 0.026,
+    "winRate": 0.515
+   },
+   {
+    "id": 15,
+    "pickRate": 0.02,
+    "winRate": 0.514
+   },
+   {
+    "id": 67,
+    "pickRate": 0.017,
+    "winRate": 0.578
+   }
+  ]
+ },
+ "668299740": {
+  "matches": 38307,
+  "winRate": 0.4986817030829874,
+  "buyAt": 563,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.93,
+    "winRate": 0.51
+   },
+   {
+    "id": 58,
+    "pickRate": 0.884,
+    "winRate": 0.54
+   },
+   {
+    "id": 7,
+    "pickRate": 0.865,
+    "winRate": 0.474
+   },
+   {
+    "id": 25,
+    "pickRate": 0.836,
+    "winRate": 0.516
+   },
+   {
+    "id": 1,
+    "pickRate": 0.766,
+    "winRate": 0.48
+   },
+   {
+    "id": 3,
+    "pickRate": 0.645,
+    "winRate": 0.495
+   },
+   {
+    "id": 50,
+    "pickRate": 0.518,
+    "winRate": 0.456
+   },
+   {
+    "id": 17,
+    "pickRate": 0.506,
+    "winRate": 0.463
+   }
+  ]
+ },
+ "673001892": {
+  "matches": 3211,
+  "winRate": 0.5833073808782311,
+  "buyAt": 1848,
+  "heroes": [
+   {
+    "id": 58,
+    "pickRate": 0.15,
+    "winRate": 0.66
+   },
+   {
+    "id": 13,
+    "pickRate": 0.11,
+    "winRate": 0.584
+   },
+   {
+    "id": 65,
+    "pickRate": 0.087,
+    "winRate": 0.576
+   },
+   {
+    "id": 3,
+    "pickRate": 0.071,
+    "winRate": 0.545
+   },
+   {
+    "id": 25,
+    "pickRate": 0.06,
+    "winRate": 0.615
+   },
+   {
+    "id": 8,
+    "pickRate": 0.036,
+    "winRate": 0.532
+   },
+   {
+    "id": 14,
+    "pickRate": 0.035,
+    "winRate": 0.493
+   },
+   {
+    "id": 84,
+    "pickRate": 0.029,
+    "winRate": 0.541
+   }
+  ]
+ },
+ "677738769": {
+  "matches": 7247,
+  "winRate": 0.5191113564233476,
+  "buyAt": 1802,
+  "heroes": [
+   {
+    "id": 11,
+    "pickRate": 0.576,
+    "winRate": 0.564
+   },
+   {
+    "id": 31,
+    "pickRate": 0.246,
+    "winRate": 0.433
+   },
+   {
+    "id": 66,
+    "pickRate": 0.224,
+    "winRate": 0.671
+   },
+   {
+    "id": 27,
+    "pickRate": 0.152,
+    "winRate": 0.581
+   },
+   {
+    "id": 12,
+    "pickRate": 0.124,
+    "winRate": 0.586
+   },
+   {
+    "id": 67,
+    "pickRate": 0.111,
+    "winRate": 0.584
+   },
+   {
+    "id": 2,
+    "pickRate": 0.11,
+    "winRate": 0.462
+   },
+   {
+    "id": 4,
+    "pickRate": 0.073,
+    "winRate": 0.591
+   }
+  ]
+ },
+ "690458959": {
+  "matches": 11176,
+  "winRate": 0.5027738010021474,
+  "buyAt": 1057,
+  "heroes": [
+   {
+    "id": 10,
+    "pickRate": 0.703,
+    "winRate": 0.507
+   },
+   {
+    "id": 35,
+    "pickRate": 0.6,
+    "winRate": 0.485
+   },
+   {
+    "id": 19,
+    "pickRate": 0.547,
+    "winRate": 0.504
+   },
+   {
+    "id": 78,
+    "pickRate": 0.294,
+    "winRate": 0.442
+   },
+   {
+    "id": 67,
+    "pickRate": 0.191,
+    "winRate": 0.484
+   },
+   {
+    "id": 27,
+    "pickRate": 0.15,
+    "winRate": 0.543
+   },
+   {
+    "id": 69,
+    "pickRate": 0.035,
+    "winRate": 0.532
+   },
+   {
+    "id": 80,
+    "pickRate": 0.026,
+    "winRate": 0.559
+   }
+  ]
+ },
+ "709540378": {
+  "matches": 18428,
+  "winRate": 0.4909919687432168,
+  "buyAt": 541,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.874,
+    "winRate": 0.542
+   },
+   {
+    "id": 50,
+    "pickRate": 0.8,
+    "winRate": 0.454
+   },
+   {
+    "id": 65,
+    "pickRate": 0.79,
+    "winRate": 0.468
+   },
+   {
+    "id": 72,
+    "pickRate": 0.779,
+    "winRate": 0.482
+   },
+   {
+    "id": 84,
+    "pickRate": 0.479,
+    "winRate": 0.483
+   },
+   {
+    "id": 10,
+    "pickRate": 0.138,
+    "winRate": 0.49
+   },
+   {
+    "id": 69,
+    "pickRate": 0.135,
+    "winRate": 0.441
+   },
+   {
+    "id": 11,
+    "pickRate": 0.129,
+    "winRate": 0.53
+   }
+  ]
+ },
+ "710436191": {
+  "matches": 8647,
+  "winRate": 0.5342893489071354,
+  "buyAt": 1214,
+  "heroes": [
+   {
+    "id": 7,
+    "pickRate": 0.519,
+    "winRate": 0.482
+   },
+   {
+    "id": 13,
+    "pickRate": 0.437,
+    "winRate": 0.552
+   },
+   {
+    "id": 20,
+    "pickRate": 0.429,
+    "winRate": 0.522
+   },
+   {
+    "id": 76,
+    "pickRate": 0.386,
+    "winRate": 0.543
+   },
+   {
+    "id": 58,
+    "pickRate": 0.355,
+    "winRate": 0.578
+   },
+   {
+    "id": 15,
+    "pickRate": 0.07,
+    "winRate": 0.51
+   },
+   {
+    "id": 8,
+    "pickRate": 0.028,
+    "winRate": 0.473
+   },
+   {
+    "id": 1,
+    "pickRate": 0.011,
+    "winRate": 0.381
+   }
+  ]
+ },
+ "754480263": {
+  "matches": 48425,
+  "winRate": 0.5070934434692824,
+  "buyAt": 719,
+  "heroes": [
+   {
+    "id": 77,
+    "pickRate": 0.977,
+    "winRate": 0.516
+   },
+   {
+    "id": 63,
+    "pickRate": 0.965,
+    "winRate": 0.472
+   },
+   {
+    "id": 81,
+    "pickRate": 0.947,
+    "winRate": 0.515
+   },
+   {
+    "id": 4,
+    "pickRate": 0.924,
+    "winRate": 0.515
+   },
+   {
+    "id": 85,
+    "pickRate": 0.913,
+    "winRate": 0.521
+   },
+   {
+    "id": 69,
+    "pickRate": 0.891,
+    "winRate": 0.483
+   },
+   {
+    "id": 67,
+    "pickRate": 0.889,
+    "winRate": 0.5
+   },
+   {
+    "id": 60,
+    "pickRate": 0.881,
+    "winRate": 0.49
+   }
+  ]
+ },
+ "787198704": {
+  "matches": 35831,
+  "winRate": 0.5119031006670202,
+  "buyAt": 981,
+  "heroes": [
+   {
+    "id": 14,
+    "pickRate": 0.989,
+    "winRate": 0.501
+   },
+   {
+    "id": 3,
+    "pickRate": 0.918,
+    "winRate": 0.491
+   },
+   {
+    "id": 86,
+    "pickRate": 0.912,
+    "winRate": 0.515
+   },
+   {
+    "id": 17,
+    "pickRate": 0.867,
+    "winRate": 0.456
+   },
+   {
+    "id": 12,
+    "pickRate": 0.841,
+    "winRate": 0.492
+   },
+   {
+    "id": 60,
+    "pickRate": 0.802,
+    "winRate": 0.489
+   },
+   {
+    "id": 72,
+    "pickRate": 0.596,
+    "winRate": 0.529
+   },
+   {
+    "id": 8,
+    "pickRate": 0.52,
+    "winRate": 0.54
+   }
+  ]
+ },
+ "800008313": {
+  "matches": 4886,
+  "winRate": 0.601105198526402,
+  "buyAt": 1673,
+  "heroes": [
+   {
+    "id": 72,
+    "pickRate": 0.435,
+    "winRate": 0.596
+   },
+   {
+    "id": 6,
+    "pickRate": 0.265,
+    "winRate": 0.609
+   },
+   {
+    "id": 16,
+    "pickRate": 0.202,
+    "winRate": 0.614
+   },
+   {
+    "id": 35,
+    "pickRate": 0.072,
+    "winRate": 0.562
+   },
+   {
+    "id": 64,
+    "pickRate": 0.063,
+    "winRate": 0.571
+   },
+   {
+    "id": 27,
+    "pickRate": 0.057,
+    "winRate": 0.624
+   },
+   {
+    "id": 65,
+    "pickRate": 0.017,
+    "winRate": 0.588
+   },
+   {
+    "id": 15,
+    "pickRate": 0.005,
+    "winRate": 0.605
+   }
+  ]
+ },
+ "805079544": {
+  "matches": 7338,
+  "winRate": 0.5102207686017989,
+  "buyAt": 783,
+  "heroes": [
+   {
+    "id": 81,
+    "pickRate": 0.612,
+    "winRate": 0.52
+   },
+   {
+    "id": 86,
+    "pickRate": 0.541,
+    "winRate": 0.502
+   },
+   {
+    "id": 76,
+    "pickRate": 0.445,
+    "winRate": 0.516
+   },
+   {
+    "id": 88,
+    "pickRate": 0.371,
+    "winRate": 0.542
+   },
+   {
+    "id": 35,
+    "pickRate": 0.136,
+    "winRate": 0.489
+   },
+   {
+    "id": 87,
+    "pickRate": 0.08,
+    "winRate": 0.471
+   },
+   {
+    "id": 63,
+    "pickRate": 0.079,
+    "winRate": 0.513
+   },
+   {
+    "id": 67,
+    "pickRate": 0.078,
+    "winRate": 0.498
+   }
+  ]
+ },
+ "811521119": {
+  "matches": 12715,
+  "winRate": 0.510578057412505,
+  "buyAt": 702,
+  "heroes": [
+   {
+    "id": 7,
+    "pickRate": 0.892,
+    "winRate": 0.475
+   },
+   {
+    "id": 76,
+    "pickRate": 0.803,
+    "winRate": 0.506
+   },
+   {
+    "id": 20,
+    "pickRate": 0.688,
+    "winRate": 0.522
+   },
+   {
+    "id": 58,
+    "pickRate": 0.637,
+    "winRate": 0.531
+   },
+   {
+    "id": 13,
+    "pickRate": 0.466,
+    "winRate": 0.53
+   },
+   {
+    "id": 15,
+    "pickRate": 0.098,
+    "winRate": 0.472
+   },
+   {
+    "id": 8,
+    "pickRate": 0.055,
+    "winRate": 0.476
+   },
+   {
+    "id": 1,
+    "pickRate": 0.017,
+    "winRate": 0.415
+   }
+  ]
+ },
+ "857669956": {
+  "matches": 7284,
+  "winRate": 0.5096101043382757,
+  "buyAt": 688,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.874,
+    "winRate": 0.505
+   },
+   {
+    "id": 67,
+    "pickRate": 0.846,
+    "winRate": 0.503
+   },
+   {
+    "id": 85,
+    "pickRate": 0.304,
+    "winRate": 0.515
+   },
+   {
+    "id": 12,
+    "pickRate": 0.166,
+    "winRate": 0.5
+   },
+   {
+    "id": 69,
+    "pickRate": 0.138,
+    "winRate": 0.512
+   },
+   {
+    "id": 87,
+    "pickRate": 0.13,
+    "winRate": 0.518
+   },
+   {
+    "id": 60,
+    "pickRate": 0.108,
+    "winRate": 0.506
+   },
+   {
+    "id": 35,
+    "pickRate": 0.057,
+    "winRate": 0.478
+   }
+  ]
+ },
+ "865846625": {
+  "matches": 4246,
+  "winRate": 0.5998586905322657,
+  "buyAt": 1650,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.321,
+    "winRate": 0.594
+   },
+   {
+    "id": 20,
+    "pickRate": 0.12,
+    "winRate": 0.525
+   },
+   {
+    "id": 81,
+    "pickRate": 0.093,
+    "winRate": 0.667
+   },
+   {
+    "id": 4,
+    "pickRate": 0.074,
+    "winRate": 0.597
+   },
+   {
+    "id": 1,
+    "pickRate": 0.071,
+    "winRate": 0.586
+   },
+   {
+    "id": 76,
+    "pickRate": 0.068,
+    "winRate": 0.573
+   },
+   {
+    "id": 7,
+    "pickRate": 0.061,
+    "winRate": 0.612
+   },
+   {
+    "id": 58,
+    "pickRate": 0.061,
+    "winRate": 0.676
+   }
+  ]
+ },
+ "865958998": {
+  "matches": 4889,
+  "winRate": 0.5066475761914502,
+  "buyAt": 1001,
+  "heroes": [
+   {
+    "id": 15,
+    "pickRate": 0.409,
+    "winRate": 0.504
+   },
+   {
+    "id": 64,
+    "pickRate": 0.133,
+    "winRate": 0.506
+   },
+   {
+    "id": 60,
+    "pickRate": 0.097,
+    "winRate": 0.516
+   },
+   {
+    "id": 14,
+    "pickRate": 0.077,
+    "winRate": 0.526
+   },
+   {
+    "id": 10,
+    "pickRate": 0.059,
+    "winRate": 0.522
+   },
+   {
+    "id": 69,
+    "pickRate": 0.039,
+    "winRate": 0.558
+   },
+   {
+    "id": 18,
+    "pickRate": 0.021,
+    "winRate": 0.311
+   },
+   {
+    "id": 11,
+    "pickRate": 0.018,
+    "winRate": 0.517
+   }
+  ]
+ },
+ "876563814": {
+  "matches": 30684,
+  "winRate": 0.5327858167122931,
+  "buyAt": 1006,
+  "heroes": [
+   {
+    "id": 4,
+    "pickRate": 0.925,
+    "winRate": 0.517
+   },
+   {
+    "id": 77,
+    "pickRate": 0.848,
+    "winRate": 0.518
+   },
+   {
+    "id": 1,
+    "pickRate": 0.82,
+    "winRate": 0.486
+   },
+   {
+    "id": 66,
+    "pickRate": 0.799,
+    "winRate": 0.532
+   },
+   {
+    "id": 2,
+    "pickRate": 0.777,
+    "winRate": 0.559
+   },
+   {
+    "id": 81,
+    "pickRate": 0.663,
+    "winRate": 0.547
+   },
+   {
+    "id": 27,
+    "pickRate": 0.56,
+    "winRate": 0.49
+   },
+   {
+    "id": 25,
+    "pickRate": 0.5,
+    "winRate": 0.57
+   }
+  ]
+ },
+ "915014646": {
+  "matches": 9544,
+  "winRate": 0.5908424140821459,
+  "buyAt": 1917,
+  "heroes": [
+   {
+    "id": 50,
+    "pickRate": 0.31,
+    "winRate": 0.584
+   },
+   {
+    "id": 67,
+    "pickRate": 0.222,
+    "winRate": 0.593
+   },
+   {
+    "id": 11,
+    "pickRate": 0.206,
+    "winRate": 0.605
+   },
+   {
+    "id": 35,
+    "pickRate": 0.196,
+    "winRate": 0.576
+   },
+   {
+    "id": 79,
+    "pickRate": 0.188,
+    "winRate": 0.589
+   },
+   {
+    "id": 18,
+    "pickRate": 0.185,
+    "winRate": 0.607
+   },
+   {
+    "id": 66,
+    "pickRate": 0.183,
+    "winRate": 0.7
+   },
+   {
+    "id": 12,
+    "pickRate": 0.15,
+    "winRate": 0.571
+   }
+  ]
+ },
+ "951866250": {
+  "matches": 6642,
+  "winRate": 0.5858175248419151,
+  "buyAt": 1783,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.171,
+    "winRate": 0.616
+   },
+   {
+    "id": 88,
+    "pickRate": 0.164,
+    "winRate": 0.545
+   },
+   {
+    "id": 78,
+    "pickRate": 0.154,
+    "winRate": 0.485
+   },
+   {
+    "id": 11,
+    "pickRate": 0.147,
+    "winRate": 0.625
+   },
+   {
+    "id": 8,
+    "pickRate": 0.108,
+    "winRate": 0.632
+   },
+   {
+    "id": 87,
+    "pickRate": 0.108,
+    "winRate": 0.488
+   },
+   {
+    "id": 3,
+    "pickRate": 0.104,
+    "winRate": 0.571
+   },
+   {
+    "id": 63,
+    "pickRate": 0.088,
+    "winRate": 0.562
+   }
+  ]
+ },
+ "968099481": {
+  "matches": 60729,
+  "winRate": 0.5014737604768726,
+  "buyAt": 449,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.997,
+    "winRate": 0.473
+   },
+   {
+    "id": 77,
+    "pickRate": 0.983,
+    "winRate": 0.516
+   },
+   {
+    "id": 1,
+    "pickRate": 0.96,
+    "winRate": 0.481
+   },
+   {
+    "id": 85,
+    "pickRate": 0.948,
+    "winRate": 0.529
+   },
+   {
+    "id": 13,
+    "pickRate": 0.901,
+    "winRate": 0.51
+   },
+   {
+    "id": 86,
+    "pickRate": 0.857,
+    "winRate": 0.513
+   },
+   {
+    "id": 7,
+    "pickRate": 0.823,
+    "winRate": 0.472
+   },
+   {
+    "id": 76,
+    "pickRate": 0.817,
+    "winRate": 0.505
+   }
+  ]
+ },
+ "989206714": {
+  "matches": 1475,
+  "winRate": 0.5369491525423729,
+  "buyAt": 1468,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.142,
+    "winRate": 0.492
+   },
+   {
+    "id": 3,
+    "pickRate": 0.118,
+    "winRate": 0.535
+   },
+   {
+    "id": 8,
+    "pickRate": 0.067,
+    "winRate": 0.503
+   },
+   {
+    "id": 25,
+    "pickRate": 0.03,
+    "winRate": 0.66
+   },
+   {
+    "id": 58,
+    "pickRate": 0.029,
+    "winRate": 0.512
+   },
+   {
+    "id": 81,
+    "pickRate": 0.015,
+    "winRate": 0.63
+   },
+   {
+    "id": 64,
+    "pickRate": 0.014,
+    "winRate": 0.552
+   },
+   {
+    "id": 65,
+    "pickRate": 0.013,
+    "winRate": 0.429
+   }
+  ]
+ },
+ "1009965641": {
+  "matches": 34140,
+  "winRate": 0.49499121265377855,
+  "buyAt": 213,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.95,
+    "winRate": 0.541
+   },
+   {
+    "id": 7,
+    "pickRate": 0.932,
+    "winRate": 0.474
+   },
+   {
+    "id": 72,
+    "pickRate": 0.88,
+    "winRate": 0.484
+   },
+   {
+    "id": 65,
+    "pickRate": 0.797,
+    "winRate": 0.468
+   },
+   {
+    "id": 84,
+    "pickRate": 0.787,
+    "winRate": 0.475
+   },
+   {
+    "id": 50,
+    "pickRate": 0.782,
+    "winRate": 0.457
+   },
+   {
+    "id": 8,
+    "pickRate": 0.62,
+    "winRate": 0.512
+   },
+   {
+    "id": 4,
+    "pickRate": 0.531,
+    "winRate": 0.503
+   }
+  ]
+ },
+ "1047818222": {
+  "matches": 24403,
+  "winRate": 0.5388681719460722,
+  "buyAt": 1478,
+  "heroes": [
+   {
+    "id": 58,
+    "pickRate": 0.517,
+    "winRate": 0.574
+   },
+   {
+    "id": 11,
+    "pickRate": 0.506,
+    "winRate": 0.535
+   },
+   {
+    "id": 80,
+    "pickRate": 0.473,
+    "winRate": 0.536
+   },
+   {
+    "id": 2,
+    "pickRate": 0.381,
+    "winRate": 0.541
+   },
+   {
+    "id": 65,
+    "pickRate": 0.343,
+    "winRate": 0.497
+   },
+   {
+    "id": 31,
+    "pickRate": 0.273,
+    "winRate": 0.557
+   },
+   {
+    "id": 19,
+    "pickRate": 0.235,
+    "winRate": 0.523
+   },
+   {
+    "id": 6,
+    "pickRate": 0.22,
+    "winRate": 0.569
+   }
+  ]
+ },
+ "1055679805": {
+  "matches": 4452,
+  "winRate": 0.5734501347708895,
+  "buyAt": 1665,
+  "heroes": [
+   {
+    "id": 58,
+    "pickRate": 0.193,
+    "winRate": 0.589
+   },
+   {
+    "id": 65,
+    "pickRate": 0.164,
+    "winRate": 0.547
+   },
+   {
+    "id": 3,
+    "pickRate": 0.16,
+    "winRate": 0.571
+   },
+   {
+    "id": 14,
+    "pickRate": 0.099,
+    "winRate": 0.576
+   },
+   {
+    "id": 64,
+    "pickRate": 0.067,
+    "winRate": 0.6
+   },
+   {
+    "id": 16,
+    "pickRate": 0.056,
+    "winRate": 0.627
+   },
+   {
+    "id": 13,
+    "pickRate": 0.052,
+    "winRate": 0.608
+   },
+   {
+    "id": 66,
+    "pickRate": 0.049,
+    "winRate": 0.619
+   }
+  ]
+ },
+ "1102081447": {
+  "matches": 3348,
+  "winRate": 0.5316606929510155,
+  "buyAt": 1126,
+  "heroes": [
+   {
+    "id": 8,
+    "pickRate": 0.478,
+    "winRate": 0.546
+   },
+   {
+    "id": 85,
+    "pickRate": 0.266,
+    "winRate": 0.484
+   },
+   {
+    "id": 20,
+    "pickRate": 0.204,
+    "winRate": 0.526
+   },
+   {
+    "id": 2,
+    "pickRate": 0.072,
+    "winRate": 0.565
+   },
+   {
+    "id": 12,
+    "pickRate": 0.04,
+    "winRate": 0.373
+   },
+   {
+    "id": 87,
+    "pickRate": 0.034,
+    "winRate": 0.444
+   },
+   {
+    "id": 66,
+    "pickRate": 0.034,
+    "winRate": 0.567
+   },
+   {
+    "id": 60,
+    "pickRate": 0.034,
+    "winRate": 0.636
+   }
+  ]
+ },
+ "1113837674": {
+  "matches": 7345,
+  "winRate": 0.6104833219877468,
+  "buyAt": 1692,
+  "heroes": [
+   {
+    "id": 65,
+    "pickRate": 0.345,
+    "winRate": 0.541
+   },
+   {
+    "id": 13,
+    "pickRate": 0.263,
+    "winRate": 0.636
+   },
+   {
+    "id": 58,
+    "pickRate": 0.198,
+    "winRate": 0.667
+   },
+   {
+    "id": 52,
+    "pickRate": 0.161,
+    "winRate": 0.565
+   },
+   {
+    "id": 64,
+    "pickRate": 0.091,
+    "winRate": 0.657
+   },
+   {
+    "id": 76,
+    "pickRate": 0.08,
+    "winRate": 0.61
+   },
+   {
+    "id": 80,
+    "pickRate": 0.08,
+    "winRate": 0.654
+   },
+   {
+    "id": 20,
+    "pickRate": 0.064,
+    "winRate": 0.662
+   }
+  ]
+ },
+ "1144549437": {
+  "matches": 11029,
+  "winRate": 0.5021307462145254,
+  "buyAt": 1022,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.778,
+    "winRate": 0.481
+   },
+   {
+    "id": 52,
+    "pickRate": 0.437,
+    "winRate": 0.492
+   },
+   {
+    "id": 27,
+    "pickRate": 0.413,
+    "winRate": 0.491
+   },
+   {
+    "id": 7,
+    "pickRate": 0.375,
+    "winRate": 0.492
+   },
+   {
+    "id": 1,
+    "pickRate": 0.259,
+    "winRate": 0.52
+   },
+   {
+    "id": 2,
+    "pickRate": 0.253,
+    "winRate": 0.552
+   },
+   {
+    "id": 86,
+    "pickRate": 0.112,
+    "winRate": 0.576
+   },
+   {
+    "id": 16,
+    "pickRate": 0.09,
+    "winRate": 0.499
+   }
+  ]
+ },
+ "1150006784": {
+  "matches": 17389,
+  "winRate": 0.5162459025820921,
+  "buyAt": 666,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.845,
+    "winRate": 0.541
+   },
+   {
+    "id": 87,
+    "pickRate": 0.766,
+    "winRate": 0.513
+   },
+   {
+    "id": 11,
+    "pickRate": 0.546,
+    "winRate": 0.535
+   },
+   {
+    "id": 4,
+    "pickRate": 0.49,
+    "winRate": 0.499
+   },
+   {
+    "id": 79,
+    "pickRate": 0.485,
+    "winRate": 0.489
+   },
+   {
+    "id": 35,
+    "pickRate": 0.442,
+    "winRate": 0.492
+   },
+   {
+    "id": 8,
+    "pickRate": 0.379,
+    "winRate": 0.531
+   },
+   {
+    "id": 67,
+    "pickRate": 0.348,
+    "winRate": 0.494
+   }
+  ]
+ },
+ "1152158042": {
+  "matches": 3960,
+  "winRate": 0.5088383838383839,
+  "buyAt": 1408,
+  "heroes": [
+   {
+    "id": 69,
+    "pickRate": 0.473,
+    "winRate": 0.457
+   },
+   {
+    "id": 67,
+    "pickRate": 0.457,
+    "winRate": 0.528
+   },
+   {
+    "id": 20,
+    "pickRate": 0.178,
+    "winRate": 0.495
+   },
+   {
+    "id": 85,
+    "pickRate": 0.071,
+    "winRate": 0.564
+   },
+   {
+    "id": 10,
+    "pickRate": 0.061,
+    "winRate": 0.567
+   },
+   {
+    "id": 60,
+    "pickRate": 0.055,
+    "winRate": 0.483
+   },
+   {
+    "id": 11,
+    "pickRate": 0.011,
+    "winRate": 0.579
+   }
+  ]
+ },
+ "1193964439": {
+  "matches": 32566,
+  "winRate": 0.5396425720076153,
+  "buyAt": 1474,
+  "heroes": [
+   {
+    "id": 81,
+    "pickRate": 0.906,
+    "winRate": 0.526
+   },
+   {
+    "id": 85,
+    "pickRate": 0.808,
+    "winRate": 0.522
+   },
+   {
+    "id": 78,
+    "pickRate": 0.752,
+    "winRate": 0.463
+   },
+   {
+    "id": 69,
+    "pickRate": 0.678,
+    "winRate": 0.489
+   },
+   {
+    "id": 50,
+    "pickRate": 0.62,
+    "winRate": 0.525
+   },
+   {
+    "id": 67,
+    "pickRate": 0.609,
+    "winRate": 0.528
+   },
+   {
+    "id": 60,
+    "pickRate": 0.58,
+    "winRate": 0.498
+   },
+   {
+    "id": 35,
+    "pickRate": 0.527,
+    "winRate": 0.519
+   }
+  ]
+ },
+ "1219329868": {
+  "matches": 989,
+  "winRate": 0.5045500505561172,
+  "buyAt": 949,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.095,
+    "winRate": 0.499
+   },
+   {
+    "id": 16,
+    "pickRate": 0.05,
+    "winRate": 0.45
+   },
+   {
+    "id": 52,
+    "pickRate": 0.036,
+    "winRate": 0.474
+   },
+   {
+    "id": 66,
+    "pickRate": 0.018,
+    "winRate": 0.556
+   },
+   {
+    "id": 86,
+    "pickRate": 0.017,
+    "winRate": 0.545
+   },
+   {
+    "id": 79,
+    "pickRate": 0.014,
+    "winRate": 0.667
+   },
+   {
+    "id": 64,
+    "pickRate": 0.008,
+    "winRate": 0.667
+   },
+   {
+    "id": 15,
+    "pickRate": 0.007,
+    "winRate": 0.469
+   }
+  ]
+ },
+ "1235347618": {
+  "matches": 71848,
+  "winRate": 0.5051219240619085,
+  "buyAt": 473,
+  "heroes": [
+   {
+    "id": 65,
+    "pickRate": 0.946,
+    "winRate": 0.463
+   },
+   {
+    "id": 10,
+    "pickRate": 0.862,
+    "winRate": 0.503
+   },
+   {
+    "id": 72,
+    "pickRate": 0.841,
+    "winRate": 0.49
+   },
+   {
+    "id": 80,
+    "pickRate": 0.802,
+    "winRate": 0.507
+   },
+   {
+    "id": 19,
+    "pickRate": 0.758,
+    "winRate": 0.488
+   },
+   {
+    "id": 6,
+    "pickRate": 0.745,
+    "winRate": 0.507
+   },
+   {
+    "id": 58,
+    "pickRate": 0.728,
+    "winRate": 0.554
+   },
+   {
+    "id": 2,
+    "pickRate": 0.728,
+    "winRate": 0.543
+   }
+  ]
+ },
+ "1250307611": {
+  "matches": 9136,
+  "winRate": 0.5871278458844134,
+  "buyAt": 1707,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.343,
+    "winRate": 0.544
+   },
+   {
+    "id": 15,
+    "pickRate": 0.228,
+    "winRate": 0.576
+   },
+   {
+    "id": 25,
+    "pickRate": 0.201,
+    "winRate": 0.597
+   },
+   {
+    "id": 66,
+    "pickRate": 0.175,
+    "winRate": 0.657
+   },
+   {
+    "id": 6,
+    "pickRate": 0.157,
+    "winRate": 0.587
+   },
+   {
+    "id": 72,
+    "pickRate": 0.139,
+    "winRate": 0.592
+   },
+   {
+    "id": 18,
+    "pickRate": 0.138,
+    "winRate": 0.552
+   },
+   {
+    "id": 65,
+    "pickRate": 0.116,
+    "winRate": 0.562
+   }
+  ]
+ },
+ "1252627263": {
+  "matches": 10258,
+  "winRate": 0.5054591538311561,
+  "buyAt": 999,
+  "heroes": [
+   {
+    "id": 16,
+    "pickRate": 0.623,
+    "winRate": 0.503
+   },
+   {
+    "id": 72,
+    "pickRate": 0.611,
+    "winRate": 0.501
+   },
+   {
+    "id": 80,
+    "pickRate": 0.263,
+    "winRate": 0.525
+   },
+   {
+    "id": 27,
+    "pickRate": 0.256,
+    "winRate": 0.523
+   },
+   {
+    "id": 64,
+    "pickRate": 0.249,
+    "winRate": 0.5
+   },
+   {
+    "id": 6,
+    "pickRate": 0.192,
+    "winRate": 0.503
+   },
+   {
+    "id": 35,
+    "pickRate": 0.106,
+    "winRate": 0.535
+   },
+   {
+    "id": 15,
+    "pickRate": 0.038,
+    "winRate": 0.456
+   }
+  ]
+ },
+ "1254091416": {
+  "matches": 4941,
+  "winRate": 0.4899817850637523,
+  "buyAt": 1132,
+  "heroes": [
+   {
+    "id": 67,
+    "pickRate": 0.481,
+    "winRate": 0.515
+   },
+   {
+    "id": 79,
+    "pickRate": 0.21,
+    "winRate": 0.489
+   },
+   {
+    "id": 87,
+    "pickRate": 0.098,
+    "winRate": 0.509
+   },
+   {
+    "id": 85,
+    "pickRate": 0.091,
+    "winRate": 0.457
+   },
+   {
+    "id": 69,
+    "pickRate": 0.09,
+    "winRate": 0.5
+   },
+   {
+    "id": 86,
+    "pickRate": 0.07,
+    "winRate": 0.486
+   },
+   {
+    "id": 12,
+    "pickRate": 0.067,
+    "winRate": 0.452
+   },
+   {
+    "id": 60,
+    "pickRate": 0.066,
+    "winRate": 0.38
+   }
+  ]
+ },
+ "1282141666": {
+  "matches": 10736,
+  "winRate": 0.5903502235469449,
+  "buyAt": 1559,
+  "heroes": [
+   {
+    "id": 31,
+    "pickRate": 0.457,
+    "winRate": 0.608
+   },
+   {
+    "id": 84,
+    "pickRate": 0.33,
+    "winRate": 0.529
+   },
+   {
+    "id": 15,
+    "pickRate": 0.322,
+    "winRate": 0.582
+   },
+   {
+    "id": 65,
+    "pickRate": 0.255,
+    "winRate": 0.552
+   },
+   {
+    "id": 20,
+    "pickRate": 0.208,
+    "winRate": 0.577
+   },
+   {
+    "id": 76,
+    "pickRate": 0.144,
+    "winRate": 0.608
+   },
+   {
+    "id": 13,
+    "pickRate": 0.117,
+    "winRate": 0.612
+   },
+   {
+    "id": 52,
+    "pickRate": 0.085,
+    "winRate": 0.556
+   }
+  ]
+ },
+ "1292979587": {
+  "matches": 10872,
+  "winRate": 0.5024834437086093,
+  "buyAt": 956,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.848,
+    "winRate": 0.514
+   },
+   {
+    "id": 7,
+    "pickRate": 0.641,
+    "winRate": 0.466
+   },
+   {
+    "id": 76,
+    "pickRate": 0.156,
+    "winRate": 0.504
+   },
+   {
+    "id": 60,
+    "pickRate": 0.084,
+    "winRate": 0.463
+   },
+   {
+    "id": 14,
+    "pickRate": 0.071,
+    "winRate": 0.455
+   },
+   {
+    "id": 2,
+    "pickRate": 0.06,
+    "winRate": 0.52
+   },
+   {
+    "id": 15,
+    "pickRate": 0.045,
+    "winRate": 0.505
+   },
+   {
+    "id": 64,
+    "pickRate": 0.035,
+    "winRate": 0.465
+   }
+  ]
+ },
+ "1342610602": {
+  "matches": 36573,
+  "winRate": 0.4973067563503131,
+  "buyAt": 316,
+  "heroes": [
+   {
+    "id": 6,
+    "pickRate": 0.956,
+    "winRate": 0.505
+   },
+   {
+    "id": 58,
+    "pickRate": 0.954,
+    "winRate": 0.543
+   },
+   {
+    "id": 72,
+    "pickRate": 0.92,
+    "winRate": 0.486
+   },
+   {
+    "id": 80,
+    "pickRate": 0.905,
+    "winRate": 0.515
+   },
+   {
+    "id": 65,
+    "pickRate": 0.838,
+    "winRate": 0.463
+   },
+   {
+    "id": 19,
+    "pickRate": 0.755,
+    "winRate": 0.491
+   },
+   {
+    "id": 16,
+    "pickRate": 0.663,
+    "winRate": 0.504
+   },
+   {
+    "id": 64,
+    "pickRate": 0.483,
+    "winRate": 0.502
+   }
+  ]
+ },
+ "1371725689": {
+  "matches": 5688,
+  "winRate": 0.5680379746835443,
+  "buyAt": 1509,
+  "heroes": [
+   {
+    "id": 6,
+    "pickRate": 0.557,
+    "winRate": 0.57
+   },
+   {
+    "id": 18,
+    "pickRate": 0.294,
+    "winRate": 0.528
+   },
+   {
+    "id": 35,
+    "pickRate": 0.173,
+    "winRate": 0.555
+   },
+   {
+    "id": 80,
+    "pickRate": 0.171,
+    "winRate": 0.58
+   },
+   {
+    "id": 72,
+    "pickRate": 0.056,
+    "winRate": 0.569
+   },
+   {
+    "id": 66,
+    "pickRate": 0.033,
+    "winRate": 0.646
+   },
+   {
+    "id": 16,
+    "pickRate": 0.024,
+    "winRate": 0.56
+   },
+   {
+    "id": 69,
+    "pickRate": 0.021,
+    "winRate": 0.609
+   }
+  ]
+ },
+ "1378931225": {
+  "matches": 6082,
+  "winRate": 0.4184478789871753,
+  "buyAt": 1522,
+  "heroes": [
+   {
+    "id": 88,
+    "pickRate": 0.161,
+    "winRate": 0.447
+   },
+   {
+    "id": 2,
+    "pickRate": 0.092,
+    "winRate": 0.489
+   },
+   {
+    "id": 66,
+    "pickRate": 0.079,
+    "winRate": 0.481
+   },
+   {
+    "id": 72,
+    "pickRate": 0.073,
+    "winRate": 0.41
+   },
+   {
+    "id": 1,
+    "pickRate": 0.072,
+    "winRate": 0.413
+   },
+   {
+    "id": 76,
+    "pickRate": 0.069,
+    "winRate": 0.425
+   },
+   {
+    "id": 19,
+    "pickRate": 0.066,
+    "winRate": 0.396
+   },
+   {
+    "id": 27,
+    "pickRate": 0.064,
+    "winRate": 0.363
+   }
+  ]
+ },
+ "1396247347": {
+  "matches": 6805,
+  "winRate": 0.5967670830271858,
+  "buyAt": 1627,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.278,
+    "winRate": 0.593
+   },
+   {
+    "id": 65,
+    "pickRate": 0.169,
+    "winRate": 0.552
+   },
+   {
+    "id": 58,
+    "pickRate": 0.155,
+    "winRate": 0.664
+   },
+   {
+    "id": 14,
+    "pickRate": 0.15,
+    "winRate": 0.57
+   },
+   {
+    "id": 19,
+    "pickRate": 0.119,
+    "winRate": 0.616
+   },
+   {
+    "id": 3,
+    "pickRate": 0.077,
+    "winRate": 0.582
+   },
+   {
+    "id": 69,
+    "pickRate": 0.073,
+    "winRate": 0.525
+   },
+   {
+    "id": 64,
+    "pickRate": 0.063,
+    "winRate": 0.639
+   }
+  ]
+ },
+ "1409190604": {
+  "matches": 3133,
+  "winRate": 0.4960102138525375,
+  "buyAt": 890,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.274,
+    "winRate": 0.491
+   },
+   {
+    "id": 8,
+    "pickRate": 0.183,
+    "winRate": 0.481
+   },
+   {
+    "id": 3,
+    "pickRate": 0.058,
+    "winRate": 0.573
+   },
+   {
+    "id": 20,
+    "pickRate": 0.03,
+    "winRate": 0.468
+   },
+   {
+    "id": 64,
+    "pickRate": 0.011,
+    "winRate": 0.468
+   },
+   {
+    "id": 27,
+    "pickRate": 0.01,
+    "winRate": 0.476
+   }
+  ]
+ },
+ "1414025773": {
+  "matches": 17455,
+  "winRate": 0.49905471211687197,
+  "buyAt": 1306,
+  "heroes": [
+   {
+    "id": 3,
+    "pickRate": 0.679,
+    "winRate": 0.486
+   },
+   {
+    "id": 17,
+    "pickRate": 0.29,
+    "winRate": 0.48
+   },
+   {
+    "id": 81,
+    "pickRate": 0.221,
+    "winRate": 0.505
+   },
+   {
+    "id": 19,
+    "pickRate": 0.209,
+    "winRate": 0.497
+   },
+   {
+    "id": 78,
+    "pickRate": 0.206,
+    "winRate": 0.492
+   },
+   {
+    "id": 14,
+    "pickRate": 0.196,
+    "winRate": 0.499
+   },
+   {
+    "id": 86,
+    "pickRate": 0.177,
+    "winRate": 0.512
+   },
+   {
+    "id": 64,
+    "pickRate": 0.177,
+    "winRate": 0.498
+   }
+  ]
+ },
+ "1414319208": {
+  "matches": 11125,
+  "winRate": 0.5490337078651686,
+  "buyAt": 1421,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.532,
+    "winRate": 0.5
+   },
+   {
+    "id": 80,
+    "pickRate": 0.493,
+    "winRate": 0.58
+   },
+   {
+    "id": 6,
+    "pickRate": 0.281,
+    "winRate": 0.568
+   },
+   {
+    "id": 19,
+    "pickRate": 0.28,
+    "winRate": 0.565
+   },
+   {
+    "id": 65,
+    "pickRate": 0.277,
+    "winRate": 0.49
+   },
+   {
+    "id": 25,
+    "pickRate": 0.153,
+    "winRate": 0.546
+   },
+   {
+    "id": 72,
+    "pickRate": 0.15,
+    "winRate": 0.554
+   },
+   {
+    "id": 8,
+    "pickRate": 0.149,
+    "winRate": 0.506
+   }
+  ]
+ },
+ "1427630806": {
+  "matches": 1697,
+  "winRate": 0.6263995285798468,
+  "buyAt": 1658,
+  "heroes": [
+   {
+    "id": 87,
+    "pickRate": 0.241,
+    "winRate": 0.593
+   },
+   {
+    "id": 20,
+    "pickRate": 0.173,
+    "winRate": 0.621
+   },
+   {
+    "id": 79,
+    "pickRate": 0.106,
+    "winRate": 0.63
+   },
+   {
+    "id": 12,
+    "pickRate": 0.061,
+    "winRate": 0.688
+   },
+   {
+    "id": 8,
+    "pickRate": 0.037,
+    "winRate": 0.643
+   },
+   {
+    "id": 11,
+    "pickRate": 0.016,
+    "winRate": 0.727
+   },
+   {
+    "id": 65,
+    "pickRate": 0.013,
+    "winRate": 0.694
+   },
+   {
+    "id": 13,
+    "pickRate": 0.006,
+    "winRate": 0.727
+   }
+  ]
+ },
+ "1437614329": {
+  "matches": 24769,
+  "winRate": 0.49473131737252213,
+  "buyAt": 191,
+  "heroes": [
+   {
+    "id": 16,
+    "pickRate": 0.99,
+    "winRate": 0.495
+   },
+   {
+    "id": 80,
+    "pickRate": 0.929,
+    "winRate": 0.507
+   },
+   {
+    "id": 64,
+    "pickRate": 0.814,
+    "winRate": 0.494
+   },
+   {
+    "id": 72,
+    "pickRate": 0.809,
+    "winRate": 0.489
+   },
+   {
+    "id": 27,
+    "pickRate": 0.674,
+    "winRate": 0.495
+   },
+   {
+    "id": 6,
+    "pickRate": 0.652,
+    "winRate": 0.494
+   },
+   {
+    "id": 15,
+    "pickRate": 0.212,
+    "winRate": 0.482
+   },
+   {
+    "id": 35,
+    "pickRate": 0.118,
+    "winRate": 0.54
+   }
+  ]
+ },
+ "1439347412": {
+  "matches": 3925,
+  "winRate": 0.4838216560509554,
+  "buyAt": 243,
+  "heroes": [
+   {
+    "id": 52,
+    "pickRate": 0.921,
+    "winRate": 0.465
+   },
+   {
+    "id": 88,
+    "pickRate": 0.618,
+    "winRate": 0.52
+   },
+   {
+    "id": 86,
+    "pickRate": 0.094,
+    "winRate": 0.51
+   },
+   {
+    "id": 85,
+    "pickRate": 0.078,
+    "winRate": 0.566
+   },
+   {
+    "id": 19,
+    "pickRate": 0.074,
+    "winRate": 0.455
+   },
+   {
+    "id": 66,
+    "pickRate": 0.062,
+    "winRate": 0.545
+   },
+   {
+    "id": 4,
+    "pickRate": 0.039,
+    "winRate": 0.375
+   },
+   {
+    "id": 77,
+    "pickRate": 0.038,
+    "winRate": 0.388
+   }
+  ]
+ },
+ "1548066885": {
+  "matches": 26654,
+  "winRate": 0.5068282434156224,
+  "buyAt": 545,
+  "heroes": [
+   {
+    "id": 87,
+    "pickRate": 0.884,
+    "winRate": 0.512
+   },
+   {
+    "id": 25,
+    "pickRate": 0.805,
+    "winRate": 0.514
+   },
+   {
+    "id": 1,
+    "pickRate": 0.768,
+    "winRate": 0.489
+   },
+   {
+    "id": 20,
+    "pickRate": 0.753,
+    "winRate": 0.513
+   },
+   {
+    "id": 52,
+    "pickRate": 0.68,
+    "winRate": 0.484
+   },
+   {
+    "id": 84,
+    "pickRate": 0.519,
+    "winRate": 0.466
+   },
+   {
+    "id": 2,
+    "pickRate": 0.444,
+    "winRate": 0.549
+   },
+   {
+    "id": 65,
+    "pickRate": 0.338,
+    "winRate": 0.468
+   }
+  ]
+ },
+ "1644605047": {
+  "matches": 15729,
+  "winRate": 0.5131286159323543,
+  "buyAt": 1116,
+  "heroes": [
+   {
+    "id": 88,
+    "pickRate": 0.682,
+    "winRate": 0.527
+   },
+   {
+    "id": 78,
+    "pickRate": 0.611,
+    "winRate": 0.451
+   },
+   {
+    "id": 60,
+    "pickRate": 0.434,
+    "winRate": 0.512
+   },
+   {
+    "id": 86,
+    "pickRate": 0.314,
+    "winRate": 0.508
+   },
+   {
+    "id": 63,
+    "pickRate": 0.276,
+    "winRate": 0.48
+   },
+   {
+    "id": 87,
+    "pickRate": 0.242,
+    "winRate": 0.46
+   },
+   {
+    "id": 85,
+    "pickRate": 0.2,
+    "winRate": 0.545
+   },
+   {
+    "id": 81,
+    "pickRate": 0.193,
+    "winRate": 0.521
+   }
+  ]
+ },
+ "1662311306": {
+  "matches": 4531,
+  "winRate": 0.5634517766497462,
+  "buyAt": 1473,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.66,
+    "winRate": 0.545
+   },
+   {
+    "id": 67,
+    "pickRate": 0.483,
+    "winRate": 0.562
+   },
+   {
+    "id": 12,
+    "pickRate": 0.117,
+    "winRate": 0.554
+   },
+   {
+    "id": 85,
+    "pickRate": 0.102,
+    "winRate": 0.586
+   },
+   {
+    "id": 87,
+    "pickRate": 0.096,
+    "winRate": 0.566
+   },
+   {
+    "id": 69,
+    "pickRate": 0.061,
+    "winRate": 0.617
+   },
+   {
+    "id": 35,
+    "pickRate": 0.045,
+    "winRate": 0.556
+   },
+   {
+    "id": 60,
+    "pickRate": 0.033,
+    "winRate": 0.623
+   }
+  ]
+ },
+ "1672893796": {
+  "matches": 30267,
+  "winRate": 0.5079459477318532,
+  "buyAt": 563,
+  "heroes": [
+   {
+    "id": 86,
+    "pickRate": 0.885,
+    "winRate": 0.507
+   },
+   {
+    "id": 79,
+    "pickRate": 0.849,
+    "winRate": 0.505
+   },
+   {
+    "id": 67,
+    "pickRate": 0.831,
+    "winRate": 0.496
+   },
+   {
+    "id": 81,
+    "pickRate": 0.79,
+    "winRate": 0.521
+   },
+   {
+    "id": 76,
+    "pickRate": 0.719,
+    "winRate": 0.506
+   },
+   {
+    "id": 88,
+    "pickRate": 0.599,
+    "winRate": 0.505
+   },
+   {
+    "id": 78,
+    "pickRate": 0.578,
+    "winRate": 0.449
+   },
+   {
+    "id": 63,
+    "pickRate": 0.471,
+    "winRate": 0.473
+   }
+  ]
+ },
+ "1710079648": {
+  "matches": 3947,
+  "winRate": 0.499366607550038,
+  "buyAt": 490,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.347,
+    "winRate": 0.505
+   },
+   {
+    "id": 67,
+    "pickRate": 0.194,
+    "winRate": 0.507
+   },
+   {
+    "id": 12,
+    "pickRate": 0.177,
+    "winRate": 0.464
+   },
+   {
+    "id": 35,
+    "pickRate": 0.154,
+    "winRate": 0.444
+   },
+   {
+    "id": 88,
+    "pickRate": 0.115,
+    "winRate": 0.526
+   },
+   {
+    "id": 20,
+    "pickRate": 0.111,
+    "winRate": 0.487
+   },
+   {
+    "id": 11,
+    "pickRate": 0.075,
+    "winRate": 0.52
+   },
+   {
+    "id": 7,
+    "pickRate": 0.062,
+    "winRate": 0.512
+   }
+  ]
+ },
+ "1763073141": {
+  "matches": 15240,
+  "winRate": 0.5203412073490814,
+  "buyAt": 892,
+  "heroes": [
+   {
+    "id": 14,
+    "pickRate": 0.933,
+    "winRate": 0.501
+   },
+   {
+    "id": 17,
+    "pickRate": 0.696,
+    "winRate": 0.468
+   },
+   {
+    "id": 31,
+    "pickRate": 0.575,
+    "winRate": 0.558
+   },
+   {
+    "id": 11,
+    "pickRate": 0.376,
+    "winRate": 0.559
+   },
+   {
+    "id": 27,
+    "pickRate": 0.133,
+    "winRate": 0.543
+   },
+   {
+    "id": 84,
+    "pickRate": 0.129,
+    "winRate": 0.488
+   },
+   {
+    "id": 13,
+    "pickRate": 0.112,
+    "winRate": 0.54
+   },
+   {
+    "id": 7,
+    "pickRate": 0.102,
+    "winRate": 0.457
+   }
+  ]
+ },
+ "1770441818": {
+  "matches": 10951,
+  "winRate": 0.5313669984476304,
+  "buyAt": 1095,
+  "heroes": [
+   {
+    "id": 65,
+    "pickRate": 0.414,
+    "winRate": 0.458
+   },
+   {
+    "id": 13,
+    "pickRate": 0.24,
+    "winRate": 0.525
+   },
+   {
+    "id": 14,
+    "pickRate": 0.205,
+    "winRate": 0.5
+   },
+   {
+    "id": 31,
+    "pickRate": 0.176,
+    "winRate": 0.646
+   },
+   {
+    "id": 72,
+    "pickRate": 0.157,
+    "winRate": 0.496
+   },
+   {
+    "id": 10,
+    "pickRate": 0.13,
+    "winRate": 0.505
+   },
+   {
+    "id": 15,
+    "pickRate": 0.123,
+    "winRate": 0.533
+   },
+   {
+    "id": 20,
+    "pickRate": 0.114,
+    "winRate": 0.548
+   }
+  ]
+ },
+ "1797283378": {
+  "matches": 2930,
+  "winRate": 0.5559726962457338,
+  "buyAt": 1440,
+  "heroes": [
+   {
+    "id": 66,
+    "pickRate": 0.645,
+    "winRate": 0.535
+   },
+   {
+    "id": 2,
+    "pickRate": 0.184,
+    "winRate": 0.577
+   },
+   {
+    "id": 81,
+    "pickRate": 0.05,
+    "winRate": 0.581
+   },
+   {
+    "id": 1,
+    "pickRate": 0.036,
+    "winRate": 0.546
+   },
+   {
+    "id": 4,
+    "pickRate": 0.031,
+    "winRate": 0.533
+   },
+   {
+    "id": 19,
+    "pickRate": 0.025,
+    "winRate": 0.61
+   },
+   {
+    "id": 85,
+    "pickRate": 0.019,
+    "winRate": 0.531
+   },
+   {
+    "id": 77,
+    "pickRate": 0.019,
+    "winRate": 0.492
+   }
+  ]
+ },
+ "1798666702": {
+  "matches": 4847,
+  "winRate": 0.5079430575613781,
+  "buyAt": 1114,
+  "heroes": [
+   {
+    "id": 64,
+    "pickRate": 0.273,
+    "winRate": 0.504
+   },
+   {
+    "id": 10,
+    "pickRate": 0.22,
+    "winRate": 0.51
+   },
+   {
+    "id": 14,
+    "pickRate": 0.132,
+    "winRate": 0.51
+   },
+   {
+    "id": 69,
+    "pickRate": 0.07,
+    "winRate": 0.494
+   },
+   {
+    "id": 11,
+    "pickRate": 0.05,
+    "winRate": 0.609
+   },
+   {
+    "id": 15,
+    "pickRate": 0.049,
+    "winRate": 0.537
+   },
+   {
+    "id": 65,
+    "pickRate": 0.032,
+    "winRate": 0.453
+   },
+   {
+    "id": 6,
+    "pickRate": 0.029,
+    "winRate": 0.518
+   }
+  ]
+ },
+ "1804594021": {
+  "matches": 1918,
+  "winRate": 0.5036496350364964,
+  "buyAt": 1062,
+  "heroes": [
+   {
+    "id": 12,
+    "pickRate": 0.216,
+    "winRate": 0.473
+   },
+   {
+    "id": 67,
+    "pickRate": 0.178,
+    "winRate": 0.523
+   },
+   {
+    "id": 35,
+    "pickRate": 0.177,
+    "winRate": 0.445
+   },
+   {
+    "id": 79,
+    "pickRate": 0.085,
+    "winRate": 0.527
+   },
+   {
+    "id": 87,
+    "pickRate": 0.048,
+    "winRate": 0.561
+   },
+   {
+    "id": 11,
+    "pickRate": 0.04,
+    "winRate": 0.511
+   },
+   {
+    "id": 85,
+    "pickRate": 0.028,
+    "winRate": 0.5
+   },
+   {
+    "id": 20,
+    "pickRate": 0.027,
+    "winRate": 0.529
+   }
+  ]
+ },
+ "1813726886": {
+  "matches": 27624,
+  "winRate": 0.49431653634520706,
+  "buyAt": 808,
+  "heroes": [
+   {
+    "id": 67,
+    "pickRate": 0.733,
+    "winRate": 0.502
+   },
+   {
+    "id": 69,
+    "pickRate": 0.657,
+    "winRate": 0.473
+   },
+   {
+    "id": 15,
+    "pickRate": 0.633,
+    "winRate": 0.499
+   },
+   {
+    "id": 10,
+    "pickRate": 0.508,
+    "winRate": 0.507
+   },
+   {
+    "id": 72,
+    "pickRate": 0.402,
+    "winRate": 0.48
+   },
+   {
+    "id": 79,
+    "pickRate": 0.391,
+    "winRate": 0.504
+   },
+   {
+    "id": 13,
+    "pickRate": 0.363,
+    "winRate": 0.499
+   },
+   {
+    "id": 80,
+    "pickRate": 0.312,
+    "winRate": 0.498
+   }
+  ]
+ },
+ "1925087134": {
+  "matches": 10766,
+  "winRate": 0.520992011889281,
+  "buyAt": 648,
+  "heroes": [
+   {
+    "id": 52,
+    "pickRate": 0.759,
+    "winRate": 0.471
+   },
+   {
+    "id": 2,
+    "pickRate": 0.613,
+    "winRate": 0.55
+   },
+   {
+    "id": 4,
+    "pickRate": 0.36,
+    "winRate": 0.55
+   },
+   {
+    "id": 8,
+    "pickRate": 0.279,
+    "winRate": 0.544
+   },
+   {
+    "id": 85,
+    "pickRate": 0.245,
+    "winRate": 0.52
+   },
+   {
+    "id": 81,
+    "pickRate": 0.233,
+    "winRate": 0.51
+   },
+   {
+    "id": 20,
+    "pickRate": 0.197,
+    "winRate": 0.504
+   },
+   {
+    "id": 66,
+    "pickRate": 0.139,
+    "winRate": 0.511
+   }
+  ]
+ },
+ "1932939246": {
+  "matches": 3868,
+  "winRate": 0.5118924508790073,
+  "buyAt": 1155,
+  "heroes": [
+   {
+    "id": 3,
+    "pickRate": 0.229,
+    "winRate": 0.493
+   },
+   {
+    "id": 67,
+    "pickRate": 0.19,
+    "winRate": 0.501
+   },
+   {
+    "id": 12,
+    "pickRate": 0.115,
+    "winRate": 0.517
+   },
+   {
+    "id": 69,
+    "pickRate": 0.108,
+    "winRate": 0.544
+   },
+   {
+    "id": 20,
+    "pickRate": 0.095,
+    "winRate": 0.517
+   },
+   {
+    "id": 88,
+    "pickRate": 0.091,
+    "winRate": 0.553
+   },
+   {
+    "id": 81,
+    "pickRate": 0.086,
+    "winRate": 0.605
+   },
+   {
+    "id": 60,
+    "pickRate": 0.082,
+    "winRate": 0.489
+   }
+  ]
+ },
+ "1955841979": {
+  "matches": 8038,
+  "winRate": 0.5960437919880567,
+  "buyAt": 1851,
+  "heroes": [
+   {
+    "id": 6,
+    "pickRate": 0.132,
+    "winRate": 0.632
+   },
+   {
+    "id": 65,
+    "pickRate": 0.121,
+    "winRate": 0.533
+   },
+   {
+    "id": 80,
+    "pickRate": 0.115,
+    "winRate": 0.605
+   },
+   {
+    "id": 72,
+    "pickRate": 0.098,
+    "winRate": 0.639
+   },
+   {
+    "id": 84,
+    "pickRate": 0.083,
+    "winRate": 0.635
+   },
+   {
+    "id": 19,
+    "pickRate": 0.082,
+    "winRate": 0.559
+   },
+   {
+    "id": 64,
+    "pickRate": 0.075,
+    "winRate": 0.569
+   },
+   {
+    "id": 15,
+    "pickRate": 0.07,
+    "winRate": 0.576
+   }
+  ]
+ },
+ "1976391348": {
+  "matches": 23630,
+  "winRate": 0.5003385526872619,
+  "buyAt": 543,
+  "heroes": [
+   {
+    "id": 16,
+    "pickRate": 0.821,
+    "winRate": 0.492
+   },
+   {
+    "id": 19,
+    "pickRate": 0.74,
+    "winRate": 0.497
+   },
+   {
+    "id": 77,
+    "pickRate": 0.701,
+    "winRate": 0.526
+   },
+   {
+    "id": 18,
+    "pickRate": 0.697,
+    "winRate": 0.49
+   },
+   {
+    "id": 50,
+    "pickRate": 0.633,
+    "winRate": 0.465
+   },
+   {
+    "id": 27,
+    "pickRate": 0.556,
+    "winRate": 0.497
+   },
+   {
+    "id": 86,
+    "pickRate": 0.376,
+    "winRate": 0.477
+   },
+   {
+    "id": 81,
+    "pickRate": 0.317,
+    "winRate": 0.544
+   }
+  ]
+ },
+ "1998374645": {
+  "matches": 53610,
+  "winRate": 0.4983025554933781,
+  "buyAt": 414,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 1,
+    "winRate": 0.472
+   },
+   {
+    "id": 31,
+    "pickRate": 0.995,
+    "winRate": 0.542
+   },
+   {
+    "id": 18,
+    "pickRate": 0.985,
+    "winRate": 0.47
+   },
+   {
+    "id": 77,
+    "pickRate": 0.977,
+    "winRate": 0.515
+   },
+   {
+    "id": 50,
+    "pickRate": 0.971,
+    "winRate": 0.465
+   },
+   {
+    "id": 4,
+    "pickRate": 0.924,
+    "winRate": 0.518
+   },
+   {
+    "id": 35,
+    "pickRate": 0.922,
+    "winRate": 0.481
+   },
+   {
+    "id": 17,
+    "pickRate": 0.919,
+    "winRate": 0.452
+   }
+  ]
+ },
+ "2010028405": {
+  "matches": 18979,
+  "winRate": 0.5202592338900891,
+  "buyAt": 144,
+  "heroes": [
+   {
+    "id": 31,
+    "pickRate": 0.836,
+    "winRate": 0.545
+   },
+   {
+    "id": 15,
+    "pickRate": 0.804,
+    "winRate": 0.507
+   },
+   {
+    "id": 11,
+    "pickRate": 0.422,
+    "winRate": 0.542
+   },
+   {
+    "id": 14,
+    "pickRate": 0.362,
+    "winRate": 0.497
+   },
+   {
+    "id": 10,
+    "pickRate": 0.243,
+    "winRate": 0.482
+   },
+   {
+    "id": 64,
+    "pickRate": 0.174,
+    "winRate": 0.517
+   },
+   {
+    "id": 20,
+    "pickRate": 0.128,
+    "winRate": 0.546
+   },
+   {
+    "id": 52,
+    "pickRate": 0.081,
+    "winRate": 0.555
+   }
+  ]
+ },
+ "2037039379": {
+  "matches": 2724,
+  "winRate": 0.5748898678414097,
+  "buyAt": 1787,
+  "heroes": [
+   {
+    "id": 52,
+    "pickRate": 0.248,
+    "winRate": 0.554
+   },
+   {
+    "id": 65,
+    "pickRate": 0.106,
+    "winRate": 0.532
+   },
+   {
+    "id": 20,
+    "pickRate": 0.078,
+    "winRate": 0.546
+   },
+   {
+    "id": 76,
+    "pickRate": 0.078,
+    "winRate": 0.595
+   },
+   {
+    "id": 80,
+    "pickRate": 0.057,
+    "winRate": 0.591
+   },
+   {
+    "id": 13,
+    "pickRate": 0.052,
+    "winRate": 0.668
+   },
+   {
+    "id": 69,
+    "pickRate": 0.036,
+    "winRate": 0.577
+   },
+   {
+    "id": 8,
+    "pickRate": 0.028,
+    "winRate": 0.562
+   }
+  ]
+ },
+ "2059712766": {
+  "matches": 1302,
+  "winRate": 0.5199692780337941,
+  "buyAt": 765,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.141,
+    "winRate": 0.492
+   },
+   {
+    "id": 88,
+    "pickRate": 0.075,
+    "winRate": 0.525
+   },
+   {
+    "id": 81,
+    "pickRate": 0.059,
+    "winRate": 0.492
+   },
+   {
+    "id": 6,
+    "pickRate": 0.058,
+    "winRate": 0.52
+   },
+   {
+    "id": 85,
+    "pickRate": 0.03,
+    "winRate": 0.571
+   },
+   {
+    "id": 87,
+    "pickRate": 0.026,
+    "winRate": 0.525
+   },
+   {
+    "id": 14,
+    "pickRate": 0.02,
+    "winRate": 0.526
+   },
+   {
+    "id": 31,
+    "pickRate": 0.014,
+    "winRate": 0.546
+   }
+  ]
+ },
+ "2061878743": {
+  "matches": 3327,
+  "winRate": 0.44755034565674784,
+  "buyAt": 1291,
+  "heroes": [
+   {
+    "id": 86,
+    "pickRate": 0.243,
+    "winRate": 0.496
+   },
+   {
+    "id": 79,
+    "pickRate": 0.113,
+    "winRate": 0.492
+   },
+   {
+    "id": 67,
+    "pickRate": 0.107,
+    "winRate": 0.43
+   },
+   {
+    "id": 87,
+    "pickRate": 0.048,
+    "winRate": 0.412
+   },
+   {
+    "id": 64,
+    "pickRate": 0.048,
+    "winRate": 0.44
+   },
+   {
+    "id": 12,
+    "pickRate": 0.044,
+    "winRate": 0.375
+   },
+   {
+    "id": 52,
+    "pickRate": 0.041,
+    "winRate": 0.385
+   },
+   {
+    "id": 20,
+    "pickRate": 0.032,
+    "winRate": 0.416
+   }
+  ]
+ },
+ "2064029594": {
+  "matches": 27390,
+  "winRate": 0.5039430449069003,
+  "buyAt": 413,
+  "heroes": [
+   {
+    "id": 67,
+    "pickRate": 0.852,
+    "winRate": 0.5
+   },
+   {
+    "id": 25,
+    "pickRate": 0.852,
+    "winRate": 0.519
+   },
+   {
+    "id": 78,
+    "pickRate": 0.822,
+    "winRate": 0.461
+   },
+   {
+    "id": 81,
+    "pickRate": 0.819,
+    "winRate": 0.517
+   },
+   {
+    "id": 84,
+    "pickRate": 0.734,
+    "winRate": 0.496
+   },
+   {
+    "id": 10,
+    "pickRate": 0.708,
+    "winRate": 0.512
+   },
+   {
+    "id": 69,
+    "pickRate": 0.647,
+    "winRate": 0.475
+   },
+   {
+    "id": 79,
+    "pickRate": 0.569,
+    "winRate": 0.484
+   }
+  ]
+ },
+ "2081037738": {
+  "matches": 29994,
+  "winRate": 0.518837100753484,
+  "buyAt": 1038,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.937,
+    "winRate": 0.544
+   },
+   {
+    "id": 52,
+    "pickRate": 0.809,
+    "winRate": 0.478
+   },
+   {
+    "id": 1,
+    "pickRate": 0.802,
+    "winRate": 0.493
+   },
+   {
+    "id": 4,
+    "pickRate": 0.784,
+    "winRate": 0.519
+   },
+   {
+    "id": 66,
+    "pickRate": 0.74,
+    "winRate": 0.53
+   },
+   {
+    "id": 8,
+    "pickRate": 0.626,
+    "winRate": 0.53
+   },
+   {
+    "id": 88,
+    "pickRate": 0.618,
+    "winRate": 0.52
+   },
+   {
+    "id": 85,
+    "pickRate": 0.583,
+    "winRate": 0.525
+   }
+  ]
+ },
+ "2095565695": {
+  "matches": 7764,
+  "winRate": 0.5236991241628027,
+  "buyAt": 1303,
+  "heroes": [
+   {
+    "id": 80,
+    "pickRate": 0.358,
+    "winRate": 0.538
+   },
+   {
+    "id": 72,
+    "pickRate": 0.234,
+    "winRate": 0.507
+   },
+   {
+    "id": 16,
+    "pickRate": 0.226,
+    "winRate": 0.53
+   },
+   {
+    "id": 58,
+    "pickRate": 0.222,
+    "winRate": 0.59
+   },
+   {
+    "id": 64,
+    "pickRate": 0.209,
+    "winRate": 0.524
+   },
+   {
+    "id": 6,
+    "pickRate": 0.144,
+    "winRate": 0.53
+   },
+   {
+    "id": 65,
+    "pickRate": 0.117,
+    "winRate": 0.462
+   },
+   {
+    "id": 84,
+    "pickRate": 0.06,
+    "winRate": 0.5
+   }
+  ]
+ },
+ "2108215830": {
+  "matches": 5374,
+  "winRate": 0.5385187941942687,
+  "buyAt": 1041,
+  "heroes": [
+   {
+    "id": 8,
+    "pickRate": 0.476,
+    "winRate": 0.554
+   },
+   {
+    "id": 86,
+    "pickRate": 0.4,
+    "winRate": 0.514
+   },
+   {
+    "id": 67,
+    "pickRate": 0.217,
+    "winRate": 0.526
+   },
+   {
+    "id": 79,
+    "pickRate": 0.171,
+    "winRate": 0.548
+   },
+   {
+    "id": 76,
+    "pickRate": 0.151,
+    "winRate": 0.531
+   },
+   {
+    "id": 84,
+    "pickRate": 0.129,
+    "winRate": 0.571
+   },
+   {
+    "id": 11,
+    "pickRate": 0.102,
+    "winRate": 0.552
+   },
+   {
+    "id": 12,
+    "pickRate": 0.07,
+    "winRate": 0.489
+   }
+  ]
+ },
+ "2121044373": {
+  "matches": 46881,
+  "winRate": 0.5084362534928862,
+  "buyAt": 1248,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.976,
+    "winRate": 0.473
+   },
+   {
+    "id": 50,
+    "pickRate": 0.937,
+    "winRate": 0.468
+   },
+   {
+    "id": 4,
+    "pickRate": 0.876,
+    "winRate": 0.518
+   },
+   {
+    "id": 31,
+    "pickRate": 0.855,
+    "winRate": 0.552
+   },
+   {
+    "id": 17,
+    "pickRate": 0.835,
+    "winRate": 0.462
+   },
+   {
+    "id": 78,
+    "pickRate": 0.817,
+    "winRate": 0.461
+   },
+   {
+    "id": 35,
+    "pickRate": 0.798,
+    "winRate": 0.484
+   },
+   {
+    "id": 10,
+    "pickRate": 0.795,
+    "winRate": 0.514
+   }
+  ]
+ },
+ "2142980412": {
+  "matches": 538,
+  "winRate": 0.570631970260223,
+  "buyAt": 1672,
+  "heroes": [
+   {
+    "id": 16,
+    "pickRate": 0.068,
+    "winRate": 0.53
+   },
+   {
+    "id": 63,
+    "pickRate": 0.036,
+    "winRate": 0.599
+   },
+   {
+    "id": 64,
+    "pickRate": 0.011,
+    "winRate": 0.662
+   }
+  ]
+ },
+ "2152872419": {
+  "matches": 17765,
+  "winRate": 0.509090909090909,
+  "buyAt": 969,
+  "heroes": [
+   {
+    "id": 10,
+    "pickRate": 0.768,
+    "winRate": 0.505
+   },
+   {
+    "id": 3,
+    "pickRate": 0.725,
+    "winRate": 0.497
+   },
+   {
+    "id": 17,
+    "pickRate": 0.656,
+    "winRate": 0.459
+   },
+   {
+    "id": 14,
+    "pickRate": 0.508,
+    "winRate": 0.497
+   },
+   {
+    "id": 31,
+    "pickRate": 0.486,
+    "winRate": 0.576
+   },
+   {
+    "id": 78,
+    "pickRate": 0.269,
+    "winRate": 0.431
+   },
+   {
+    "id": 69,
+    "pickRate": 0.085,
+    "winRate": 0.459
+   },
+   {
+    "id": 35,
+    "pickRate": 0.067,
+    "winRate": 0.515
+   }
+  ]
+ },
+ "2163598980": {
+  "matches": 40631,
+  "winRate": 0.5173882011272182,
+  "buyAt": 1388,
+  "heroes": [
+   {
+    "id": 72,
+    "pickRate": 0.679,
+    "winRate": 0.511
+   },
+   {
+    "id": 65,
+    "pickRate": 0.673,
+    "winRate": 0.489
+   },
+   {
+    "id": 15,
+    "pickRate": 0.629,
+    "winRate": 0.521
+   },
+   {
+    "id": 6,
+    "pickRate": 0.62,
+    "winRate": 0.524
+   },
+   {
+    "id": 25,
+    "pickRate": 0.602,
+    "winRate": 0.532
+   },
+   {
+    "id": 80,
+    "pickRate": 0.562,
+    "winRate": 0.518
+   },
+   {
+    "id": 19,
+    "pickRate": 0.521,
+    "winRate": 0.514
+   },
+   {
+    "id": 84,
+    "pickRate": 0.472,
+    "winRate": 0.477
+   }
+  ]
+ },
+ "2221211450": {
+  "matches": 4808,
+  "winRate": 0.586522462562396,
+  "buyAt": 1637,
+  "heroes": [
+   {
+    "id": 81,
+    "pickRate": 0.349,
+    "winRate": 0.584
+   },
+   {
+    "id": 3,
+    "pickRate": 0.211,
+    "winRate": 0.578
+   },
+   {
+    "id": 14,
+    "pickRate": 0.18,
+    "winRate": 0.579
+   },
+   {
+    "id": 65,
+    "pickRate": 0.099,
+    "winRate": 0.518
+   },
+   {
+    "id": 88,
+    "pickRate": 0.094,
+    "winRate": 0.575
+   },
+   {
+    "id": 84,
+    "pickRate": 0.094,
+    "winRate": 0.61
+   },
+   {
+    "id": 4,
+    "pickRate": 0.073,
+    "winRate": 0.567
+   },
+   {
+    "id": 7,
+    "pickRate": 0.043,
+    "winRate": 0.629
+   }
+  ]
+ },
+ "2226497419": {
+  "matches": 9499,
+  "winRate": 0.5919570481103275,
+  "buyAt": 1605,
+  "heroes": [
+   {
+    "id": 25,
+    "pickRate": 0.583,
+    "winRate": 0.586
+   },
+   {
+    "id": 1,
+    "pickRate": 0.344,
+    "winRate": 0.546
+   },
+   {
+    "id": 7,
+    "pickRate": 0.258,
+    "winRate": 0.591
+   },
+   {
+    "id": 76,
+    "pickRate": 0.229,
+    "winRate": 0.61
+   },
+   {
+    "id": 13,
+    "pickRate": 0.146,
+    "winRate": 0.607
+   },
+   {
+    "id": 2,
+    "pickRate": 0.111,
+    "winRate": 0.634
+   },
+   {
+    "id": 81,
+    "pickRate": 0.1,
+    "winRate": 0.565
+   },
+   {
+    "id": 78,
+    "pickRate": 0.092,
+    "winRate": 0.56
+   }
+  ]
+ },
+ "2356412290": {
+  "matches": 28393,
+  "winRate": 0.5075194590215898,
+  "buyAt": 737,
+  "heroes": [
+   {
+    "id": 87,
+    "pickRate": 0.967,
+    "winRate": 0.509
+   },
+   {
+    "id": 25,
+    "pickRate": 0.937,
+    "winRate": 0.512
+   },
+   {
+    "id": 52,
+    "pickRate": 0.871,
+    "winRate": 0.469
+   },
+   {
+    "id": 1,
+    "pickRate": 0.829,
+    "winRate": 0.486
+   },
+   {
+    "id": 20,
+    "pickRate": 0.77,
+    "winRate": 0.515
+   },
+   {
+    "id": 2,
+    "pickRate": 0.48,
+    "winRate": 0.553
+   },
+   {
+    "id": 14,
+    "pickRate": 0.452,
+    "winRate": 0.501
+   },
+   {
+    "id": 3,
+    "pickRate": 0.438,
+    "winRate": 0.533
+   }
+  ]
+ },
+ "2407033488": {
+  "matches": 3357,
+  "winRate": 0.5186178135239797,
+  "buyAt": 400,
+  "heroes": [
+   {
+    "id": 8,
+    "pickRate": 0.693,
+    "winRate": 0.511
+   },
+   {
+    "id": 58,
+    "pickRate": 0.21,
+    "winRate": 0.577
+   },
+   {
+    "id": 78,
+    "pickRate": 0.088,
+    "winRate": 0.387
+   },
+   {
+    "id": 84,
+    "pickRate": 0.073,
+    "winRate": 0.533
+   },
+   {
+    "id": 7,
+    "pickRate": 0.056,
+    "winRate": 0.487
+   },
+   {
+    "id": 20,
+    "pickRate": 0.025,
+    "winRate": 0.633
+   },
+   {
+    "id": 25,
+    "pickRate": 0.025,
+    "winRate": 0.47
+   },
+   {
+    "id": 65,
+    "pickRate": 0.023,
+    "winRate": 0.441
+   }
+  ]
+ },
+ "2407781327": {
+  "matches": 1128,
+  "winRate": 0.62677304964539,
+  "buyAt": 1784,
+  "heroes": [
+   {
+    "id": 72,
+    "pickRate": 0.125,
+    "winRate": 0.563
+   },
+   {
+    "id": 84,
+    "pickRate": 0.069,
+    "winRate": 0.724
+   },
+   {
+    "id": 27,
+    "pickRate": 0.044,
+    "winRate": 0.636
+   },
+   {
+    "id": 6,
+    "pickRate": 0.031,
+    "winRate": 0.667
+   },
+   {
+    "id": 25,
+    "pickRate": 0.014,
+    "winRate": 0.64
+   },
+   {
+    "id": 16,
+    "pickRate": 0.012,
+    "winRate": 0.755
+   },
+   {
+    "id": 15,
+    "pickRate": 0.01,
+    "winRate": 0.618
+   },
+   {
+    "id": 64,
+    "pickRate": 0.006,
+    "winRate": 0.75
+   }
+  ]
+ },
+ "2417568017": {
+  "matches": 2504,
+  "winRate": 0.5778753993610224,
+  "buyAt": 1725,
+  "heroes": [
+   {
+    "id": 18,
+    "pickRate": 0.222,
+    "winRate": 0.582
+   },
+   {
+    "id": 16,
+    "pickRate": 0.18,
+    "winRate": 0.581
+   },
+   {
+    "id": 72,
+    "pickRate": 0.093,
+    "winRate": 0.579
+   },
+   {
+    "id": 66,
+    "pickRate": 0.071,
+    "winRate": 0.64
+   },
+   {
+    "id": 79,
+    "pickRate": 0.057,
+    "winRate": 0.536
+   },
+   {
+    "id": 12,
+    "pickRate": 0.056,
+    "winRate": 0.62
+   },
+   {
+    "id": 81,
+    "pickRate": 0.032,
+    "winRate": 0.537
+   },
+   {
+    "id": 77,
+    "pickRate": 0.028,
+    "winRate": 0.625
+   }
+  ]
+ },
+ "2447176615": {
+  "matches": 33693,
+  "winRate": 0.5094233223518239,
+  "buyAt": 943,
+  "heroes": [
+   {
+    "id": 66,
+    "pickRate": 0.857,
+    "winRate": 0.538
+   },
+   {
+    "id": 84,
+    "pickRate": 0.787,
+    "winRate": 0.488
+   },
+   {
+    "id": 25,
+    "pickRate": 0.724,
+    "winRate": 0.525
+   },
+   {
+    "id": 15,
+    "pickRate": 0.722,
+    "winRate": 0.516
+   },
+   {
+    "id": 16,
+    "pickRate": 0.611,
+    "winRate": 0.506
+   },
+   {
+    "id": 65,
+    "pickRate": 0.526,
+    "winRate": 0.469
+   },
+   {
+    "id": 18,
+    "pickRate": 0.434,
+    "winRate": 0.47
+   },
+   {
+    "id": 8,
+    "pickRate": 0.42,
+    "winRate": 0.5
+   }
+  ]
+ },
+ "2462046703": {
+  "matches": 811,
+  "winRate": 0.4784217016029593,
+  "buyAt": 113,
+  "heroes": [
+   {
+    "id": 20,
+    "pickRate": 0.122,
+    "winRate": 0.482
+   },
+   {
+    "id": 87,
+    "pickRate": 0.042,
+    "winRate": 0.545
+   },
+   {
+    "id": 79,
+    "pickRate": 0.041,
+    "winRate": 0.467
+   },
+   {
+    "id": 11,
+    "pickRate": 0.023,
+    "winRate": 0.443
+   },
+   {
+    "id": 13,
+    "pickRate": 0.02,
+    "winRate": 0.452
+   }
+  ]
+ },
+ "2463960640": {
+  "matches": 2692,
+  "winRate": 0.5148588410104011,
+  "buyAt": 1270,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.267,
+    "winRate": 0.503
+   },
+   {
+    "id": 8,
+    "pickRate": 0.216,
+    "winRate": 0.506
+   },
+   {
+    "id": 65,
+    "pickRate": 0.136,
+    "winRate": 0.503
+   },
+   {
+    "id": 72,
+    "pickRate": 0.045,
+    "winRate": 0.46
+   },
+   {
+    "id": 20,
+    "pickRate": 0.044,
+    "winRate": 0.553
+   },
+   {
+    "id": 76,
+    "pickRate": 0.043,
+    "winRate": 0.5
+   },
+   {
+    "id": 58,
+    "pickRate": 0.033,
+    "winRate": 0.516
+   },
+   {
+    "id": 13,
+    "pickRate": 0.029,
+    "winRate": 0.6
+   }
+  ]
+ },
+ "2480592370": {
+  "matches": 8475,
+  "winRate": 0.543244837758112,
+  "buyAt": 1455,
+  "heroes": [
+   {
+    "id": 52,
+    "pickRate": 0.836,
+    "winRate": 0.499
+   },
+   {
+    "id": 7,
+    "pickRate": 0.536,
+    "winRate": 0.533
+   },
+   {
+    "id": 13,
+    "pickRate": 0.385,
+    "winRate": 0.551
+   },
+   {
+    "id": 1,
+    "pickRate": 0.262,
+    "winRate": 0.535
+   },
+   {
+    "id": 76,
+    "pickRate": 0.145,
+    "winRate": 0.592
+   },
+   {
+    "id": 87,
+    "pickRate": 0.144,
+    "winRate": 0.609
+   },
+   {
+    "id": 58,
+    "pickRate": 0.107,
+    "winRate": 0.651
+   },
+   {
+    "id": 65,
+    "pickRate": 0.065,
+    "winRate": 0.518
+   }
+  ]
+ },
+ "2481177645": {
+  "matches": 22333,
+  "winRate": 0.5129181032552724,
+  "buyAt": 1013,
+  "heroes": [
+   {
+    "id": 6,
+    "pickRate": 0.887,
+    "winRate": 0.514
+   },
+   {
+    "id": 80,
+    "pickRate": 0.831,
+    "winRate": 0.514
+   },
+   {
+    "id": 16,
+    "pickRate": 0.751,
+    "winRate": 0.499
+   },
+   {
+    "id": 64,
+    "pickRate": 0.608,
+    "winRate": 0.521
+   },
+   {
+    "id": 19,
+    "pickRate": 0.591,
+    "winRate": 0.495
+   },
+   {
+    "id": 27,
+    "pickRate": 0.206,
+    "winRate": 0.545
+   },
+   {
+    "id": 15,
+    "pickRate": 0.12,
+    "winRate": 0.566
+   },
+   {
+    "id": 84,
+    "pickRate": 0.07,
+    "winRate": 0.489
+   }
+  ]
+ },
+ "2519598785": {
+  "matches": 30273,
+  "winRate": 0.548871932084696,
+  "buyAt": 1523,
+  "heroes": [
+   {
+    "id": 77,
+    "pickRate": 0.867,
+    "winRate": 0.531
+   },
+   {
+    "id": 63,
+    "pickRate": 0.803,
+    "winRate": 0.506
+   },
+   {
+    "id": 85,
+    "pickRate": 0.711,
+    "winRate": 0.545
+   },
+   {
+    "id": 17,
+    "pickRate": 0.705,
+    "winRate": 0.495
+   },
+   {
+    "id": 27,
+    "pickRate": 0.541,
+    "winRate": 0.527
+   },
+   {
+    "id": 78,
+    "pickRate": 0.516,
+    "winRate": 0.508
+   },
+   {
+    "id": 86,
+    "pickRate": 0.514,
+    "winRate": 0.557
+   },
+   {
+    "id": 12,
+    "pickRate": 0.423,
+    "winRate": 0.536
+   }
+  ]
+ },
+ "2533252781": {
+  "matches": 4105,
+  "winRate": 0.5922046285018271,
+  "buyAt": 1846,
+  "heroes": [
+   {
+    "id": 50,
+    "pickRate": 0.242,
+    "winRate": 0.586
+   },
+   {
+    "id": 66,
+    "pickRate": 0.212,
+    "winRate": 0.662
+   },
+   {
+    "id": 63,
+    "pickRate": 0.141,
+    "winRate": 0.6
+   },
+   {
+    "id": 81,
+    "pickRate": 0.1,
+    "winRate": 0.612
+   },
+   {
+    "id": 85,
+    "pickRate": 0.079,
+    "winRate": 0.515
+   },
+   {
+    "id": 19,
+    "pickRate": 0.077,
+    "winRate": 0.564
+   },
+   {
+    "id": 78,
+    "pickRate": 0.066,
+    "winRate": 0.53
+   },
+   {
+    "id": 77,
+    "pickRate": 0.06,
+    "winRate": 0.665
+   }
+  ]
+ },
+ "2566692615": {
+  "matches": 11204,
+  "winRate": 0.5115137450910389,
+  "buyAt": 878,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.844,
+    "winRate": 0.497
+   },
+   {
+    "id": 87,
+    "pickRate": 0.689,
+    "winRate": 0.511
+   },
+   {
+    "id": 66,
+    "pickRate": 0.633,
+    "winRate": 0.533
+   },
+   {
+    "id": 27,
+    "pickRate": 0.465,
+    "winRate": 0.501
+   },
+   {
+    "id": 12,
+    "pickRate": 0.426,
+    "winRate": 0.467
+   },
+   {
+    "id": 77,
+    "pickRate": 0.407,
+    "winRate": 0.484
+   },
+   {
+    "id": 20,
+    "pickRate": 0.269,
+    "winRate": 0.546
+   },
+   {
+    "id": 11,
+    "pickRate": 0.203,
+    "winRate": 0.559
+   }
+  ]
+ },
+ "2603935618": {
+  "matches": 50983,
+  "winRate": 0.5044230429751093,
+  "buyAt": 810,
+  "heroes": [
+   {
+    "id": 19,
+    "pickRate": 0.875,
+    "winRate": 0.495
+   },
+   {
+    "id": 81,
+    "pickRate": 0.871,
+    "winRate": 0.517
+   },
+   {
+    "id": 52,
+    "pickRate": 0.857,
+    "winRate": 0.472
+   },
+   {
+    "id": 27,
+    "pickRate": 0.831,
+    "winRate": 0.493
+   },
+   {
+    "id": 4,
+    "pickRate": 0.823,
+    "winRate": 0.52
+   },
+   {
+    "id": 2,
+    "pickRate": 0.813,
+    "winRate": 0.542
+   },
+   {
+    "id": 77,
+    "pickRate": 0.775,
+    "winRate": 0.534
+   },
+   {
+    "id": 18,
+    "pickRate": 0.688,
+    "winRate": 0.479
+   }
+  ]
+ },
+ "2617435668": {
+  "matches": 6408,
+  "winRate": 0.5156054931335831,
+  "buyAt": 1719,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.38,
+    "winRate": 0.507
+   },
+   {
+    "id": 67,
+    "pickRate": 0.237,
+    "winRate": 0.525
+   },
+   {
+    "id": 15,
+    "pickRate": 0.145,
+    "winRate": 0.492
+   },
+   {
+    "id": 64,
+    "pickRate": 0.113,
+    "winRate": 0.546
+   },
+   {
+    "id": 14,
+    "pickRate": 0.11,
+    "winRate": 0.533
+   },
+   {
+    "id": 13,
+    "pickRate": 0.106,
+    "winRate": 0.546
+   },
+   {
+    "id": 69,
+    "pickRate": 0.081,
+    "winRate": 0.511
+   },
+   {
+    "id": 86,
+    "pickRate": 0.077,
+    "winRate": 0.535
+   }
+  ]
+ },
+ "2678489038": {
+  "matches": 8348,
+  "winRate": 0.5086248203162435,
+  "buyAt": 1173,
+  "heroes": [
+   {
+    "id": 10,
+    "pickRate": 0.522,
+    "winRate": 0.516
+   },
+   {
+    "id": 65,
+    "pickRate": 0.357,
+    "winRate": 0.478
+   },
+   {
+    "id": 14,
+    "pickRate": 0.241,
+    "winRate": 0.51
+   },
+   {
+    "id": 69,
+    "pickRate": 0.218,
+    "winRate": 0.483
+   },
+   {
+    "id": 13,
+    "pickRate": 0.099,
+    "winRate": 0.498
+   },
+   {
+    "id": 35,
+    "pickRate": 0.073,
+    "winRate": 0.507
+   },
+   {
+    "id": 84,
+    "pickRate": 0.073,
+    "winRate": 0.663
+   },
+   {
+    "id": 58,
+    "pickRate": 0.065,
+    "winRate": 0.589
+   }
+  ]
+ },
+ "2717651715": {
+  "matches": 29589,
+  "winRate": 0.5311433302916625,
+  "buyAt": 1413,
+  "heroes": [
+   {
+    "id": 1,
+    "pickRate": 0.759,
+    "winRate": 0.502
+   },
+   {
+    "id": 88,
+    "pickRate": 0.754,
+    "winRate": 0.548
+   },
+   {
+    "id": 50,
+    "pickRate": 0.734,
+    "winRate": 0.487
+   },
+   {
+    "id": 18,
+    "pickRate": 0.604,
+    "winRate": 0.495
+   },
+   {
+    "id": 6,
+    "pickRate": 0.574,
+    "winRate": 0.559
+   },
+   {
+    "id": 87,
+    "pickRate": 0.548,
+    "winRate": 0.517
+   },
+   {
+    "id": 60,
+    "pickRate": 0.49,
+    "winRate": 0.517
+   },
+   {
+    "id": 11,
+    "pickRate": 0.455,
+    "winRate": 0.564
+   }
+  ]
+ },
+ "2739107182": {
+  "matches": 17198,
+  "winRate": 0.52785207582277,
+  "buyAt": 1185,
+  "heroes": [
+   {
+    "id": 58,
+    "pickRate": 0.97,
+    "winRate": 0.544
+   },
+   {
+    "id": 13,
+    "pickRate": 0.845,
+    "winRate": 0.518
+   },
+   {
+    "id": 3,
+    "pickRate": 0.647,
+    "winRate": 0.517
+   },
+   {
+    "id": 64,
+    "pickRate": 0.239,
+    "winRate": 0.546
+   },
+   {
+    "id": 7,
+    "pickRate": 0.164,
+    "winRate": 0.506
+   },
+   {
+    "id": 1,
+    "pickRate": 0.131,
+    "winRate": 0.515
+   },
+   {
+    "id": 17,
+    "pickRate": 0.096,
+    "winRate": 0.534
+   },
+   {
+    "id": 15,
+    "pickRate": 0.083,
+    "winRate": 0.575
+   }
+  ]
+ },
+ "2800629741": {
+  "matches": 1056,
+  "winRate": 0.6079545454545454,
+  "buyAt": 1446,
+  "heroes": [
+   {
+    "id": 85,
+    "pickRate": 0.147,
+    "winRate": 0.656
+   },
+   {
+    "id": 60,
+    "pickRate": 0.082,
+    "winRate": 0.586
+   },
+   {
+    "id": 31,
+    "pickRate": 0.072,
+    "winRate": 0.59
+   },
+   {
+    "id": 76,
+    "pickRate": 0.026,
+    "winRate": 0.655
+   },
+   {
+    "id": 8,
+    "pickRate": 0.025,
+    "winRate": 0.585
+   }
+  ]
+ },
+ "2820116164": {
+  "matches": 2749,
+  "winRate": 0.6085849399781739,
+  "buyAt": 1774,
+  "heroes": [
+   {
+    "id": 60,
+    "pickRate": 0.124,
+    "winRate": 0.619
+   },
+   {
+    "id": 35,
+    "pickRate": 0.111,
+    "winRate": 0.561
+   },
+   {
+    "id": 52,
+    "pickRate": 0.087,
+    "winRate": 0.65
+   },
+   {
+    "id": 27,
+    "pickRate": 0.079,
+    "winRate": 0.599
+   },
+   {
+    "id": 86,
+    "pickRate": 0.07,
+    "winRate": 0.625
+   },
+   {
+    "id": 20,
+    "pickRate": 0.058,
+    "winRate": 0.609
+   },
+   {
+    "id": 3,
+    "pickRate": 0.049,
+    "winRate": 0.57
+   },
+   {
+    "id": 85,
+    "pickRate": 0.044,
+    "winRate": 0.699
+   }
+  ]
+ },
+ "2829638276": {
+  "matches": 18362,
+  "winRate": 0.49684130269033877,
+  "buyAt": 123,
+  "heroes": [
+   {
+    "id": 81,
+    "pickRate": 0.896,
+    "winRate": 0.512
+   },
+   {
+    "id": 4,
+    "pickRate": 0.71,
+    "winRate": 0.516
+   },
+   {
+    "id": 15,
+    "pickRate": 0.366,
+    "winRate": 0.487
+   },
+   {
+    "id": 87,
+    "pickRate": 0.33,
+    "winRate": 0.486
+   },
+   {
+    "id": 78,
+    "pickRate": 0.235,
+    "winRate": 0.466
+   },
+   {
+    "id": 84,
+    "pickRate": 0.228,
+    "winRate": 0.526
+   },
+   {
+    "id": 50,
+    "pickRate": 0.226,
+    "winRate": 0.464
+   },
+   {
+    "id": 11,
+    "pickRate": 0.213,
+    "winRate": 0.511
+   }
+  ]
+ },
+ "2922054143": {
+  "matches": 6712,
+  "winRate": 0.47586412395709177,
+  "buyAt": 396,
+  "heroes": [
+   {
+    "id": 86,
+    "pickRate": 0.472,
+    "winRate": 0.505
+   },
+   {
+    "id": 17,
+    "pickRate": 0.161,
+    "winRate": 0.443
+   },
+   {
+    "id": 79,
+    "pickRate": 0.153,
+    "winRate": 0.515
+   },
+   {
+    "id": 67,
+    "pickRate": 0.146,
+    "winRate": 0.474
+   },
+   {
+    "id": 52,
+    "pickRate": 0.138,
+    "winRate": 0.452
+   },
+   {
+    "id": 3,
+    "pickRate": 0.082,
+    "winRate": 0.499
+   },
+   {
+    "id": 13,
+    "pickRate": 0.073,
+    "winRate": 0.476
+   },
+   {
+    "id": 20,
+    "pickRate": 0.071,
+    "winRate": 0.434
+   }
+  ]
+ },
+ "2947183272": {
+  "matches": 1656,
+  "winRate": 0.483695652173913,
+  "buyAt": 908,
+  "heroes": [
+   {
+    "id": 88,
+    "pickRate": 0.365,
+    "winRate": 0.531
+   },
+   {
+    "id": 85,
+    "pickRate": 0.072,
+    "winRate": 0.558
+   },
+   {
+    "id": 86,
+    "pickRate": 0.071,
+    "winRate": 0.489
+   },
+   {
+    "id": 19,
+    "pickRate": 0.06,
+    "winRate": 0.451
+   },
+   {
+    "id": 77,
+    "pickRate": 0.041,
+    "winRate": 0.406
+   },
+   {
+    "id": 66,
+    "pickRate": 0.041,
+    "winRate": 0.487
+   },
+   {
+    "id": 4,
+    "pickRate": 0.029,
+    "winRate": 0.398
+   },
+   {
+    "id": 81,
+    "pickRate": 0.012,
+    "winRate": 0.333
+   }
+  ]
+ },
+ "2951612397": {
+  "matches": 23611,
+  "winRate": 0.5134894752445894,
+  "buyAt": 1170,
+  "heroes": [
+   {
+    "id": 1,
+    "pickRate": 0.742,
+    "winRate": 0.49
+   },
+   {
+    "id": 88,
+    "pickRate": 0.683,
+    "winRate": 0.523
+   },
+   {
+    "id": 11,
+    "pickRate": 0.666,
+    "winRate": 0.542
+   },
+   {
+    "id": 50,
+    "pickRate": 0.501,
+    "winRate": 0.472
+   },
+   {
+    "id": 18,
+    "pickRate": 0.47,
+    "winRate": 0.479
+   },
+   {
+    "id": 87,
+    "pickRate": 0.449,
+    "winRate": 0.507
+   },
+   {
+    "id": 60,
+    "pickRate": 0.403,
+    "winRate": 0.492
+   },
+   {
+    "id": 67,
+    "pickRate": 0.367,
+    "winRate": 0.527
+   }
+  ]
+ },
+ "2956256701": {
+  "matches": 1313,
+  "winRate": 0.523990860624524,
+  "buyAt": 931,
+  "heroes": [
+   {
+    "id": 79,
+    "pickRate": 0.32,
+    "winRate": 0.517
+   },
+   {
+    "id": 20,
+    "pickRate": 0.099,
+    "winRate": 0.505
+   },
+   {
+    "id": 12,
+    "pickRate": 0.086,
+    "winRate": 0.565
+   },
+   {
+    "id": 88,
+    "pickRate": 0.08,
+    "winRate": 0.528
+   },
+   {
+    "id": 11,
+    "pickRate": 0.017,
+    "winRate": 0.569
+   },
+   {
+    "id": 67,
+    "pickRate": 0.008,
+    "winRate": 0.633
+   }
+  ]
+ },
+ "2971868509": {
+  "matches": 35418,
+  "winRate": 0.5190863402789542,
+  "buyAt": 806,
+  "heroes": [
+   {
+    "id": 6,
+    "pickRate": 0.766,
+    "winRate": 0.515
+   },
+   {
+    "id": 13,
+    "pickRate": 0.703,
+    "winRate": 0.529
+   },
+   {
+    "id": 64,
+    "pickRate": 0.597,
+    "winRate": 0.494
+   },
+   {
+    "id": 58,
+    "pickRate": 0.588,
+    "winRate": 0.547
+   },
+   {
+    "id": 31,
+    "pickRate": 0.535,
+    "winRate": 0.559
+   },
+   {
+    "id": 72,
+    "pickRate": 0.508,
+    "winRate": 0.502
+   },
+   {
+    "id": 25,
+    "pickRate": 0.421,
+    "winRate": 0.509
+   },
+   {
+    "id": 20,
+    "pickRate": 0.325,
+    "winRate": 0.527
+   }
+  ]
+ },
+ "3005970438": {
+  "matches": 20472,
+  "winRate": 0.5547088706525987,
+  "buyAt": 1456,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.939,
+    "winRate": 0.55
+   },
+   {
+    "id": 66,
+    "pickRate": 0.671,
+    "winRate": 0.559
+   },
+   {
+    "id": 1,
+    "pickRate": 0.629,
+    "winRate": 0.525
+   },
+   {
+    "id": 52,
+    "pickRate": 0.617,
+    "winRate": 0.513
+   },
+   {
+    "id": 8,
+    "pickRate": 0.547,
+    "winRate": 0.546
+   },
+   {
+    "id": 4,
+    "pickRate": 0.458,
+    "winRate": 0.554
+   },
+   {
+    "id": 88,
+    "pickRate": 0.449,
+    "winRate": 0.555
+   },
+   {
+    "id": 76,
+    "pickRate": 0.433,
+    "winRate": 0.59
+   }
+  ]
+ },
+ "3028234315": {
+  "matches": 2983,
+  "winRate": 0.5849815621857191,
+  "buyAt": 1669,
+  "heroes": [
+   {
+    "id": 81,
+    "pickRate": 0.284,
+    "winRate": 0.543
+   },
+   {
+    "id": 84,
+    "pickRate": 0.153,
+    "winRate": 0.591
+   },
+   {
+    "id": 85,
+    "pickRate": 0.095,
+    "winRate": 0.611
+   },
+   {
+    "id": 15,
+    "pickRate": 0.054,
+    "winRate": 0.569
+   },
+   {
+    "id": 25,
+    "pickRate": 0.05,
+    "winRate": 0.626
+   },
+   {
+    "id": 18,
+    "pickRate": 0.047,
+    "winRate": 0.634
+   },
+   {
+    "id": 77,
+    "pickRate": 0.044,
+    "winRate": 0.581
+   },
+   {
+    "id": 6,
+    "pickRate": 0.041,
+    "winRate": 0.584
+   }
+  ]
+ },
+ "3074274290": {
+  "matches": 14182,
+  "winRate": 0.5037371315752363,
+  "buyAt": 497,
+  "heroes": [
+   {
+    "id": 18,
+    "pickRate": 0.466,
+    "winRate": 0.486
+   },
+   {
+    "id": 12,
+    "pickRate": 0.464,
+    "winRate": 0.46
+   },
+   {
+    "id": 67,
+    "pickRate": 0.396,
+    "winRate": 0.503
+   },
+   {
+    "id": 11,
+    "pickRate": 0.394,
+    "winRate": 0.547
+   },
+   {
+    "id": 16,
+    "pickRate": 0.372,
+    "winRate": 0.493
+   },
+   {
+    "id": 79,
+    "pickRate": 0.335,
+    "winRate": 0.505
+   },
+   {
+    "id": 64,
+    "pickRate": 0.218,
+    "winRate": 0.517
+   },
+   {
+    "id": 69,
+    "pickRate": 0.216,
+    "winRate": 0.494
+   }
+  ]
+ },
+ "3077079169": {
+  "matches": 42193,
+  "winRate": 0.503258834403811,
+  "buyAt": 395,
+  "heroes": [
+   {
+    "id": 78,
+    "pickRate": 0.99,
+    "winRate": 0.453
+   },
+   {
+    "id": 81,
+    "pickRate": 0.985,
+    "winRate": 0.513
+   },
+   {
+    "id": 25,
+    "pickRate": 0.96,
+    "winRate": 0.51
+   },
+   {
+    "id": 67,
+    "pickRate": 0.953,
+    "winRate": 0.499
+   },
+   {
+    "id": 3,
+    "pickRate": 0.81,
+    "winRate": 0.493
+   },
+   {
+    "id": 35,
+    "pickRate": 0.806,
+    "winRate": 0.489
+   },
+   {
+    "id": 10,
+    "pickRate": 0.796,
+    "winRate": 0.503
+   },
+   {
+    "id": 84,
+    "pickRate": 0.748,
+    "winRate": 0.494
+   }
+  ]
+ },
+ "3140772621": {
+  "matches": 5318,
+  "winRate": 0.5107183151560737,
+  "buyAt": 1448,
+  "heroes": [
+   {
+    "id": 88,
+    "pickRate": 0.54,
+    "winRate": 0.518
+   },
+   {
+    "id": 19,
+    "pickRate": 0.104,
+    "winRate": 0.532
+   },
+   {
+    "id": 72,
+    "pickRate": 0.1,
+    "winRate": 0.503
+   },
+   {
+    "id": 85,
+    "pickRate": 0.083,
+    "winRate": 0.599
+   },
+   {
+    "id": 18,
+    "pickRate": 0.08,
+    "winRate": 0.459
+   },
+   {
+    "id": 6,
+    "pickRate": 0.079,
+    "winRate": 0.491
+   },
+   {
+    "id": 15,
+    "pickRate": 0.066,
+    "winRate": 0.519
+   },
+   {
+    "id": 80,
+    "pickRate": 0.064,
+    "winRate": 0.555
+   }
+  ]
+ },
+ "3144988365": {
+  "matches": 5652,
+  "winRate": 0.49380750176928523,
+  "buyAt": 773,
+  "heroes": [
+   {
+    "id": 19,
+    "pickRate": 0.666,
+    "winRate": 0.495
+   },
+   {
+    "id": 79,
+    "pickRate": 0.119,
+    "winRate": 0.469
+   },
+   {
+    "id": 86,
+    "pickRate": 0.064,
+    "winRate": 0.515
+   },
+   {
+    "id": 12,
+    "pickRate": 0.04,
+    "winRate": 0.5
+   },
+   {
+    "id": 20,
+    "pickRate": 0.037,
+    "winRate": 0.449
+   },
+   {
+    "id": 67,
+    "pickRate": 0.022,
+    "winRate": 0.518
+   },
+   {
+    "id": 87,
+    "pickRate": 0.02,
+    "winRate": 0.563
+   },
+   {
+    "id": 35,
+    "pickRate": 0.02,
+    "winRate": 0.4
+   }
+  ]
+ },
+ "3190916303": {
+  "matches": 25979,
+  "winRate": 0.5008275915162247,
+  "buyAt": 870,
+  "heroes": [
+   {
+    "id": 27,
+    "pickRate": 0.931,
+    "winRate": 0.494
+   },
+   {
+    "id": 72,
+    "pickRate": 0.927,
+    "winRate": 0.495
+   },
+   {
+    "id": 16,
+    "pickRate": 0.88,
+    "winRate": 0.495
+   },
+   {
+    "id": 64,
+    "pickRate": 0.873,
+    "winRate": 0.5
+   },
+   {
+    "id": 15,
+    "pickRate": 0.805,
+    "winRate": 0.505
+   },
+   {
+    "id": 35,
+    "pickRate": 0.614,
+    "winRate": 0.515
+   },
+   {
+    "id": 80,
+    "pickRate": 0.146,
+    "winRate": 0.51
+   },
+   {
+    "id": 88,
+    "pickRate": 0.138,
+    "winRate": 0.572
+   }
+  ]
+ },
+ "3261353684": {
+  "matches": 38485,
+  "winRate": 0.535195530726257,
+  "buyAt": 1462,
+  "heroes": [
+   {
+    "id": 85,
+    "pickRate": 0.897,
+    "winRate": 0.533
+   },
+   {
+    "id": 50,
+    "pickRate": 0.878,
+    "winRate": 0.474
+   },
+   {
+    "id": 77,
+    "pickRate": 0.684,
+    "winRate": 0.531
+   },
+   {
+    "id": 52,
+    "pickRate": 0.656,
+    "winRate": 0.508
+   },
+   {
+    "id": 12,
+    "pickRate": 0.588,
+    "winRate": 0.526
+   },
+   {
+    "id": 18,
+    "pickRate": 0.573,
+    "winRate": 0.506
+   },
+   {
+    "id": 35,
+    "pickRate": 0.533,
+    "winRate": 0.501
+   },
+   {
+    "id": 4,
+    "pickRate": 0.527,
+    "winRate": 0.533
+   }
+  ]
+ },
+ "3270001687": {
+  "matches": 31839,
+  "winRate": 0.5117308960708565,
+  "buyAt": 1092,
+  "heroes": [
+   {
+    "id": 11,
+    "pickRate": 0.778,
+    "winRate": 0.546
+   },
+   {
+    "id": 6,
+    "pickRate": 0.749,
+    "winRate": 0.511
+   },
+   {
+    "id": 4,
+    "pickRate": 0.725,
+    "winRate": 0.54
+   },
+   {
+    "id": 80,
+    "pickRate": 0.649,
+    "winRate": 0.521
+   },
+   {
+    "id": 18,
+    "pickRate": 0.616,
+    "winRate": 0.474
+   },
+   {
+    "id": 65,
+    "pickRate": 0.572,
+    "winRate": 0.465
+   },
+   {
+    "id": 35,
+    "pickRate": 0.527,
+    "winRate": 0.48
+   },
+   {
+    "id": 50,
+    "pickRate": 0.447,
+    "winRate": 0.471
+   }
+  ]
+ },
+ "3294954488": {
+  "matches": 1837,
+  "winRate": 0.5166031573217202,
+  "buyAt": 1229,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.445,
+    "winRate": 0.483
+   },
+   {
+    "id": 4,
+    "pickRate": 0.123,
+    "winRate": 0.499
+   },
+   {
+    "id": 65,
+    "pickRate": 0.07,
+    "winRate": 0.509
+   },
+   {
+    "id": 35,
+    "pickRate": 0.043,
+    "winRate": 0.558
+   },
+   {
+    "id": 2,
+    "pickRate": 0.038,
+    "winRate": 0.623
+   },
+   {
+    "id": 69,
+    "pickRate": 0.027,
+    "winRate": 0.458
+   },
+   {
+    "id": 20,
+    "pickRate": 0.015,
+    "winRate": 0.49
+   },
+   {
+    "id": 86,
+    "pickRate": 0.014,
+    "winRate": 0.595
+   }
+  ]
+ },
+ "3331811235": {
+  "matches": 15522,
+  "winRate": 0.5032212343770133,
+  "buyAt": 728,
+  "heroes": [
+   {
+    "id": 10,
+    "pickRate": 0.724,
+    "winRate": 0.505
+   },
+   {
+    "id": 3,
+    "pickRate": 0.693,
+    "winRate": 0.492
+   },
+   {
+    "id": 17,
+    "pickRate": 0.623,
+    "winRate": 0.46
+   },
+   {
+    "id": 14,
+    "pickRate": 0.458,
+    "winRate": 0.494
+   },
+   {
+    "id": 31,
+    "pickRate": 0.347,
+    "winRate": 0.57
+   },
+   {
+    "id": 78,
+    "pickRate": 0.244,
+    "winRate": 0.419
+   },
+   {
+    "id": 69,
+    "pickRate": 0.084,
+    "winRate": 0.454
+   },
+   {
+    "id": 84,
+    "pickRate": 0.044,
+    "winRate": 0.643
+   }
+  ]
+ },
+ "3357231760": {
+  "matches": 13624,
+  "winRate": 0.5624633000587199,
+  "buyAt": 1716,
+  "heroes": [
+   {
+    "id": 11,
+    "pickRate": 0.484,
+    "winRate": 0.55
+   },
+   {
+    "id": 58,
+    "pickRate": 0.475,
+    "winRate": 0.61
+   },
+   {
+    "id": 2,
+    "pickRate": 0.455,
+    "winRate": 0.545
+   },
+   {
+    "id": 31,
+    "pickRate": 0.257,
+    "winRate": 0.572
+   },
+   {
+    "id": 80,
+    "pickRate": 0.245,
+    "winRate": 0.56
+   },
+   {
+    "id": 13,
+    "pickRate": 0.167,
+    "winRate": 0.598
+   },
+   {
+    "id": 87,
+    "pickRate": 0.115,
+    "winRate": 0.496
+   },
+   {
+    "id": 60,
+    "pickRate": 0.106,
+    "winRate": 0.439
+   }
+  ]
+ },
+ "3361075077": {
+  "matches": 2552,
+  "winRate": 0.4772727272727273,
+  "buyAt": 1020,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.347,
+    "winRate": 0.474
+   },
+   {
+    "id": 18,
+    "pickRate": 0.142,
+    "winRate": 0.48
+   },
+   {
+    "id": 35,
+    "pickRate": 0.056,
+    "winRate": 0.487
+   },
+   {
+    "id": 12,
+    "pickRate": 0.044,
+    "winRate": 0.6
+   },
+   {
+    "id": 80,
+    "pickRate": 0.04,
+    "winRate": 0.455
+   },
+   {
+    "id": 66,
+    "pickRate": 0.04,
+    "winRate": 0.538
+   },
+   {
+    "id": 15,
+    "pickRate": 0.034,
+    "winRate": 0.48
+   },
+   {
+    "id": 11,
+    "pickRate": 0.034,
+    "winRate": 0.518
+   }
+  ]
+ },
+ "3361811174": {
+  "matches": 4071,
+  "winRate": 0.5983787767133383,
+  "buyAt": 1751,
+  "heroes": [
+   {
+    "id": 69,
+    "pickRate": 0.306,
+    "winRate": 0.528
+   },
+   {
+    "id": 87,
+    "pickRate": 0.268,
+    "winRate": 0.575
+   },
+   {
+    "id": 7,
+    "pickRate": 0.242,
+    "winRate": 0.63
+   },
+   {
+    "id": 4,
+    "pickRate": 0.193,
+    "winRate": 0.605
+   },
+   {
+    "id": 50,
+    "pickRate": 0.135,
+    "winRate": 0.628
+   },
+   {
+    "id": 79,
+    "pickRate": 0.121,
+    "winRate": 0.629
+   },
+   {
+    "id": 63,
+    "pickRate": 0.089,
+    "winRate": 0.661
+   },
+   {
+    "id": 11,
+    "pickRate": 0.068,
+    "winRate": 0.524
+   }
+  ]
+ },
+ "3399065363": {
+  "matches": 38179,
+  "winRate": 0.5064826213363367,
+  "buyAt": 702,
+  "heroes": [
+   {
+    "id": 16,
+    "pickRate": 0.749,
+    "winRate": 0.493
+   },
+   {
+    "id": 66,
+    "pickRate": 0.658,
+    "winRate": 0.537
+   },
+   {
+    "id": 18,
+    "pickRate": 0.654,
+    "winRate": 0.476
+   },
+   {
+    "id": 15,
+    "pickRate": 0.607,
+    "winRate": 0.513
+   },
+   {
+    "id": 84,
+    "pickRate": 0.563,
+    "winRate": 0.5
+   },
+   {
+    "id": 25,
+    "pickRate": 0.533,
+    "winRate": 0.529
+   },
+   {
+    "id": 11,
+    "pickRate": 0.499,
+    "winRate": 0.538
+   },
+   {
+    "id": 64,
+    "pickRate": 0.494,
+    "winRate": 0.497
+   }
+  ]
+ },
+ "3403085434": {
+  "matches": 21954,
+  "winRate": 0.5115240958367495,
+  "buyAt": 946,
+  "heroes": [
+   {
+    "id": 25,
+    "pickRate": 0.933,
+    "winRate": 0.514
+   },
+   {
+    "id": 65,
+    "pickRate": 0.671,
+    "winRate": 0.475
+   },
+   {
+    "id": 84,
+    "pickRate": 0.466,
+    "winRate": 0.455
+   },
+   {
+    "id": 2,
+    "pickRate": 0.443,
+    "winRate": 0.556
+   },
+   {
+    "id": 3,
+    "pickRate": 0.357,
+    "winRate": 0.515
+   },
+   {
+    "id": 8,
+    "pickRate": 0.278,
+    "winRate": 0.503
+   },
+   {
+    "id": 66,
+    "pickRate": 0.262,
+    "winRate": 0.567
+   },
+   {
+    "id": 16,
+    "pickRate": 0.253,
+    "winRate": 0.503
+   }
+  ]
+ },
+ "3491236900": {
+  "matches": 9346,
+  "winRate": 0.5594906912047934,
+  "buyAt": 1780,
+  "heroes": [
+   {
+    "id": 19,
+    "pickRate": 0.217,
+    "winRate": 0.561
+   },
+   {
+    "id": 84,
+    "pickRate": 0.179,
+    "winRate": 0.558
+   },
+   {
+    "id": 88,
+    "pickRate": 0.161,
+    "winRate": 0.493
+   },
+   {
+    "id": 81,
+    "pickRate": 0.149,
+    "winRate": 0.559
+   },
+   {
+    "id": 6,
+    "pickRate": 0.142,
+    "winRate": 0.609
+   },
+   {
+    "id": 72,
+    "pickRate": 0.141,
+    "winRate": 0.532
+   },
+   {
+    "id": 80,
+    "pickRate": 0.119,
+    "winRate": 0.615
+   },
+   {
+    "id": 66,
+    "pickRate": 0.114,
+    "winRate": 0.603
+   }
+  ]
+ },
+ "3577481646": {
+  "matches": 9463,
+  "winRate": 0.578357814646518,
+  "buyAt": 1489,
+  "heroes": [
+   {
+    "id": 4,
+    "pickRate": 0.768,
+    "winRate": 0.534
+   },
+   {
+    "id": 10,
+    "pickRate": 0.454,
+    "winRate": 0.581
+   },
+   {
+    "id": 60,
+    "pickRate": 0.42,
+    "winRate": 0.531
+   },
+   {
+    "id": 17,
+    "pickRate": 0.209,
+    "winRate": 0.579
+   },
+   {
+    "id": 27,
+    "pickRate": 0.172,
+    "winRate": 0.599
+   },
+   {
+    "id": 85,
+    "pickRate": 0.131,
+    "winRate": 0.65
+   },
+   {
+    "id": 79,
+    "pickRate": 0.111,
+    "winRate": 0.631
+   },
+   {
+    "id": 12,
+    "pickRate": 0.109,
+    "winRate": 0.628
+   }
+  ]
+ },
+ "3585132399": {
+  "matches": 22386,
+  "winRate": 0.5082194228535692,
+  "buyAt": 878,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.818,
+    "winRate": 0.481
+   },
+   {
+    "id": 69,
+    "pickRate": 0.612,
+    "winRate": 0.482
+   },
+   {
+    "id": 65,
+    "pickRate": 0.553,
+    "winRate": 0.472
+   },
+   {
+    "id": 25,
+    "pickRate": 0.473,
+    "winRate": 0.504
+   },
+   {
+    "id": 13,
+    "pickRate": 0.461,
+    "winRate": 0.511
+   },
+   {
+    "id": 10,
+    "pickRate": 0.449,
+    "winRate": 0.524
+   },
+   {
+    "id": 64,
+    "pickRate": 0.335,
+    "winRate": 0.518
+   },
+   {
+    "id": 15,
+    "pickRate": 0.292,
+    "winRate": 0.535
+   }
+  ]
+ },
+ "3633614685": {
+  "matches": 28817,
+  "winRate": 0.5019606482284762,
+  "buyAt": 608,
+  "heroes": [
+   {
+    "id": 84,
+    "pickRate": 0.844,
+    "winRate": 0.483
+   },
+   {
+    "id": 69,
+    "pickRate": 0.58,
+    "winRate": 0.474
+   },
+   {
+    "id": 13,
+    "pickRate": 0.533,
+    "winRate": 0.512
+   },
+   {
+    "id": 65,
+    "pickRate": 0.503,
+    "winRate": 0.472
+   },
+   {
+    "id": 25,
+    "pickRate": 0.446,
+    "winRate": 0.502
+   },
+   {
+    "id": 10,
+    "pickRate": 0.422,
+    "winRate": 0.515
+   },
+   {
+    "id": 64,
+    "pickRate": 0.376,
+    "winRate": 0.514
+   },
+   {
+    "id": 15,
+    "pickRate": 0.296,
+    "winRate": 0.521
+   }
+  ]
+ },
+ "3647584222": {
+  "matches": 5292,
+  "winRate": 0.5160619803476947,
+  "buyAt": 850,
+  "heroes": [
+   {
+    "id": 58,
+    "pickRate": 0.913,
+    "winRate": 0.54
+   },
+   {
+    "id": 7,
+    "pickRate": 0.437,
+    "winRate": 0.484
+   },
+   {
+    "id": 76,
+    "pickRate": 0.332,
+    "winRate": 0.48
+   },
+   {
+    "id": 88,
+    "pickRate": 0.102,
+    "winRate": 0.551
+   },
+   {
+    "id": 16,
+    "pickRate": 0.088,
+    "winRate": 0.55
+   },
+   {
+    "id": 8,
+    "pickRate": 0.031,
+    "winRate": 0.488
+   },
+   {
+    "id": 20,
+    "pickRate": 0.025,
+    "winRate": 0.513
+   },
+   {
+    "id": 67,
+    "pickRate": 0.023,
+    "winRate": 0.398
+   }
+  ]
+ },
+ "3696726732": {
+  "matches": 22560,
+  "winRate": 0.5057180851063829,
+  "buyAt": 1207,
+  "heroes": [
+   {
+    "id": 52,
+    "pickRate": 0.938,
+    "winRate": 0.476
+   },
+   {
+    "id": 76,
+    "pickRate": 0.902,
+    "winRate": 0.511
+   },
+   {
+    "id": 1,
+    "pickRate": 0.798,
+    "winRate": 0.489
+   },
+   {
+    "id": 78,
+    "pickRate": 0.741,
+    "winRate": 0.47
+   },
+   {
+    "id": 2,
+    "pickRate": 0.543,
+    "winRate": 0.556
+   },
+   {
+    "id": 63,
+    "pickRate": 0.508,
+    "winRate": 0.471
+   },
+   {
+    "id": 25,
+    "pickRate": 0.448,
+    "winRate": 0.532
+   },
+   {
+    "id": 7,
+    "pickRate": 0.415,
+    "winRate": 0.495
+   }
+  ]
+ },
+ "3731635960": {
+  "matches": 40076,
+  "winRate": 0.4999500948198423,
+  "buyAt": 1119,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.931,
+    "winRate": 0.471
+   },
+   {
+    "id": 52,
+    "pickRate": 0.847,
+    "winRate": 0.475
+   },
+   {
+    "id": 7,
+    "pickRate": 0.843,
+    "winRate": 0.478
+   },
+   {
+    "id": 19,
+    "pickRate": 0.719,
+    "winRate": 0.494
+   },
+   {
+    "id": 78,
+    "pickRate": 0.692,
+    "winRate": 0.471
+   },
+   {
+    "id": 14,
+    "pickRate": 0.586,
+    "winRate": 0.505
+   },
+   {
+    "id": 77,
+    "pickRate": 0.482,
+    "winRate": 0.513
+   },
+   {
+    "id": 16,
+    "pickRate": 0.48,
+    "winRate": 0.499
+   }
+  ]
+ },
+ "3776945997": {
+  "matches": 49703,
+  "winRate": 0.5104722048970887,
+  "buyAt": 511,
+  "heroes": [
+   {
+    "id": 14,
+    "pickRate": 0.997,
+    "winRate": 0.499
+   },
+   {
+    "id": 31,
+    "pickRate": 0.994,
+    "winRate": 0.543
+   },
+   {
+    "id": 86,
+    "pickRate": 0.986,
+    "winRate": 0.509
+   },
+   {
+    "id": 88,
+    "pickRate": 0.974,
+    "winRate": 0.518
+   },
+   {
+    "id": 3,
+    "pickRate": 0.972,
+    "winRate": 0.491
+   },
+   {
+    "id": 12,
+    "pickRate": 0.956,
+    "winRate": 0.472
+   },
+   {
+    "id": 79,
+    "pickRate": 0.927,
+    "winRate": 0.502
+   },
+   {
+    "id": 17,
+    "pickRate": 0.915,
+    "winRate": 0.455
+   }
+  ]
+ },
+ "3791587546": {
+  "matches": 9736,
+  "winRate": 0.5166392769104355,
+  "buyAt": 1173,
+  "heroes": [
+   {
+    "id": 65,
+    "pickRate": 0.673,
+    "winRate": 0.471
+   },
+   {
+    "id": 80,
+    "pickRate": 0.635,
+    "winRate": 0.543
+   },
+   {
+    "id": 72,
+    "pickRate": 0.138,
+    "winRate": 0.511
+   },
+   {
+    "id": 84,
+    "pickRate": 0.083,
+    "winRate": 0.548
+   },
+   {
+    "id": 19,
+    "pickRate": 0.081,
+    "winRate": 0.516
+   },
+   {
+    "id": 6,
+    "pickRate": 0.077,
+    "winRate": 0.577
+   },
+   {
+    "id": 64,
+    "pickRate": 0.062,
+    "winRate": 0.572
+   },
+   {
+    "id": 16,
+    "pickRate": 0.057,
+    "winRate": 0.557
+   }
+  ]
+ },
+ "3812615317": {
+  "matches": 14383,
+  "winRate": 0.5462699019676006,
+  "buyAt": 1408,
+  "heroes": [
+   {
+    "id": 16,
+    "pickRate": 0.712,
+    "winRate": 0.526
+   },
+   {
+    "id": 19,
+    "pickRate": 0.497,
+    "winRate": 0.539
+   },
+   {
+    "id": 77,
+    "pickRate": 0.384,
+    "winRate": 0.565
+   },
+   {
+    "id": 27,
+    "pickRate": 0.311,
+    "winRate": 0.566
+   },
+   {
+    "id": 86,
+    "pickRate": 0.274,
+    "winRate": 0.511
+   },
+   {
+    "id": 81,
+    "pickRate": 0.261,
+    "winRate": 0.563
+   },
+   {
+    "id": 18,
+    "pickRate": 0.224,
+    "winRate": 0.588
+   },
+   {
+    "id": 80,
+    "pickRate": 0.166,
+    "winRate": 0.551
+   }
+  ]
+ },
+ "3862866912": {
+  "matches": 45918,
+  "winRate": 0.4954484080317087,
+  "buyAt": 80,
+  "heroes": [
+   {
+    "id": 76,
+    "pickRate": 0.975,
+    "winRate": 0.499
+   },
+   {
+    "id": 65,
+    "pickRate": 0.961,
+    "winRate": 0.463
+   },
+   {
+    "id": 80,
+    "pickRate": 0.944,
+    "winRate": 0.509
+   },
+   {
+    "id": 27,
+    "pickRate": 0.927,
+    "winRate": 0.497
+   },
+   {
+    "id": 19,
+    "pickRate": 0.925,
+    "winRate": 0.492
+   },
+   {
+    "id": 10,
+    "pickRate": 0.793,
+    "winRate": 0.506
+   },
+   {
+    "id": 86,
+    "pickRate": 0.779,
+    "winRate": 0.501
+   },
+   {
+    "id": 6,
+    "pickRate": 0.765,
+    "winRate": 0.51
+   }
+  ]
+ },
+ "3884003354": {
+  "matches": 5228,
+  "winRate": 0.5977429227237949,
+  "buyAt": 1792,
+  "heroes": [
+   {
+    "id": 31,
+    "pickRate": 0.149,
+    "winRate": 0.652
+   },
+   {
+    "id": 65,
+    "pickRate": 0.099,
+    "winRate": 0.483
+   },
+   {
+    "id": 15,
+    "pickRate": 0.079,
+    "winRate": 0.581
+   },
+   {
+    "id": 13,
+    "pickRate": 0.076,
+    "winRate": 0.621
+   },
+   {
+    "id": 10,
+    "pickRate": 0.075,
+    "winRate": 0.567
+   },
+   {
+    "id": 14,
+    "pickRate": 0.065,
+    "winRate": 0.541
+   },
+   {
+    "id": 20,
+    "pickRate": 0.065,
+    "winRate": 0.654
+   },
+   {
+    "id": 72,
+    "pickRate": 0.054,
+    "winRate": 0.545
+   }
+  ]
+ },
+ "3919289022": {
+  "matches": 12020,
+  "winRate": 0.55,
+  "buyAt": 1327,
+  "heroes": [
+   {
+    "id": 25,
+    "pickRate": 0.941,
+    "winRate": 0.524
+   },
+   {
+    "id": 58,
+    "pickRate": 0.724,
+    "winRate": 0.571
+   },
+   {
+    "id": 7,
+    "pickRate": 0.53,
+    "winRate": 0.524
+   },
+   {
+    "id": 8,
+    "pickRate": 0.223,
+    "winRate": 0.502
+   },
+   {
+    "id": 66,
+    "pickRate": 0.145,
+    "winRate": 0.612
+   },
+   {
+    "id": 3,
+    "pickRate": 0.094,
+    "winRate": 0.536
+   },
+   {
+    "id": 13,
+    "pickRate": 0.076,
+    "winRate": 0.686
+   },
+   {
+    "id": 35,
+    "pickRate": 0.066,
+    "winRate": 0.534
+   }
+  ]
+ },
+ "3970837787": {
+  "matches": 34183,
+  "winRate": 0.5104876693093058,
+  "buyAt": 681,
+  "heroes": [
+   {
+    "id": 2,
+    "pickRate": 0.779,
+    "winRate": 0.549
+   },
+   {
+    "id": 4,
+    "pickRate": 0.774,
+    "winRate": 0.519
+   },
+   {
+    "id": 60,
+    "pickRate": 0.758,
+    "winRate": 0.496
+   },
+   {
+    "id": 77,
+    "pickRate": 0.718,
+    "winRate": 0.528
+   },
+   {
+    "id": 12,
+    "pickRate": 0.658,
+    "winRate": 0.463
+   },
+   {
+    "id": 85,
+    "pickRate": 0.653,
+    "winRate": 0.547
+   },
+   {
+    "id": 17,
+    "pickRate": 0.469,
+    "winRate": 0.455
+   },
+   {
+    "id": 76,
+    "pickRate": 0.461,
+    "winRate": 0.519
+   }
+  ]
+ },
+ "3977876567": {
+  "matches": 6968,
+  "winRate": 0.4965556831228473,
+  "buyAt": 621,
+  "heroes": [
+   {
+    "id": 87,
+    "pickRate": 0.808,
+    "winRate": 0.51
+   },
+   {
+    "id": 69,
+    "pickRate": 0.366,
+    "winRate": 0.478
+   },
+   {
+    "id": 64,
+    "pickRate": 0.316,
+    "winRate": 0.501
+   },
+   {
+    "id": 4,
+    "pickRate": 0.17,
+    "winRate": 0.509
+   },
+   {
+    "id": 52,
+    "pickRate": 0.089,
+    "winRate": 0.443
+   },
+   {
+    "id": 13,
+    "pickRate": 0.057,
+    "winRate": 0.492
+   },
+   {
+    "id": 25,
+    "pickRate": 0.054,
+    "winRate": 0.458
+   },
+   {
+    "id": 88,
+    "pickRate": 0.047,
+    "winRate": 0.556
+   }
+  ]
+ },
+ "4053935515": {
+  "matches": 14508,
+  "winRate": 0.5298456024262476,
+  "buyAt": 691,
+  "heroes": [
+   {
+    "id": 15,
+    "pickRate": 0.752,
+    "winRate": 0.506
+   },
+   {
+    "id": 31,
+    "pickRate": 0.732,
+    "winRate": 0.551
+   },
+   {
+    "id": 11,
+    "pickRate": 0.321,
+    "winRate": 0.562
+   },
+   {
+    "id": 10,
+    "pickRate": 0.185,
+    "winRate": 0.506
+   },
+   {
+    "id": 14,
+    "pickRate": 0.137,
+    "winRate": 0.526
+   },
+   {
+    "id": 20,
+    "pickRate": 0.097,
+    "winRate": 0.576
+   },
+   {
+    "id": 52,
+    "pickRate": 0.043,
+    "winRate": 0.544
+   },
+   {
+    "id": 7,
+    "pickRate": 0.033,
+    "winRate": 0.427
+   }
+  ]
+ },
+ "4075861416": {
+  "matches": 6139,
+  "winRate": 0.5196286040071673,
+  "buyAt": 1431,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.631,
+    "winRate": 0.496
+   },
+   {
+    "id": 52,
+    "pickRate": 0.336,
+    "winRate": 0.517
+   },
+   {
+    "id": 7,
+    "pickRate": 0.21,
+    "winRate": 0.54
+   },
+   {
+    "id": 1,
+    "pickRate": 0.177,
+    "winRate": 0.525
+   },
+   {
+    "id": 2,
+    "pickRate": 0.163,
+    "winRate": 0.594
+   },
+   {
+    "id": 27,
+    "pickRate": 0.046,
+    "winRate": 0.522
+   },
+   {
+    "id": 81,
+    "pickRate": 0.017,
+    "winRate": 0.442
+   },
+   {
+    "id": 17,
+    "pickRate": 0.016,
+    "winRate": 0.509
+   }
+  ]
+ },
+ "4104549924": {
+  "matches": 39780,
+  "winRate": 0.49424333836098544,
+  "buyAt": 733,
+  "heroes": [
+   {
+    "id": 13,
+    "pickRate": 0.981,
+    "winRate": 0.509
+   },
+   {
+    "id": 25,
+    "pickRate": 0.899,
+    "winRate": 0.515
+   },
+   {
+    "id": 7,
+    "pickRate": 0.826,
+    "winRate": 0.469
+   },
+   {
+    "id": 1,
+    "pickRate": 0.728,
+    "winRate": 0.481
+   },
+   {
+    "id": 3,
+    "pickRate": 0.716,
+    "winRate": 0.496
+   },
+   {
+    "id": 50,
+    "pickRate": 0.636,
+    "winRate": 0.457
+   },
+   {
+    "id": 17,
+    "pickRate": 0.606,
+    "winRate": 0.459
+   },
+   {
+    "id": 14,
+    "pickRate": 0.526,
+    "winRate": 0.499
+   }
+  ]
+ },
+ "4139877411": {
+  "matches": 39374,
+  "winRate": 0.5066033423071062,
+  "buyAt": 652,
+  "heroes": [
+   {
+    "id": 63,
+    "pickRate": 0.954,
+    "winRate": 0.476
+   },
+   {
+    "id": 76,
+    "pickRate": 0.899,
+    "winRate": 0.502
+   },
+   {
+    "id": 17,
+    "pickRate": 0.81,
+    "winRate": 0.46
+   },
+   {
+    "id": 87,
+    "pickRate": 0.8,
+    "winRate": 0.499
+   },
+   {
+    "id": 31,
+    "pickRate": 0.664,
+    "winRate": 0.541
+   },
+   {
+    "id": 14,
+    "pickRate": 0.62,
+    "winRate": 0.496
+   },
+   {
+    "id": 2,
+    "pickRate": 0.612,
+    "winRate": 0.545
+   },
+   {
+    "id": 58,
+    "pickRate": 0.476,
+    "winRate": 0.551
+   }
+  ]
+ },
+ "4204808176": {
+  "matches": 4875,
+  "winRate": 0.5105641025641026,
+  "buyAt": 651,
+  "heroes": [
+   {
+    "id": 18,
+    "pickRate": 0.118,
+    "winRate": 0.535
+   },
+   {
+    "id": 6,
+    "pickRate": 0.094,
+    "winRate": 0.524
+   },
+   {
+    "id": 16,
+    "pickRate": 0.09,
+    "winRate": 0.464
+   },
+   {
+    "id": 27,
+    "pickRate": 0.08,
+    "winRate": 0.478
+   },
+   {
+    "id": 19,
+    "pickRate": 0.075,
+    "winRate": 0.518
+   },
+   {
+    "id": 72,
+    "pickRate": 0.055,
+    "winRate": 0.427
+   },
+   {
+    "id": 85,
+    "pickRate": 0.051,
+    "winRate": 0.595
+   },
+   {
+    "id": 76,
+    "pickRate": 0.05,
+    "winRate": 0.568
+   }
+  ]
+ }
+}

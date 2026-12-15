@@ -1,0 +1,631 @@
+[
+ {
+  "id": 1070336,
+  "name": "MEDIC",
+  "language": 0,
+  "updated": 1797291454,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     2462046703,
+     1710079648,
+     2829638276,
+     2566692615,
+     3399065363,
+     3074274290,
+     380806748,
+     2951612397,
+     968099481
+    ]
+   },
+   {
+    "name": "Category 5",
+    "optional": false,
+    "items": [
+     1439347412
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     7409189,
+     4139877411,
+     1150006784,
+     3261353684,
+     2717651715,
+     2800629741,
+     2163598980,
+     3140772621
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     915014646,
+     1427630806,
+     630839635,
+     2519598785,
+     2820116164,
+     2226497419
+    ]
+   },
+   {
+    "name": "Category 4",
+    "optional": false,
+    "items": [
+     1804594021,
+     2947183272,
+     3028234315,
+     3776945997,
+     787198704,
+     1662311306,
+     754480263,
+     1193964439,
+     26002154,
+     800008313
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923630,
+  "name": "VISCOUS PUNCH MACHINE [53% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289619,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     1342610602,
+     1998374645,
+     1437614329,
+     3776945997,
+     465043967
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3633614685,
+     1672893796,
+     4204808176,
+     3970837787,
+     2829638276,
+     3074274290
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     26002154,
+     754480263,
+     1252627263,
+     3190916303,
+     380806748,
+     1193964439,
+     3261353684
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     787198704,
+     3294954488,
+     1763073141,
+     334300056,
+     2121044373
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     1371725689,
+     343572757,
+     915014646,
+     3028234315,
+     3577481646,
+     2417568017
+    ]
+   },
+   {
+    "name": "Pick one if needed",
+    "optional": true,
+    "items": [
+     951866250,
+     1955841979,
+     1250307611,
+     1662311306,
+     1414025773,
+     3731635960,
+     2603935618
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1065024,
+  "name": "Goober Ball Hybrid the LHZZ way",
+  "language": 0,
+  "updated": 1797287821,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3862866912,
+     1998374645,
+     1235347618,
+     3077079169,
+     3633614685,
+     690458959,
+     1342610602,
+     3190916303,
+     3776945997,
+     395867183
+    ]
+   },
+   {
+    "name": "read",
+    "optional": true,
+    "items": [
+     1150006784
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3270001687,
+     112198670,
+     2121044373,
+     380806748,
+     3261353684,
+     1193964439,
+     2820116164,
+     915014646,
+     2519598785,
+     2717651715,
+     1371725689
+    ]
+   },
+   {
+    "name": "option",
+    "optional": true,
+    "items": [
+     3361075077,
+     805079544,
+     1813726886,
+     1047818222,
+     2163598980,
+     343572757,
+     2417568017,
+     1644605047,
+     2603935618,
+     1378931225,
+     26002154,
+     800008313,
+     787198704,
+     2971868509,
+     3005970438,
+     3812615317,
+     2407781327,
+     951866250,
+     3731635960,
+     3491236900,
+     3357231760,
+     3028234315,
+     3577481646,
+     1250307611,
+     1662311306,
+     1804594021,
+     1797283378,
+     3144988365,
+     2061878743,
+     1254091416,
+     619484391,
+     2081037738,
+     2617435668,
+     3361811174,
+     3140772621,
+     2800629741
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069933,
+  "name": "Simple Support Viscous",
+  "language": 0,
+  "updated": 1797280087,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1342610602,
+     1998374645,
+     2922054143,
+     968099481,
+     4139877411,
+     1150006784,
+     7409189,
+     2603935618,
+     1710079648,
+     1804594021
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     754480263,
+     1193964439,
+     2121044373,
+     2163598980,
+     2951612397,
+     380806748
+    ]
+   },
+   {
+    "name": "Active Items",
+    "optional": true,
+    "items": [
+     1813726886,
+     2061878743,
+     3144988365,
+     1254091416,
+     2108215830
+    ]
+   },
+   {
+    "name": "Late Core Items",
+    "optional": false,
+    "items": [
+     1662311306,
+     2717651715,
+     3261353684,
+     915014646
+    ]
+   },
+   {
+    "name": "Splatter Damage",
+    "optional": true,
+    "items": [
+     2519598785,
+     343572757,
+     3577481646
+    ]
+   },
+   {
+    "name": "Punch Damage",
+    "optional": true,
+    "items": [
+     3190916303,
+     787198704,
+     800008313
+    ]
+   },
+   {
+    "name": "More Cube",
+    "optional": true,
+    "items": [
+     2566692615,
+     630839635,
+     1427630806
+    ]
+   },
+   {
+    "name": "Late Counters",
+    "optional": true,
+    "items": [
+     2617435668,
+     1282141666,
+     3884003354,
+     1371725689
+    ]
+   },
+   {
+    "name": "Splatter",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "The heavenly Cube",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "Puddle Punch",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "Ballin",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069763,
+  "name": "viskeu",
+  "language": 0,
+  "updated": 1797276402,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3077079169,
+     2064029594,
+     3776945997,
+     1235347618,
+     690458959,
+     3633614685,
+     3585132399,
+     4104549924
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     787198704,
+     2152872419,
+     1763073141,
+     2739107182,
+     2356412290,
+     2221211450
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     365620721,
+     1396247347
+    ]
+   },
+   {
+    "name": "au cazou",
+    "optional": false,
+    "items": [
+     1955841979,
+     3491236900,
+     3140772621,
+     1414025773,
+     2163598980,
+     3731635960,
+     3361811174,
+     3357231760,
+     2603935618,
+     951866250
+    ]
+   },
+   {
+    "name": "maybe",
+    "optional": false,
+    "items": [
+     2480592370,
+     2226497419,
+     1113837674,
+     673001892,
+     3791587546,
+     3294954488,
+     3696726732,
+     865846625,
+     1055679805,
+     1282141666,
+     800008313
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069508,
+  "name": "Hoot Gun Copy",
+  "language": 0,
+  "updated": 1797269324,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1998374645,
+     3862866912,
+     3633614685,
+     668299740,
+     2064029594,
+     4104549924,
+     3190916303,
+     84321454,
+     2356412290,
+     3270001687,
+     1235347618
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     3919289022,
+     2121044373,
+     343572757,
+     1144549437,
+     4075861416
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069387,
+  "name": "Cali's Psycological Warfare Viscous",
+  "language": 0,
+  "updated": 1797265327,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L-R)",
+    "optional": false,
+    "items": [
+     465043967,
+     1009965641,
+     968099481,
+     3399065363
+    ]
+   },
+   {
+    "name": "Healing",
+    "optional": false,
+    "items": [
+     2566692615,
+     876563814,
+     1427630806,
+     1250307611
+    ]
+   },
+   {
+    "name": "Damage",
+    "optional": false,
+    "items": [
+     3190916303,
+     7409189,
+     2407781327,
+     395944548,
+     2417568017,
+     2519598785
+    ]
+   },
+   {
+    "name": "ASpirit",
+    "optional": false,
+    "items": [
+     3028234315,
+     1047818222,
+     1955841979
+    ]
+   },
+   {
+    "name": "ABullets",
+    "optional": false,
+    "items": [
+     1378931225,
+     3491236900
+    ]
+   },
+   {
+    "name": "Duration",
+    "optional": false,
+    "items": [
+     2951612397,
+     2717651715,
+     2226497419
+    ]
+   },
+   {
+    "name": "Cooldown",
+    "optional": false,
+    "items": [
+     380806748,
+     3261353684,
+     915014646
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069342,
+  "name": "John Viscous",
+  "language": 0,
+  "updated": 1797263308,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early stuff",
+    "optional": false,
+    "items": [
+     3077079169,
+     1998374645,
+     690458959,
+     395867183,
+     465043967,
+     1193964439,
+     112198670,
+     805079544,
+     3074274290,
+     26002154,
+     1252627263,
+     380806748
+    ]
+   },
+   {
+    "name": "Mid type stuff",
+    "optional": false,
+    "items": [
+     2121044373,
+     3261353684,
+     3190916303,
+     787198704,
+     343572757,
+     800008313,
+     1371725689,
+     915014646
+    ]
+   },
+   {
+    "name": "John options",
+    "optional": true,
+    "items": [
+     754480263,
+     1437614329,
+     3399065363,
+     2603935618,
+     1813726886,
+     1804594021,
+     3270001687,
+     1254091416,
+     2061878743,
+     2519598785,
+     3577481646,
+     2407781327,
+     2617435668,
+     2533252781
+    ]
+   },
+   {
+    "name": "Secret millionere category",
+    "optional": true,
+    "items": [
+     3812615317,
+     493591231,
+     2800629741,
+     677738769,
+     3361811174
+    ]
+   }
+  ]
+ }
+]

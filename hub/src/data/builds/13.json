@@ -1,0 +1,628 @@
+[
+ {
+  "id": 1070304,
+  "name": "Haze build",
+  "language": 0,
+  "updated": 1797290694,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early/Laning phase L -> R | bullet lifesteal early if need more sustain",
+    "optional": false,
+    "items": [
+     381961617,
+     668299740,
+     4104549924,
+     499683006,
+     393974127,
+     4139877411,
+     1813726886,
+     1409190604,
+     334300056
+    ]
+   },
+   {
+    "name": "Lane optionals/Healing",
+    "optional": false,
+    "items": [
+     2829638276,
+     1710079648,
+     4204808176,
+     3633614685
+    ]
+   },
+   {
+    "name": "Mid Game | rush unstoppable",
+    "optional": false,
+    "items": [
+     3791587546,
+     2739107182,
+     3357231760,
+     1055679805,
+     3294954488,
+     619484391,
+     1292979587
+    ]
+   },
+   {
+    "name": "Resistances",
+    "optional": false,
+    "items": [
+     112198670,
+     1644605047,
+     3731635960,
+     2163598980,
+     1955841979,
+     1047818222
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2480592370,
+     1113837674,
+     710436191,
+     3884003354,
+     3696726732,
+     1396247347,
+     677738769
+    ]
+   },
+   {
+    "name": "Tank Shred + Anti Bullet resist",
+    "optional": false,
+    "items": [
+     2971868509,
+     1282141666,
+     673001892
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923533,
+  "name": "HAZE RICOCHET CARRY [58% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289495,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     968099481,
+     668299740,
+     3633614685,
+     4104549924
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3399065363,
+     2922054143,
+     2829638276,
+     1235347618,
+     112198670,
+     381961617,
+     84321454
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     3585132399,
+     2971868509,
+     2447176615,
+     1292979587,
+     2739107182,
+     2480592370
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     1770441818,
+     2163598980,
+     2678489038,
+     1047818222,
+     1813726886,
+     787198704
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     1113837674,
+     1396247347,
+     3357231760,
+     1282141666,
+     3884003354,
+     3919289022
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     2037039379,
+     3731635960,
+     1414025773,
+     1254091416,
+     1955841979,
+     673001892
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070247,
+  "name": "bruh gaming",
+  "language": 0,
+  "updated": 1797289098,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Core Build",
+    "optional": false,
+    "items": [
+     968099481,
+     668299740,
+     4104549924,
+     811521119,
+     1813726886,
+     2447176615,
+     2971868509,
+     1292979587,
+     2739107182,
+     2480592370,
+     2356412290,
+     1548066885
+    ]
+   },
+   {
+    "name": "Early",
+    "optional": true,
+    "items": [
+     3633614685,
+     1235347618,
+     1763073141,
+     2603935618,
+     3696726732
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     1396247347,
+     1113837674,
+     1282141666,
+     710436191,
+     1055679805,
+     3884003354,
+     2037039379,
+     3919289022
+    ]
+   },
+   {
+    "name": "Defensives",
+    "optional": true,
+    "items": [
+     3585132399,
+     2163598980,
+     3357231760,
+     3731635960
+    ]
+   },
+   {
+    "name": "Counter Picks",
+    "optional": true,
+    "items": [
+     2617435668,
+     619484391,
+     1414025773,
+     2922054143,
+     673001892
+    ]
+   },
+   {
+    "name": "Actives",
+    "optional": true,
+    "items": [
+     3357231760,
+     2617435668,
+     710436191,
+     1055679805,
+     619484391,
+     2922054143,
+     1672893796,
+     1409190604
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070135,
+  "name": "Damage gun от AZS",
+  "language": 8,
+  "updated": 1797285540,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Старт",
+    "optional": false,
+    "items": [
+     968099481,
+     2829638276,
+     668299740,
+     499683006,
+     4104549924
+    ]
+   },
+   {
+    "name": "10-15 минута",
+    "optional": false,
+    "items": [
+     2480592370,
+     1396247347,
+     339443430,
+     811521119,
+     2739107182
+    ]
+   },
+   {
+    "name": "30 минута",
+    "optional": false,
+    "items": [
+     865846625,
+     2226497419,
+     710436191,
+     365620721,
+     1292979587,
+     3919289022,
+     1113837674
+    ]
+   },
+   {
+    "name": "Ситуативка",
+    "optional": false,
+    "items": [
+     3357231760,
+     3361811174,
+     677738769,
+     2519598785,
+     1055679805
+    ]
+   },
+   {
+    "name": "Геймплей",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "P.S.",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1070048,
+  "name": "penguin",
+  "language": 0,
+  "updated": 1797283260,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "1",
+    "optional": false,
+    "items": [
+     968099481,
+     668299740,
+     4104549924,
+     3633614685,
+     381961617,
+     3403085434,
+     3585132399,
+     3399065363,
+     2447176615,
+     1292979587,
+     1813726886,
+     2739107182
+    ]
+   },
+   {
+    "name": "core",
+    "optional": false,
+    "items": [
+     1763073141,
+     1396247347
+    ]
+   },
+   {
+    "name": "prio options",
+    "optional": false,
+    "items": [
+     1282141666,
+     710436191,
+     2617435668,
+     1113837674
+    ]
+   },
+   {
+    "name": "also good",
+    "optional": false,
+    "items": [
+     3919289022,
+     2480592370,
+     3884003354,
+     1055679805
+    ]
+   },
+   {
+    "name": "INSTEAD OF HEX",
+    "optional": false,
+    "items": [
+     619484391
+    ]
+   },
+   {
+    "name": "greens",
+    "optional": false,
+    "items": [
+     2163598980,
+     1414025773,
+     3357231760,
+     3491236900,
+     1955841979,
+     915014646,
+     2717651715,
+     3270001687
+    ]
+   },
+   {
+    "name": "larp probably",
+    "optional": true,
+    "items": [
+     3862866912,
+     2971868509,
+     3696726732,
+     3791587546
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069975,
+  "name": "PewPew ShootShoot Kill Kill",
+  "language": 0,
+  "updated": 1797281392,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "L-R MUST",
+    "optional": false,
+    "items": [
+     968099481,
+     668299740,
+     3633614685,
+     3399065363,
+     381961617,
+     4104549924
+    ]
+   },
+   {
+    "name": "L-R MUST",
+    "optional": false,
+    "items": [
+     3585132399,
+     2447176615,
+     2971868509,
+     1292979587,
+     2739107182
+    ]
+   },
+   {
+    "name": "WOW SUGOI",
+    "optional": false,
+    "items": [
+     499683006,
+     2480592370,
+     1396247347
+    ]
+   },
+   {
+    "name": "Escape",
+    "optional": true,
+    "items": [
+     3361811174,
+     3270001687,
+     865958998
+    ]
+   },
+   {
+    "name": "Buy If Needed",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773
+    ]
+   },
+   {
+    "name": "Upgrade If Needed and more late game Options",
+    "optional": false,
+    "items": [
+     1250307611,
+     865846625,
+     1113837674,
+     673001892,
+     677738769,
+     339443430
+    ]
+   },
+   {
+    "name": "IF TAKING HEAVING SPIRIT DMG",
+    "optional": true,
+    "items": [
+     1955841979
+    ]
+   },
+   {
+    "name": "IF TAKING HEAVY WEAPON DMG",
+    "optional": true,
+    "items": [
+     3491236900
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069944,
+  "name": "Haze: новая сборкаadw",
+  "language": 8,
+  "updated": 1797280361,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     668299740,
+     3077079169,
+     968099481
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     4104549924,
+     3403085434,
+     499683006,
+     2566692615,
+     2971868509
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2481177645,
+     3696726732,
+     1292979587,
+     2739107182
+    ]
+   },
+   {
+    "name": "Категория 4",
+    "optional": false,
+    "items": [
+     673001892,
+     1282141666,
+     1055679805,
+     1427630806,
+     2617435668
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1040444,
+  "name": "Burst Dance - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797279397,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     968099481,
+     668299740,
+     381961617,
+     3633614685,
+     1235347618,
+     4104549924
+    ]
+   },
+   {
+    "name": "Early Game / Lane – Situational",
+    "optional": true,
+    "items": [
+     1548066885
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     3585132399,
+     1292979587,
+     2971868509,
+     2739107182
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     499683006,
+     1813726886,
+     811521119,
+     2447176615,
+     710436191
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     2480592370,
+     1396247347,
+     1113837674
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     3776945997,
+     2163598980,
+     787198704,
+     2617435668,
+     673001892
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     1047818222,
+     1955841979,
+     3357231760,
+     1644605047,
+     1414025773
+    ]
+   },
+   {
+    "name": "How to play Burst Dance",
+    "optional": true,
+    "items": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,675 @@
+[
+ {
+  "id": 847278,
+  "name": "PLAYING WITH RABBIES RONNIE",
+  "language": 0,
+  "updated": 1797296684,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1342610602,
+     3776945997,
+     3077079169,
+     2064029594,
+     3585132399,
+     787198704,
+     3399065363,
+     2447176615,
+     3005970438,
+     1414319208
+    ]
+   },
+   {
+    "name": "Health SPIKE",
+    "optional": true,
+    "items": [
+     1235347618,
+     3970837787,
+     112198670,
+     805079544,
+     1644605047,
+     3361075077
+    ]
+   },
+   {
+    "name": "Autobuy",
+    "optional": true,
+    "items": [
+     754480263,
+     380806748,
+     2081037738,
+     3633614685
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1250307611,
+     1193964439,
+     3261353684,
+     3028234315,
+     915014646,
+     2407781327,
+     2095565695,
+     2820116164,
+     951866250
+    ]
+   },
+   {
+    "name": "Dash",
+    "optional": true,
+    "items": [
+     1150006784
+    ]
+   },
+   {
+    "name": "ANTI HACKs TECH",
+    "optional": true,
+    "items": [
+     1378931225,
+     3491236900
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923617,
+  "name": "RAT KING BANNER TANK [59% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289564,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     1009965641,
+     3077079169,
+     2064029594,
+     3633614685,
+     3399065363,
+     2447176615
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     4139877411,
+     1672893796,
+     2829638276,
+     112198670,
+     1235347618
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     3585132399,
+     380806748,
+     1414319208,
+     3261353684,
+     2717651715
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     2108215830,
+     2481177645,
+     1193964439,
+     3294954488,
+     2163598980,
+     3403085434,
+     2463960640
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     2820116164,
+     2221211450,
+     2407781327,
+     339443430,
+     915014646,
+     1282141666
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     1955841979,
+     3028234315,
+     3731635960,
+     1414025773,
+     3357231760,
+     1662311306
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069979,
+  "name": "Rat King do a ratatatatata",
+  "language": 0,
+  "updated": 1797281509,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1009965641,
+     3077079169,
+     2356412290,
+     3633614685,
+     2603935618,
+     1235347618,
+     709540378,
+     381961617,
+     3399065363,
+     2447176615
+    ]
+   },
+   {
+    "name": "Counter picks",
+    "optional": true,
+    "items": [
+     4204808176,
+     2922054143,
+     1813726886,
+     1414025773,
+     1254091416,
+     3731635960,
+     3140772621,
+     1378931225,
+     3357231760,
+     3491236900
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3585132399,
+     84321454,
+     2064029594,
+     754480263,
+     1193964439,
+     3294954488,
+     690458959,
+     2163598980,
+     2951612397,
+     2717651715,
+     2463960640,
+     380806748,
+     3261353684,
+     811521119,
+     3696726732,
+     1414319208
+    ]
+   },
+   {
+    "name": "End game",
+    "optional": true,
+    "items": [
+     339443430,
+     1396247347,
+     951866250,
+     2037039379,
+     1055679805,
+     915014646
+    ]
+   },
+   {
+    "name": "End game",
+    "optional": false,
+    "items": [
+     1113837674,
+     2221211450,
+     2480592370,
+     1282141666,
+     1250307611,
+     3577481646
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1065641,
+  "name": "do not play this build (melee rat)",
+  "language": 0,
+  "updated": 1797281321,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     1342610602,
+     1009965641,
+     2829638276,
+     1437614329,
+     26002154,
+     1763073141,
+     3633614685,
+     3403085434,
+     2447176615,
+     3585132399,
+     380806748,
+     3261353684
+    ]
+   },
+   {
+    "name": "core",
+    "optional": false,
+    "items": [
+     3270001687,
+     3361075077,
+     787198704,
+     2951612397,
+     2717651715,
+     2163598980,
+     1250307611,
+     1414319208,
+     3028234315,
+     1955841979,
+     915014646
+    ]
+   },
+   {
+    "name": "slot lock",
+    "optional": true,
+    "items": [
+     2095565695
+    ]
+   },
+   {
+    "name": "late options",
+    "optional": true,
+    "items": [
+     339443430,
+     800008313,
+     1371725689,
+     3491236900,
+     3357231760,
+     1282141666,
+     2407781327,
+     2417568017,
+     677738769
+    ]
+   },
+   {
+    "name": "opt",
+    "optional": true,
+    "items": [
+     4204808176,
+     1252627263,
+     1414025773,
+     3731635960,
+     951866250,
+     709540378,
+     2356412290,
+     3190916303,
+     395944548,
+     1409190604
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069917,
+  "name": "Scrap Berserker - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797279742,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     1009965641,
+     3077079169,
+     1235347618,
+     2064029594
+    ]
+   },
+   {
+    "name": "Early Game / Lane – Situational",
+    "optional": true,
+    "items": [
+     2829638276
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     3633614685,
+     709540378,
+     3399065363,
+     1548066885,
+     3585132399,
+     2447176615
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     668299740,
+     4104549924,
+     2356412290,
+     3403085434,
+     754480263
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     3294954488,
+     2163598980,
+     1414319208,
+     1282141666,
+     1250307611,
+     3491236900
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     3791587546,
+     3261353684,
+     1055679805,
+     2221211450
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     1955841979,
+     3028234315,
+     1047818222,
+     3731635960,
+     3357231760
+    ]
+   },
+   {
+    "name": "How to play Scrap Berserker",
+    "optional": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069838,
+  "name": "Hidden King Technique - Carpet variant",
+  "language": 0,
+  "updated": 1797278275,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Core early",
+    "optional": false,
+    "items": [
+     754480263,
+     1235347618,
+     1763073141,
+     1925087134,
+     1102081447,
+     2081037738,
+     2951612397,
+     600033864
+    ]
+   },
+   {
+    "name": "Core late",
+    "optional": false,
+    "items": [
+     493591231,
+     2717651715,
+     380806748,
+     2095565695,
+     3577481646,
+     1193964439,
+     2800629741,
+     3261353684,
+     3357231760
+    ]
+   },
+   {
+    "name": "Combos",
+    "optional": true,
+    "items": [
+     2417568017,
+     3005970438,
+     1976391348,
+     1152158042,
+     1378931225,
+     3270001687,
+     2533252781,
+     3812615317
+    ]
+   },
+   {
+    "name": "Depending on game",
+    "optional": true,
+    "items": [
+     3491236900,
+     1250307611,
+     1955841979,
+     3028234315,
+     2407781327,
+     1427630806,
+     3919289022,
+     2603935618
+    ]
+   },
+   {
+    "name": "Fun box",
+    "optional": true,
+    "items": [
+     3776945997,
+     2566692615,
+     2947183272,
+     2462046703,
+     334300056,
+     1798666702,
+     865958998
+    ]
+   },
+   {
+    "name": "Good Vitality",
+    "optional": true,
+    "items": [
+     1414025773,
+     3731635960,
+     3140772621,
+     2163598980
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069825,
+  "name": "Rattania (munk style)",
+  "language": 0,
+  "updated": 1797277901,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game",
+    "optional": false,
+    "items": [
+     3077079169,
+     3399065363,
+     3633614685,
+     1548066885,
+     1342610602,
+     2356412290,
+     2447176615
+    ]
+   },
+   {
+    "name": "Mid Game",
+    "optional": false,
+    "items": [
+     668299740,
+     4104549924,
+     3403085434,
+     3585132399,
+     1414319208,
+     380806748
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     989206714,
+     3261353684,
+     915014646,
+     3140772621,
+     339443430,
+     673001892
+    ]
+   }
+  ]
+ },
+ {
+  "id": 864467,
+  "name": "Violet's BombSlop chud build.",
+  "language": 0,
+  "updated": 1797277774,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     3077079169,
+     754480263,
+     3331811235,
+     393974127,
+     3862866912
+    ]
+   },
+   {
+    "name": "Vit. Spike",
+    "optional": false,
+    "items": [
+     1235347618,
+     3585132399
+    ]
+   },
+   {
+    "name": "HEROIC!!",
+    "optional": false,
+    "items": [
+     2108215830
+    ]
+   },
+   {
+    "name": "L-R",
+    "optional": false,
+    "items": [
+     2152872419,
+     3294954488,
+     630839635,
+     1193964439,
+     2678489038,
+     380806748,
+     3791587546,
+     2163598980,
+     3577481646
+    ]
+   },
+   {
+    "name": "MMM BIG BOMB",
+    "optional": false,
+    "items": [
+     1414319208,
+     2463960640
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": false,
+    "items": [
+     1813726886,
+     2061878743,
+     3144988365,
+     619484391,
+     1254091416,
+     2617435668,
+     3361075077
+    ]
+   },
+   {
+    "name": "For gumballs polycule",
+    "optional": false,
+    "items": [
+     787198704,
+     1763073141
+    ]
+   },
+   {
+    "name": "6.4k green options",
+    "optional": false,
+    "items": [
+     3491236900,
+     1282141666
+    ]
+   },
+   {
+    "name": "Green Choices (Over Fortitude)",
+    "optional": false,
+    "items": [
+     1414025773,
+     3731635960,
+     600033864
+    ]
+   },
+   {
+    "name": "Testing",
+    "optional": false,
+    "items": [
+     2800629741,
+     2717651715,
+     2095565695,
+     2820116164,
+     1371725689,
+     2407033488,
+     1113837674,
+     2480592370,
+     2064029594,
+     2447176615,
+     3977876567,
+     1342610602,
+     365620721,
+     2407781327,
+     3028234315
+    ]
+   }
+  ]
+ }
+]

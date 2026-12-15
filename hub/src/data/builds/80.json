@@ -1,0 +1,729 @@
+[
+ {
+  "id": 1069971,
+  "name": "Puppy Girl",
+  "language": 0,
+  "updated": 1797289904,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Gun Spike",
+    "optional": false,
+    "items": [
+     1342610602,
+     98582110,
+     2095565695
+    ]
+   },
+   {
+    "name": "Green Spike",
+    "optional": false,
+    "items": [
+     2603935618,
+     3270001687
+    ]
+   },
+   {
+    "name": "Spirit Spike",
+    "optional": true,
+    "items": [
+     1976391348,
+     1813726886,
+     2951612397,
+     2717651715,
+     3812615317
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     1414319208,
+     339443430,
+     1055679805
+    ]
+   },
+   {
+    "name": "Green Spike Alternatives",
+    "optional": true,
+    "items": [
+     499683006,
+     1235347618,
+     1644605047,
+     2447176615,
+     2163598980,
+     3140772621,
+     3731635960
+    ]
+   },
+   {
+    "name": "Trying them out",
+    "optional": true,
+    "items": [
+     2481177645,
+     3791587546
+    ]
+   },
+   {
+    "name": "Late Game Choices",
+    "optional": true,
+    "items": [
+     915014646,
+     1113837674,
+     673001892,
+     951866250,
+     1371725689,
+     3491236900,
+     1955841979,
+     2407781327,
+     1282141666,
+     2037039379,
+     1250307611,
+     3357231760,
+     2820116164,
+     3361811174,
+     3028234315,
+     1427630806
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070259,
+  "name": "thingy for clover",
+  "language": 0,
+  "updated": 1797289490,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3077079169,
+     1342610602,
+     668299740,
+     968099481,
+     3633614685,
+     381961617
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3696726732,
+     4053935515,
+     2463960640,
+     2095565695,
+     3261353684,
+     690458959,
+     3074274290,
+     2356412290
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     365620721,
+     1396247347,
+     2480592370,
+     1152158042,
+     3812615317,
+     677738769,
+     710436191,
+     915014646,
+     2820116164,
+     339443430,
+     1113837674,
+     865846625
+    ]
+   },
+   {
+    "name": "optional",
+    "optional": false,
+    "items": [
+     1710079648,
+     3270001687,
+     2956256701,
+     1427630806,
+     1282141666,
+     2533252781,
+     3884003354,
+     2947183272
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1030972,
+  "name": "Stix's Silver / Annotations!",
+  "language": 0,
+  "updated": 1797289080,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game(in order)",
+    "optional": false,
+    "items": [
+     3862866912,
+     1437614329,
+     98582110,
+     1342610602,
+     393974127,
+     1235347618,
+     465043967,
+     3270001687,
+     2481177645
+    ]
+   },
+   {
+    "name": "Choose one(depend the game)",
+    "optional": false,
+    "items": [
+     112198670,
+     2603935618,
+     1252627263
+    ]
+   },
+   {
+    "name": "Mid Game (some fun before counterbuy)",
+    "optional": false,
+    "items": [
+     3791587546,
+     3190916303,
+     1193964439,
+     1414319208
+    ]
+   },
+   {
+    "name": "High Prio late items(must buy most of the matches)",
+    "optional": false,
+    "items": [
+     3491236900,
+     1955841979,
+     3357231760
+    ]
+   },
+   {
+    "name": "optional items you can buy anytime",
+    "optional": true,
+    "items": [
+     1378931225,
+     3731635960,
+     1047818222,
+     2163598980
+    ]
+   },
+   {
+    "name": "Other good late items",
+    "optional": true,
+    "items": [
+     1250307611,
+     2037039379,
+     3812615317,
+     339443430,
+     2820116164,
+     1371725689,
+     1113837674
+    ]
+   }
+  ]
+ },
+ {
+  "id": 940598,
+  "name": "Caffeinated Sapphic Wolf",
+  "language": 0,
+  "updated": 1797288569,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Laning + Upgrades",
+    "optional": false,
+    "items": [
+     3862866912,
+     1342610602,
+     3633614685,
+     4139877411,
+     1813726886,
+     98582110,
+     2064029594,
+     3585132399,
+     334300056,
+     2121044373
+    ]
+   },
+   {
+    "name": "Mid Game / Spikes",
+    "optional": false,
+    "items": [
+     2481177645,
+     1414319208,
+     951866250,
+     339443430,
+     800008313,
+     3357231760,
+     1250307611,
+     2407781327
+    ]
+   },
+   {
+    "name": "Resistances / Survivability",
+    "optional": true,
+    "items": [
+     3140772621,
+     2163598980,
+     3491236900,
+     1113837674,
+     1955841979,
+     2037039379
+    ]
+   },
+   {
+    "name": "1.6K",
+    "optional": true,
+    "items": [
+     393974127,
+     2971868509,
+     1925087134,
+     1235347618,
+     112198670,
+     2447176615
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     2603935618,
+     1378931225,
+     1371725689,
+     1282141666
+    ]
+   },
+   {
+    "name": "Utility",
+    "optional": true,
+    "items": [
+     1976391348,
+     1254091416,
+     2061878743,
+     3270001687,
+     3812615317,
+     2617435668,
+     3731635960,
+     1414025773
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3696726732,
+     1798666702,
+     2820116164,
+     3361811174
+    ]
+   }
+  ]
+ },
+ {
+  "id": 441640,
+  "name": "Lycannites WolfGirl (Mommy) build (Annotated :3)",
+  "language": 0,
+  "updated": 1797281532,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane Items",
+    "optional": false,
+    "items": [
+     3862866912,
+     1437614329,
+     1342610602,
+     98582110,
+     1235347618,
+     2481177645,
+     754480263
+    ]
+   },
+   {
+    "name": "VEST REPLACEMENT",
+    "optional": true,
+    "items": [
+     112198670,
+     2603935618,
+     1047818222,
+     3361075077
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3270001687,
+     1193964439,
+     1252627263,
+     2095565695,
+     1414319208,
+     1976391348,
+     2717651715,
+     3357231760
+    ]
+   },
+   {
+    "name": "6K'S READ CAREFULLY ALWAYS GET FROM",
+    "optional": true,
+    "items": [
+     2820116164,
+     1371725689,
+     2037039379,
+     1250307611
+    ]
+   },
+   {
+    "name": "3.2k Def",
+    "optional": true,
+    "items": [
+     2163598980,
+     1414025773,
+     3731635960,
+     3140772621
+    ]
+   },
+   {
+    "name": "Luxury items/Comfort READ CAREFULLY",
+    "optional": true,
+    "items": [
+     334300056,
+     3190916303,
+     1254091416,
+     3144988365,
+     3812615317,
+     339443430,
+     1113837674,
+     1955841979,
+     951866250,
+     3491236900,
+     2533252781,
+     2417568017,
+     630839635
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1068784,
+  "name": "I uhh I uhhhhhh.... I uh..",
+  "language": 0,
+  "updated": 1797279565,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early L>R'ish;",
+    "optional": false,
+    "items": [
+     3862866912,
+     1437614329,
+     4139877411,
+     98582110,
+     1235347618,
+     1342610602,
+     754480263,
+     3399065363,
+     2447176615
+    ]
+   },
+   {
+    "name": "Da Powa Spike",
+    "optional": false,
+    "items": [
+     2481177645,
+     1414319208
+    ]
+   },
+   {
+    "name": "No Slots..",
+    "optional": false,
+    "items": [
+     334300056,
+     1250307611,
+     1252627263,
+     2095565695,
+     1193964439
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     1113837674,
+     2037039379,
+     1371725689,
+     1047818222,
+     3357231760
+    ]
+   },
+   {
+    "name": "Replacements",
+    "optional": true,
+    "items": [
+     3028234315,
+     2407781327,
+     339443430
+    ]
+   },
+   {
+    "name": "Defensives",
+    "optional": true,
+    "items": [
+     2163598980,
+     3140772621,
+     3731635960,
+     1414025773,
+     3270001687
+    ]
+   },
+   {
+    "name": "Dinnerbell",
+    "optional": true,
+    "items": [
+     4204808176
+    ]
+   },
+   {
+    "name": "Ult Charge",
+    "optional": true,
+    "items": [
+     3144988365,
+     395944548
+    ]
+   },
+   {
+    "name": "Very Specific Counters;",
+    "optional": true,
+    "items": [
+     1282141666,
+     3491236900,
+     1955841979,
+     1672893796,
+     1644605047,
+     951866250,
+     857669956,
+     1662311306,
+     2566692615,
+     1427630806
+    ]
+   },
+   {
+    "name": "Very Chill;",
+    "optional": true,
+    "items": [
+     1976391348,
+     3812615317,
+     2951612397,
+     2717651715,
+     380806748,
+     3261353684,
+     915014646,
+     2820116164
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069867,
+  "name": "This is about to get messy",
+  "language": 0,
+  "updated": 1797278942,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3862866912,
+     1437614329,
+     98582110,
+     1342610602,
+     1235347618,
+     2481177645,
+     2163598980,
+     3270001687
+    ]
+   },
+   {
+    "name": "Greens",
+    "optional": true,
+    "items": [
+     1672893796,
+     1813726886,
+     1047818222,
+     2447176615
+    ]
+   },
+   {
+    "name": "Mid-Late Game",
+    "optional": false,
+    "items": [
+     2095565695,
+     3791587546,
+     1252627263,
+     2820116164,
+     3357231760
+    ]
+   },
+   {
+    "name": "Spirit Options ",
+    "optional": true,
+    "items": [
+     3190916303,
+     2121044373,
+     3812615317,
+     2717651715,
+     915014646,
+     2971868509,
+     619484391
+    ]
+   },
+   {
+    "name": "What u need",
+    "optional": false,
+    "items": [
+     1113837674,
+     2417568017,
+     951866250,
+     3491236900,
+     1371725689,
+     2037039379,
+     1955841979,
+     1282141666,
+     1250307611,
+     339443430
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     1414025773,
+     3731635960,
+     1378931225,
+     3361075077
+    ]
+   },
+   {
+    "name": "Gun options",
+    "optional": true,
+    "items": [
+     2064029594,
+     395867183,
+     2108215830,
+     690458959,
+     1798666702,
+     1414319208
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069854,
+  "name": "Twink Tamer",
+  "language": 0,
+  "updated": 1797278697,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane => Early",
+    "optional": false,
+    "items": [
+     1342610602,
+     98582110,
+     393974127,
+     4139877411,
+     3633614685,
+     334300056,
+     3977876567
+    ]
+   },
+   {
+    "name": "Lane HELP!!!",
+    "optional": false,
+    "items": [
+     3862866912,
+     1009965641
+    ]
+   },
+   {
+    "name": "Must have",
+    "optional": false,
+    "items": [
+     3585132399,
+     26002154,
+     800008313
+    ]
+   },
+   {
+    "name": "After Lane",
+    "optional": false,
+    "items": [
+     2095565695,
+     2481177645,
+     3791587546,
+     1414319208,
+     2717651715,
+     395944548
+    ]
+   },
+   {
+    "name": "GUN COUNTER",
+    "optional": false,
+    "items": [
+     2922054143,
+     2061878743,
+     1378931225
+    ]
+   },
+   {
+    "name": "SPRIT PROBLEM !!",
+    "optional": false,
+    "items": [
+     2163598980,
+     1955841979,
+     1113837674
+    ]
+   },
+   {
+    "name": "Late greens",
+    "optional": false,
+    "items": [
+     2037039379,
+     2820116164,
+     1427630806
+    ]
+   },
+   {
+    "name": "Late item",
+    "optional": false,
+    "items": [
+     339443430,
+     365620721,
+     1371725689
+    ]
+   },
+   {
+    "name": "READ THIS",
+    "optional": false,
+    "items": []
+   }
+  ]
+ }
+]

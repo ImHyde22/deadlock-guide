@@ -1,0 +1,625 @@
+[
+ {
+  "id": 923532,
+  "name": "GREY TALON ARROW NUKE [57% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289491,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     1998374645,
+     3077079169,
+     3776945997,
+     968099481,
+     4139877411
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3862866912,
+     668299740,
+     1672893796,
+     1235347618,
+     3970837787,
+     2829638276
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     380806748,
+     7409189,
+     787198704,
+     334300056,
+     3261353684
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     2121044373,
+     1763073141,
+     1644605047,
+     395867183,
+     1414025773
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     3577481646,
+     343572757,
+     3005970438,
+     915014646,
+     2226497419,
+     2519598785
+    ]
+   },
+   {
+    "name": "Stay alive",
+    "optional": true,
+    "items": [
+     2533252781,
+     951866250,
+     1955841979,
+     3731635960,
+     1254091416,
+     1378931225
+    ]
+   }
+  ]
+ },
+ {
+  "id": 932273,
+  "name": "buildlock.io | cosmetical Grey Talon | Night Shift #59 EU",
+  "language": 0,
+  "updated": 1797288522,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game",
+    "optional": false,
+    "items": [
+     3331811235,
+     668299740,
+     2152872419,
+     4104549924
+    ]
+   },
+   {
+    "name": "Mid Game",
+    "optional": false,
+    "items": [
+     4204808176,
+     1235347618,
+     1998374645,
+     3776945997,
+     968099481,
+     787198704,
+     4139877411,
+     7409189
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     2121044373,
+     334300056,
+     3261353684,
+     1414025773,
+     754480263,
+     2519598785,
+     343572757,
+     1644605047,
+     395867183,
+     3577481646
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1068287,
+  "name": "Beesto's full owl build",
+  "language": 0,
+  "updated": 1797286107,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "The Bird Up Collection",
+    "optional": false,
+    "items": [
+     1998374645,
+     84321454,
+     380806748,
+     3970837787,
+     2121044373,
+     968099481,
+     4139877411,
+     1150006784,
+     343572757
+    ]
+   },
+   {
+    "name": "Wait, I can kill people without owl?",
+    "optional": false,
+    "items": [
+     7409189,
+     2519598785,
+     3776945997,
+     3261353684,
+     787198704
+    ]
+   },
+   {
+    "name": "Post spirit burn 6ks",
+    "optional": true,
+    "items": [
+     493591231,
+     677738769,
+     915014646
+    ]
+   },
+   {
+    "name": "Buy whatever you want",
+    "optional": true,
+    "items": [
+     754480263,
+     1193964439,
+     1414025773,
+     3028234315
+    ]
+   },
+   {
+    "name": "alt round start",
+    "optional": false,
+    "items": [
+     2462046703
+    ]
+   },
+   {
+    "name": "Read build description before playing",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069960,
+  "name": "zal00pa",
+  "language": 8,
+  "updated": 1797280846,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "early",
+    "optional": false,
+    "items": [
+     1998374645,
+     4104549924,
+     2152872419,
+     1235347618
+    ]
+   },
+   {
+    "name": "heal",
+    "optional": true,
+    "items": [
+     3862866912
+    ]
+   },
+   {
+    "name": "mid",
+    "optional": false,
+    "items": [
+     968099481,
+     7409189,
+     2121044373,
+     4139877411,
+     3776945997,
+     395867183
+    ]
+   },
+   {
+    "name": "деф от говна",
+    "optional": false,
+    "items": [
+     1414025773,
+     3731635960
+    ]
+   },
+   {
+    "name": "хз",
+    "optional": false,
+    "items": [
+     3270001687
+    ]
+   },
+   {
+    "name": "mid to late",
+    "optional": false,
+    "items": [
+     3696726732,
+     787198704,
+     2519598785
+    ]
+   },
+   {
+    "name": "late",
+    "optional": false,
+    "items": [
+     3919289022,
+     1292979587,
+     380806748,
+     334300056,
+     3261353684,
+     2226497419,
+     915014646
+    ]
+   },
+   {
+    "name": "optional orange",
+    "optional": true,
+    "items": [
+     2739107182,
+     3884003354,
+     1113837674
+    ]
+   },
+   {
+    "name": "optional purple",
+    "optional": true,
+    "items": [
+     3577481646,
+     3005970438,
+     2617435668,
+     2533252781,
+     677738769,
+     343572757
+    ]
+   },
+   {
+    "name": "optional green",
+    "optional": true,
+    "items": [
+     2163598980,
+     1955841979,
+     1378931225,
+     3491236900,
+     951866250,
+     1250307611,
+     865846625,
+     3361811174,
+     2037039379
+    ]
+   }
+  ]
+ },
+ {
+  "id": 806100,
+  "name": "ADMIN1STRATOR",
+  "language": 0,
+  "updated": 1797280575,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Just spam arrows on lane, once you buy long range start spamming 2nd spell on lane and dominate, not reliant on owl stacks just pure gun dmg and alot of minus bullet resist( Weakening+/Disarming+Hollow Point+T2 Spirit Snare)",
+    "optional": false,
+    "items": [
+     2922054143,
+     3776945997,
+     3331811235,
+     668299740,
+     4104549924,
+     2152872419,
+     1235347618,
+     4139877411,
+     380806748,
+     334300056,
+     84321454
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1414025773
+    ]
+   },
+   {
+    "name": "L>R. Sell Prio: Mystic Burst> Extra Charge> Battle vest> Swift Striker",
+    "optional": false,
+    "items": [
+     2678489038,
+     2226497419,
+     3919289022,
+     3261353684,
+     3884003354,
+     2519598785,
+     951866250,
+     915014646,
+     3491236900,
+     673001892,
+     2480592370,
+     2221211450
+    ]
+   },
+   {
+    "name": "(MUST HAVE IF OWL 32 Spirit+)",
+    "optional": true,
+    "items": [
+     787198704,
+     1763073141
+    ]
+   },
+   {
+    "name": "IF 3+ Gun Heroes = Disarming    /IF not = Weakening (can buy both if all flex slots)",
+    "optional": true,
+    "items": [
+     1770441818,
+     2061878743
+    ]
+   },
+   {
+    "name": "Stuff",
+    "optional": true,
+    "items": [
+     343572757,
+     2121044373,
+     3577481646,
+     2533252781,
+     1662311306,
+     3361811174,
+     1955841979,
+     3357231760,
+     1055679805,
+     2739107182,
+     865846625,
+     3731635960,
+     630839635,
+     1113837674,
+     3696726732,
+     395867183,
+     2064029594,
+     2971868509,
+     1644605047,
+     1292979587,
+     2717651715,
+     1396247347,
+     365620721
+    ]
+   }
+  ]
+ },
+ {
+  "id": 722331,
+  "name": "ONE-SHOT SPIRIT ARROWS - deadlocked.gg",
+  "language": 0,
+  "updated": 1797276510,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     1998374645,
+     3776945997,
+     3077079169,
+     2064029594,
+     3970837787
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     2829638276,
+     3331811235,
+     395867183,
+     4104549924,
+     1644605047,
+     3862866912
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     7409189,
+     380806748,
+     1763073141,
+     2121044373,
+     787198704,
+     334300056,
+     3261353684
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     1414025773,
+     3731635960,
+     2163598980,
+     3140772621,
+     1378931225,
+     2152872419
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     2519598785,
+     343572757,
+     3577481646,
+     915014646
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     951866250,
+     2533252781,
+     1955841979,
+     2226497419,
+     2820116164,
+     677738769
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069635,
+  "name": "Rotting Mind",
+  "language": 0,
+  "updated": 1797272721,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "L->R",
+    "optional": false,
+    "items": [
+     1998374645,
+     3776945997,
+     3970837787,
+     7409189,
+     380806748,
+     1414025773,
+     787198704,
+     3261353684,
+     2121044373,
+     2152872419,
+     2739107182,
+     365620721,
+     2519598785,
+     343572757,
+     3577481646
+    ]
+   },
+   {
+    "name": "If Needed",
+    "optional": true,
+    "items": [
+     3074274290,
+     2064029594,
+     4104549924,
+     3647584222,
+     2356412290,
+     1763073141,
+     3977876567,
+     3791587546,
+     2678489038,
+     989206714,
+     3696726732,
+     1798666702,
+     334300056,
+     1282141666
+    ]
+   },
+   {
+    "name": "Luxury Items",
+    "optional": true,
+    "items": [
+     915014646,
+     3005970438,
+     3884003354,
+     2226497419,
+     3919289022,
+     677738769,
+     3028234315,
+     1250307611,
+     2037039379,
+     1955841979
+    ]
+   },
+   {
+    "name": "===================================",
+    "optional": true,
+    "items": [
+     3357231760,
+     951866250,
+     1662311306,
+     3731635960
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069592,
+  "name": "wast$$$",
+  "language": 0,
+  "updated": 1797271666,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Prio",
+    "optional": false,
+    "items": [
+     3077079169,
+     2064029594,
+     3776945997
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     3331811235,
+     4104549924,
+     3970837787,
+     7409189,
+     1414025773,
+     380806748,
+     2152872419,
+     1644605047,
+     787198704
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     1292979587,
+     3261353684,
+     2226497419,
+     2519598785,
+     2121044373,
+     915014646,
+     343572757,
+     3577481646,
+     951866250
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     2829638276,
+     2163598980,
+     3140772621,
+     3731635960,
+     2037039379,
+     1955841979
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,687 @@
+[
+ {
+  "id": 923525,
+  "name": "DEADMAN DIVE BOMBER [54% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289472,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     3077079169,
+     968099481,
+     1672893796,
+     1998374645,
+     754480263
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3970837787,
+     2603935618,
+     3633614685,
+     2064029594,
+     1644605047
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     7409189,
+     2121044373,
+     380806748,
+     1193964439,
+     3261353684,
+     876563814
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     3731635960,
+     2081037738,
+     2163598980,
+     3270001687
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     343572757,
+     3577481646,
+     2820116164,
+     915014646,
+     2519598785,
+     2226497419
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     951866250,
+     1414025773,
+     1955841979,
+     3357231760,
+     1047818222,
+     3491236900
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069965,
+  "name": "Fairfax R&D Approved",
+  "language": 0,
+  "updated": 1797281088,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     968099481,
+     3077079169,
+     1998374645,
+     2064029594,
+     3633614685,
+     754480263,
+     4139877411,
+     3585132399,
+     7409189
+    ]
+   },
+   {
+    "name": "burger",
+    "optional": true,
+    "items": [
+     2829638276,
+     1672893796,
+     3970837787
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2081037738,
+     2121044373,
+     876563814,
+     334300056,
+     3696726732,
+     1193964439,
+     3731635960,
+     2519598785
+    ]
+   },
+   {
+    "name": "Other useful early-mid tools",
+    "optional": true,
+    "items": [
+     3074274290,
+     1254091416,
+     1813726886,
+     2971868509
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     3005970438,
+     2226497419,
+     343572757,
+     915014646,
+     2820116164,
+     865846625,
+     3357231760
+    ]
+   },
+   {
+    "name": "*Skeleton runs across screen*",
+    "optional": true,
+    "items": [
+     1798666702,
+     865958998,
+     3812615317,
+     1371725689
+    ]
+   },
+   {
+    "name": "other tools you can slot in depending on the game",
+    "optional": false,
+    "items": [
+     1414025773,
+     2142980412,
+     1152158042,
+     3919289022,
+     1932939246,
+     951866250,
+     690458959,
+     2152872419
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069861,
+  "name": "Копия «[b3 | NEW META'S DENNYS (t.tv/qtarsis)]»",
+  "language": 8,
+  "updated": 1797278851,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "1-Tier | Early Game",
+    "optional": false,
+    "items": [
+     3077079169,
+     1998374645,
+     1672893796,
+     1644605047,
+     3074274290,
+     2064029594,
+     3970837787,
+     2152872419
+    ]
+   },
+   {
+    "name": "i'need MAYBE",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     1378931225,
+     3270001687,
+     3585132399
+    ]
+   },
+   {
+    "name": "Armor",
+    "optional": true,
+    "items": [
+     2163598980,
+     1955841979,
+     3491236900
+    ]
+   },
+   {
+    "name": "<3",
+    "optional": false,
+    "items": [
+     951866250,
+     2121044373,
+     7409189,
+     1193964439,
+     2519598785,
+     3261353684,
+     2081037738,
+     3005970438
+    ]
+   },
+   {
+    "name": "<3",
+    "optional": true,
+    "items": [
+     1710079648,
+     2829638276
+    ]
+   },
+   {
+    "name": "3-Tier | Late/End Game",
+    "optional": false,
+    "items": [
+     2820116164,
+     343572757,
+     915014646,
+     3361811174,
+     2226497419,
+     1797283378,
+     3812615317
+    ]
+   },
+   {
+    "name": "-----------------------Optional---------------------",
+    "optional": true,
+    "items": [
+     630839635,
+     677738769,
+     2800629741,
+     2533252781,
+     3357231760
+    ]
+   },
+   {
+    "name": "////////////////////////////////////////////////////////////////////////////////////////",
+    "optional": true,
+    "items": [
+     1813726886,
+     1976391348,
+     619484391,
+     2061878743,
+     1254091416,
+     3144988365,
+     2617435668
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069773,
+  "name": "Machine Gun Missiles",
+  "language": 0,
+  "updated": 1797276655,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     668299740,
+     4104549924,
+     1548066885,
+     381961617,
+     2356412290,
+     1235347618,
+     1644605047,
+     2163598980
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3647584222,
+     2739107182,
+     2064029594,
+     3977876567,
+     2407033488
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1055679805,
+     1282141666,
+     339443430,
+     2226497419,
+     2108215830
+    ]
+   },
+   {
+    "name": "Counter Items, Use ur head",
+    "optional": false,
+    "items": [
+     2603935618,
+     1254091416,
+     2061878743,
+     3731635960
+    ]
+   }
+  ]
+ },
+ {
+  "id": 885426,
+  "name": "MUSTACHE HYBRID CARRY - deadlocked.gg",
+  "language": 0,
+  "updated": 1797276544,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     3077079169,
+     968099481,
+     1998374645,
+     1672893796,
+     2064029594,
+     7409189,
+     754480263,
+     3331811235
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     3970837787,
+     2407033488,
+     2829638276,
+     1009965641,
+     3862866912,
+     4139877411
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     2121044373,
+     2603935618,
+     1644605047,
+     1193964439,
+     2152872419,
+     3261353684
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     3731635960,
+     3696726732,
+     1414025773,
+     1047818222,
+     334300056,
+     2163598980,
+     3140772621,
+     1378931225
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     343572757,
+     2519598785,
+     2820116164,
+     3577481646,
+     951866250
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     915014646,
+     865846625,
+     2226497419,
+     1955841979,
+     3491236900,
+     2533252781,
+     3357231760
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069713,
+  "name": "IT'S NOT A WARCRIME IF THEY'RE DEAD™",
+  "language": 0,
+  "updated": 1797274962,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane",
+    "optional": false,
+    "items": [
+     3077079169,
+     1672893796,
+     2064029594,
+     968099481,
+     3399065363,
+     3074274290,
+     754480263,
+     3331811235,
+     1998374645,
+     2121044373
+    ]
+   },
+   {
+    "name": "Grit Upgrades",
+    "optional": false,
+    "items": [
+     1644605047,
+     805079544,
+     112198670,
+     857669956
+    ]
+   },
+   {
+    "name": "Early Lane Options",
+    "optional": true,
+    "items": [
+     2829638276,
+     1235347618,
+     3970837787,
+     3585132399,
+     2922054143,
+     1219329868,
+     1813726886,
+     1009965641
+    ]
+   },
+   {
+    "name": "Core / Mid Game",
+    "optional": false,
+    "items": [
+     2152872419,
+     2603935618,
+     7409189,
+     380806748,
+     876563814,
+     3261353684,
+     1193964439,
+     2519598785
+    ]
+   },
+   {
+    "name": "Alt. Core",
+    "optional": false,
+    "items": [
+     690458959,
+     3647584222,
+     3294954488,
+     2739107182,
+     3791587546,
+     365620721
+    ]
+   },
+   {
+    "name": "Counter Picks",
+    "optional": true,
+    "items": [
+     951866250,
+     1414025773,
+     3357231760,
+     2163598980,
+     3140772621,
+     3731635960,
+     2061878743,
+     2142980412,
+     1152158042,
+     1254091416
+    ]
+   },
+   {
+    "name": "Late Game / Situational",
+    "optional": true,
+    "items": [
+     1976391348,
+     3812615317,
+     343572757,
+     2226497419,
+     3577481646,
+     865846625,
+     915014646,
+     1955841979,
+     3028234315,
+     1250307611,
+     3491236900,
+     2820116164
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069707,
+  "name": "Bad to the bone *guitar riff *",
+  "language": 0,
+  "updated": 1797274803,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "E A R L Y",
+    "optional": false,
+    "items": [
+     3077079169,
+     2064029594,
+     3331811235,
+     2152872419,
+     1644605047,
+     690458959,
+     1998374645,
+     7409189
+    ]
+   },
+   {
+    "name": "S U B S",
+    "optional": true,
+    "items": [
+     2829638276,
+     4139877411,
+     2603935618,
+     2566692615
+    ]
+   },
+   {
+    "name": "Main",
+    "optional": false,
+    "items": [
+     2519598785,
+     2121044373,
+     343572757,
+     2163598980,
+     3491236900,
+     1955841979,
+     915014646,
+     865846625
+    ]
+   },
+   {
+    "name": "knockdown/slowing hex",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     334300056
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069643,
+  "name": "Deadman Danny - Fairfax Orientation (Beginner)",
+  "language": 0,
+  "updated": 1797274685,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "1. Orientation",
+    "optional": false,
+    "items": [
+     3077079169,
+     968099481,
+     1672893796,
+     2064029594,
+     3970837787,
+     2603935618,
+     2407033488,
+     1644605047
+    ]
+   },
+   {
+    "name": "Vs Spirit",
+    "optional": true,
+    "items": [
+     112198670,
+     2163598980,
+     2820116164
+    ]
+   },
+   {
+    "name": "2. Field Test",
+    "optional": false,
+    "items": [
+     380806748,
+     3331811235,
+     7409189,
+     3261353684,
+     2152872419,
+     3696726732,
+     2519598785
+    ]
+   },
+   {
+    "name": "Vs Gun",
+    "optional": true,
+    "items": [
+     1235347618,
+     3140772621,
+     3731635960
+    ]
+   },
+   {
+    "name": "Vs Gun",
+    "optional": false,
+    "items": [
+     951866250,
+     2081037738,
+     3005970438,
+     343572757,
+     1113837674
+    ]
+   },
+   {
+    "name": "Catch & Kill",
+    "optional": true,
+    "items": [
+     1813726886,
+     1976391348,
+     2121044373
+    ]
+   },
+   {
+    "name": "THE GAME PLAN",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "ABILITY ORDER",
+    "optional": false,
+    "items": []
+   }
+  ]
+ }
+]

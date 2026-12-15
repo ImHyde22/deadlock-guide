@@ -1,0 +1,639 @@
+[
+ {
+  "id": 722329,
+  "name": "DOUBLE BOMB CARRY BEBOP - deadlocked.gg",
+  "language": 0,
+  "updated": 1797297621,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "EARLY GAME",
+    "optional": false,
+    "items": [
+     1998374645,
+     465043967,
+     968099481,
+     3399065363,
+     3970837787,
+     3074274290,
+     7409189
+    ]
+   },
+   {
+    "name": "EARLY GAME",
+    "optional": true,
+    "items": [
+     1813726886,
+     2603935618,
+     2829638276,
+     1710079648,
+     112198670,
+     1219329868
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": false,
+    "items": [
+     2447176615,
+     630839635,
+     2121044373,
+     3190916303,
+     3261353684
+    ]
+   },
+   {
+    "name": "MID GAME",
+    "optional": true,
+    "items": [
+     865958998,
+     3731635960,
+     1414025773,
+     1047818222,
+     3270001687,
+     1378931225,
+     2163598980,
+     3140772621
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": false,
+    "items": [
+     3577481646,
+     2519598785,
+     343572757,
+     3028234315,
+     915014646
+    ]
+   },
+   {
+    "name": "LATE GAME",
+    "optional": true,
+    "items": [
+     2617435668,
+     2142980412,
+     1955841979,
+     3491236900,
+     3357231760,
+     1250307611,
+     677738769
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070313,
+  "name": "scary guy grabs you *uwu*",
+  "language": 0,
+  "updated": 1797290925,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     3633614685,
+     3074274290,
+     1998374645,
+     1437614329,
+     2566692615,
+     2121044373,
+     2447176615,
+     1798666702,
+     98582110,
+     3585132399
+    ]
+   },
+   {
+    "name": "I see you.",
+    "optional": false,
+    "items": [
+     1252627263,
+     7409189,
+     2163598980,
+     811521119,
+     1250307611,
+     1414319208,
+     3028234315,
+     3791587546,
+     2519598785
+    ]
+   },
+   {
+    "name": "Other defensive options",
+    "optional": true,
+    "items": [
+     2947183272,
+     1955841979,
+     1662311306,
+     3140772621
+    ]
+   },
+   {
+    "name": "Shadow Demon",
+    "optional": true,
+    "items": [
+     3403085434,
+     630839635,
+     2108215830
+    ]
+   },
+   {
+    "name": "Maybe",
+    "optional": true,
+    "items": [
+     1371725689,
+     2533252781,
+     3491236900
+    ]
+   },
+   {
+    "name": "Lane Counter",
+    "optional": true,
+    "items": [
+     2922054143,
+     4204808176,
+     1644605047
+    ]
+   },
+   {
+    "name": "Carry Counter",
+    "optional": true,
+    "items": [
+     3731635960,
+     2061878743,
+     1813726886,
+     2617435668,
+     1254091416,
+     2463960640,
+     1378931225
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923519,
+  "name": "BEBOP HOOK AND PUNCH [55% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289454,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     2829638276,
+     465043967,
+     3399065363,
+     3633614685
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     2010028405,
+     1672893796,
+     1235347618,
+     2566692615,
+     3970837787
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     1437614329,
+     3190916303,
+     1252627263,
+     2481177645,
+     380806748,
+     3261353684
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     2163598980,
+     2971868509,
+     3791587546,
+     1414319208,
+     2108215830,
+     2447176615
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     3577481646,
+     3028234315,
+     915014646,
+     1282141666,
+     1113837674,
+     343572757
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     1813726886,
+     1955841979,
+     3731635960,
+     1414025773,
+     1250307611,
+     3491236900
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070044,
+  "name": "anton 1th spell bomb beatbox",
+  "language": 0,
+  "updated": 1797283082,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Ранний этап",
+    "optional": false,
+    "items": [
+     2829638276,
+     1998374645,
+     465043967,
+     3399065363,
+     3074274290,
+     7409189,
+     1813726886
+    ]
+   },
+   {
+    "name": "Category 5",
+    "optional": false,
+    "items": [
+     3731635960,
+     1414025773,
+     3970837787,
+     2447176615,
+     1644605047
+    ]
+   },
+   {
+    "name": "Середина матча",
+    "optional": false,
+    "items": [
+     98582110,
+     380806748,
+     112198670,
+     3261353684,
+     805079544,
+     3190916303,
+     630839635,
+     2121044373
+    ]
+   },
+   {
+    "name": "Поздний этап",
+    "optional": false,
+    "items": [
+     3577481646,
+     343572757,
+     2519598785,
+     915014646,
+     2800629741,
+     754480263,
+     1193964439
+    ]
+   },
+   {
+    "name": "Категория 4",
+    "optional": true,
+    "items": [
+     3491236900,
+     3028234315,
+     3357231760,
+     1250307611
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1067938,
+  "name": "I can see you. (shadow bebop)",
+  "language": 0,
+  "updated": 1797282185,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early L > R",
+    "optional": false,
+    "items": [
+     1998374645,
+     3399065363,
+     3074274290,
+     968099481,
+     7409189,
+     2121044373
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3403085434,
+     1798666702,
+     3585132399,
+     630839635
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     3577481646,
+     2519598785,
+     2142980412,
+     343572757,
+     915014646
+    ]
+   },
+   {
+    "name": "EXTRA SPEED! (& burst)",
+    "optional": true,
+    "items": [
+     2447176615,
+     857669956,
+     2108215830,
+     865958998,
+     334300056,
+     1976391348
+    ]
+   },
+   {
+    "name": "IF RICH (least situational to most L > R)",
+    "optional": true,
+    "items": [
+     1250307611,
+     2533252781,
+     3028234315,
+     1292979587,
+     1371725689
+    ]
+   },
+   {
+    "name": "Basic counters/resist",
+    "optional": true,
+    "items": [
+     1235347618,
+     3970837787,
+     3140772621,
+     2163598980,
+     1955841979,
+     3491236900
+    ]
+   },
+   {
+    "name": "Niche(ish) Counters",
+    "optional": true,
+    "items": [
+     4204808176,
+     1644605047,
+     3731635960,
+     1813726886,
+     2061878743,
+     1254091416,
+     2617435668,
+     1378931225,
+     3357231760
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1066257,
+  "name": "Uppercut Snatch - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797279070,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     2010028405,
+     465043967,
+     98582110
+    ]
+   },
+   {
+    "name": "Early Game / Lane – Situational",
+    "optional": true,
+    "items": [
+     1235347618,
+     2829638276,
+     3074274290,
+     2081037738
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     4053935515,
+     1813726886,
+     3399065363,
+     3585132399,
+     3190916303,
+     2447176615
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     865958998,
+     2603935618,
+     2971868509
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     2163598980,
+     2481177645,
+     1282141666
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     1250307611,
+     3270001687,
+     3577481646,
+     3005970438
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     3731635960,
+     1955841979,
+     1254091416,
+     1378931225,
+     3140772621,
+     1414025773,
+     3357231760
+    ]
+   },
+   {
+    "name": "How to play Uppercut Snatch",
+    "optional": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069852,
+  "name": "Tank be booming",
+  "language": 0,
+  "updated": 1797278665,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3399065363,
+     3074274290,
+     754480263,
+     1439347412,
+     4139877411,
+     1150006784,
+     876563814,
+     2447176615,
+     380806748,
+     3261353684,
+     2566692615
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3028234315,
+     3577481646,
+     1193964439,
+     915014646,
+     2407781327,
+     1797283378,
+     2519598785,
+     343572757,
+     3005970438,
+     630839635
+    ]
+   },
+   {
+    "name": "Survival (BUY SOMETHING AT LEAST YOU BITCHHHHH)",
+    "optional": true,
+    "items": [
+     112198670,
+     805079544,
+     3140772621,
+     2163598980,
+     1047818222,
+     1955841979,
+     3357231760,
+     1813726886,
+     2947183272,
+     619484391
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069743,
+  "name": "Bomberman",
+  "language": 1,
+  "updated": 1797275715,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early",
+    "optional": false,
+    "items": [
+     2829638276,
+     1998374645,
+     465043967,
+     968099481,
+     7409189,
+     3399065363,
+     3074274290
+    ]
+   },
+   {
+    "name": "Early Sustain",
+    "optional": true,
+    "items": [
+     1439347412,
+     3970837787
+    ]
+   },
+   {
+    "name": "Mid-(ca. ab 10Min.)",
+    "optional": false,
+    "items": [
+     380806748,
+     2566692615,
+     3190916303,
+     2121044373,
+     876563814,
+     3261353684
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2519598785,
+     630839635,
+     915014646,
+     3577481646,
+     3028234315,
+     343572757,
+     493591231
+    ]
+   },
+   {
+    "name": "Active",
+    "optional": false,
+    "items": [
+     1797283378,
+     1427630806
+    ]
+   },
+   {
+    "name": "Sustain Items",
+    "optional": true,
+    "items": [
+     2163598980,
+     3140772621,
+     2603935618
+    ]
+   }
+  ]
+ }
+]

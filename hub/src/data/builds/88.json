@@ -1,0 +1,586 @@
+[
+ {
+  "id": 858175,
+  "name": "spirit [by hlupik]",
+  "language": 8,
+  "updated": 1797292048,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3776945997,
+     3977876567,
+     1672893796,
+     1976391348,
+     1150006784,
+     465043967,
+     805079544,
+     3140772621,
+     395944548,
+     787198704,
+     1193964439,
+     3190916303,
+     2717651715,
+     380806748,
+     3261353684,
+     2417568017,
+     915014646,
+     1797283378
+    ]
+   },
+   {
+    "name": "lane",
+    "optional": true,
+    "items": [
+     4204808176,
+     2829638276
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3028234315
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3005970438
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1371725689
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1378931225
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3357231760
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     2820116164
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3812615317
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1152158042
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     2081037738
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069477,
+  "name": "NiKool Baba",
+  "language": 0,
+  "updated": 1797290955,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3776945997,
+     2829638276,
+     1439347412,
+     754480263,
+     395944548,
+     3074274290,
+     1925087134,
+     2947183272,
+     3140772621,
+     2081037738,
+     2951612397,
+     2603935618,
+     3005970438,
+     3491236900,
+     1193964439,
+     2717651715
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2922054143,
+     2061878743,
+     3144988365,
+     1254091416,
+     1047818222,
+     2163598980,
+     3731635960,
+     1378931225
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     343572757,
+     3357231760,
+     2519598785
+    ]
+   },
+   {
+    "name": "Category 4",
+    "optional": false,
+    "items": [
+     380806748
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923517,
+  "name": "BABA BENCH BRAWLER [66% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289449,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     3776945997,
+     1439347412,
+     2829638276,
+     465043967,
+     2947183272,
+     1672893796
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     968099481,
+     2059712766,
+     2566692615,
+     1644605047
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     754480263,
+     395944548,
+     380806748,
+     2951612397,
+     3261353684,
+     1193964439,
+     2717651715
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     3190916303,
+     2081037738,
+     1932939246,
+     3270001687,
+     1047818222
+    ]
+   },
+   {
+    "name": "Late flex",
+    "optional": false,
+    "items": [
+     915014646,
+     3005970438,
+     3028234315,
+     2519598785,
+     343572757
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     2603935618,
+     3140772621,
+     2163598980,
+     951866250,
+     1378931225,
+     3731635960
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070163,
+  "name": "BaaBaa Soviet GaBoinkie Sploinkie On It",
+  "language": 0,
+  "updated": 1797286451,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3776945997,
+     465043967,
+     395944548,
+     3190916303,
+     805079544,
+     2603935618,
+     1644605047,
+     754480263,
+     1439347412
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2951612397,
+     380806748,
+     2717651715,
+     2947183272,
+     3261353684,
+     1193964439,
+     3005970438,
+     876563814
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1932939246,
+     915014646,
+     951866250,
+     2226497419,
+     2519598785
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1068632,
+  "name": "Guah's Cookie Baker Grandma Build",
+  "language": 0,
+  "updated": 1797281323,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3776945997,
+     754480263,
+     3074274290,
+     395944548,
+     876563814,
+     1644605047,
+     2717651715,
+     1932939246,
+     1193964439,
+     3261353684,
+     3005970438
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2417568017,
+     787198704,
+     915014646,
+     2519598785,
+     951866250
+    ]
+   },
+   {
+    "name": "Pick One",
+    "optional": false,
+    "items": [
+     2226497419,
+     1797283378
+    ]
+   },
+   {
+    "name": "Alternate Green Spike + Rad Reg",
+    "optional": false,
+    "items": [
+     2447176615,
+     805079544,
+     2566692615,
+     3140772621,
+     2947183272
+    ]
+   },
+   {
+    "name": "Late Game Survivability",
+    "optional": false,
+    "items": [
+     3491236900,
+     2820116164,
+     3357231760,
+     3028234315,
+     1250307611,
+     1955841979
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     380806748,
+     2951612397
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069629,
+  "name": "OLD HAG GUNNING PEOPLE DOWN ON THE STREETS OF NY",
+  "language": 0,
+  "updated": 1797272528,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     3077079169,
+     3776945997,
+     1710079648,
+     1548066885,
+     2064029594,
+     1235347618,
+     3633614685,
+     4104549924,
+     84321454,
+     2356412290,
+     876563814
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     787198704,
+     3585132399,
+     2717651715,
+     865846625,
+     3919289022,
+     3696726732,
+     2221211450
+    ]
+   },
+   {
+    "name": "Bullet Resist",
+    "optional": true,
+    "items": [
+     3270001687,
+     3491236900,
+     1250307611,
+     1282141666
+    ]
+   },
+   {
+    "name": "Good Options",
+    "optional": true,
+    "items": [
+     2226497419,
+     2820116164,
+     3028234315,
+     915014646,
+     3261353684,
+     3884003354,
+     343572757,
+     3357231760,
+     3005970438
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     3140772621,
+     2163598980,
+     3361075077,
+     2603935618,
+     951866250,
+     1662311306,
+     2417568017,
+     1113837674,
+     673001892
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069610,
+  "name": "А",
+  "language": 8,
+  "updated": 1797272126,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3776945997,
+     968099481,
+     465043967,
+     1439347412,
+     754480263,
+     876563814,
+     805079544,
+     1644605047,
+     2603935618,
+     2947183272
+    ]
+   },
+   {
+    "name": "Для лайна",
+    "optional": true,
+    "items": [
+     1710079648,
+     1804594021
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3190916303,
+     2717651715,
+     3261353684,
+     3140772621,
+     395944548,
+     1193964439
+    ]
+   },
+   {
+    "name": "Ситуативные предметы",
+    "optional": true,
+    "items": [
+     2163598980,
+     1254091416,
+     1813726886,
+     343572757
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2226497419,
+     3357231760,
+     951866250,
+     3028234315,
+     3491236900,
+     915014646,
+     2519598785,
+     1932939246
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069332,
+  "name": "mIDLANE sUPPORT aLEXANDR rEVA",
+  "language": 0,
+  "updated": 1797263020,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "/",
+    "optional": false,
+    "items": [
+     3776945997,
+     968099481,
+     754480263,
+     7409189,
+     1925087134,
+     2971868509,
+     1102081447,
+     1150006784
+    ]
+   },
+   {
+    "name": "/",
+    "optional": true,
+    "items": [
+     2603935618,
+     3970837787,
+     857669956,
+     3074274290
+    ]
+   },
+   {
+    "name": "/",
+    "optional": true,
+    "items": [
+     787198704,
+     1193964439,
+     3261353684,
+     2717651715,
+     343572757,
+     2519598785,
+     677738769,
+     915014646
+    ]
+   },
+   {
+    "name": "/",
+    "optional": true,
+    "items": [
+     3361811174,
+     1662311306,
+     3028234315,
+     3357231760,
+     2820116164
+    ]
+   }
+  ]
+ }
+]

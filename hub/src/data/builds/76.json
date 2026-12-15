@@ -1,0 +1,701 @@
+[
+ {
+  "id": 1070344,
+  "name": "silly graves build",
+  "language": 0,
+  "updated": 1797291582,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3862866912,
+     4139877411,
+     1548066885,
+     3270001687,
+     3647584222,
+     499683006,
+     2356412290
+    ]
+   },
+   {
+    "name": "burst heals and options",
+    "optional": true,
+    "items": [
+     1710079648,
+     4204808176
+    ]
+   },
+   {
+    "name": "evil people want to touch you",
+    "optional": true,
+    "items": [
+     1414025773,
+     3731635960
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2163598980,
+     334300056,
+     2480592370,
+     811521119,
+     380806748,
+     876563814,
+     3491236900
+    ]
+   },
+   {
+    "name": "epstien",
+    "optional": true,
+    "items": [
+     3585132399,
+     865958998,
+     1427630806,
+     2566692615
+    ]
+   },
+   {
+    "name": "spare change",
+    "optional": true,
+    "items": [
+     3261353684,
+     673001892
+    ]
+   },
+   {
+    "name": "end game!!",
+    "optional": false,
+    "items": [
+     1282141666,
+     865846625,
+     710436191,
+     2800629741,
+     915014646,
+     2226497419
+    ]
+   },
+   {
+    "name": "pov im edp445 and youre a minor",
+    "optional": true,
+    "items": [
+     3919289022,
+     84321454,
+     3776945997,
+     787198704,
+     1932939246
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070290,
+  "name": "Tank Graves (Loopes Magic Carpet)",
+  "language": 12,
+  "updated": 1797290763,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Starting Point",
+    "optional": false,
+    "items": [
+     3862866912,
+     395867183,
+     1672893796,
+     811521119,
+     4139877411,
+     876563814,
+     3970837787,
+     1925087134
+    ]
+   },
+   {
+    "name": "Ur Getting there",
+    "optional": false,
+    "items": [
+     395944548,
+     334300056,
+     3696726732,
+     2081037738
+    ]
+   },
+   {
+    "name": "Let's Go Girl!",
+    "optional": false,
+    "items": [
+     3005970438,
+     2226497419,
+     630839635,
+     865846625,
+     1282141666,
+     1797283378,
+     2417568017,
+     2163598980,
+     710436191
+    ]
+   },
+   {
+    "name": "Pick 1",
+    "optional": true,
+    "items": [
+     112198670,
+     1644605047
+    ]
+   },
+   {
+    "name": "Enemy is annoying me!",
+    "optional": true,
+    "items": [
+     951866250,
+     1144549437,
+     3731635960,
+     1113837674,
+     1414025773,
+     1378931225,
+     1955841979,
+     3491236900,
+     1662311306,
+     2519598785
+    ]
+   },
+   {
+    "name": "I Love CD",
+    "optional": true,
+    "items": [
+     3261353684,
+     915014646
+    ]
+   },
+   {
+    "name": "POCKET STALKER",
+    "optional": true,
+    "items": [
+     2800629741,
+     1798666702
+    ]
+   },
+   {
+    "name": "I Love Pocket. Yes. Am I crazy about him? Also yes.",
+    "optional": true,
+    "items": [
+     3585132399,
+     2462046703
+    ]
+   },
+   {
+    "name": "HealBane.",
+    "optional": true,
+    "items": [
+     2603935618
+    ]
+   },
+   {
+    "name": "Adress Him",
+    "optional": true,
+    "items": [
+     3791587546
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070301,
+  "name": "hoot graves compy",
+  "language": 0,
+  "updated": 1797290542,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "build",
+    "optional": false,
+    "items": [
+     3862866912,
+     1672893796,
+     968099481,
+     3647584222,
+     1009965641,
+     1235347618,
+     1144549437,
+     2081037738,
+     3696726732,
+     3270001687,
+     3005970438,
+     334300056
+    ]
+   },
+   {
+    "name": "ORDER CAN CHANGE",
+    "optional": false,
+    "items": [
+     1548066885,
+     2356412290,
+     876563814,
+     499683006,
+     865846625,
+     811521119,
+     710436191,
+     2519598785,
+     2480592370,
+     2037039379,
+     1113837674,
+     3357231760
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3491236900,
+     2533252781,
+     677738769,
+     380806748,
+     3261353684,
+     915014646
+    ]
+   },
+   {
+    "name": "surv",
+    "optional": true,
+    "items": [
+     3731635960,
+     1414025773,
+     3361811174,
+     2163598980
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     2951612397,
+     2717651715,
+     2061878743
+    ]
+   },
+   {
+    "name": "larp larp sahur",
+    "optional": true,
+    "items": [
+     3919289022,
+     2226497419,
+     1282141666,
+     2108215830,
+     395867183,
+     2603935618
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923531,
+  "name": "GRAVES TOXIC UNDERTAKER [60% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289486,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     3862866912,
+     1672893796,
+     968099481,
+     395867183,
+     4139877411
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3970837787,
+     112198670,
+     1548066885,
+     3633614685,
+     1644605047
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     334300056,
+     3696726732,
+     2081037738,
+     876563814,
+     3261353684
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     395944548,
+     2717651715,
+     2108215830,
+     7409189,
+     2163598980
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     3005970438,
+     2226497419,
+     1282141666,
+     1113837674,
+     2820116164,
+     2519598785
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     3731635960,
+     1955841979,
+     1047818222,
+     1414025773,
+     951866250,
+     1250307611
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069981,
+  "name": "WinPeps Hybrid Graves",
+  "language": 0,
+  "updated": 1797281519,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     3862866912,
+     1672893796,
+     968099481,
+     395867183
+    ]
+   },
+   {
+    "name": "Early Green Spike",
+    "optional": false,
+    "items": [
+     4139877411,
+     3970837787,
+     112198670,
+     805079544,
+     876563814
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Mid",
+    "optional": false,
+    "items": [
+     1292979587,
+     7409189,
+     3696726732,
+     1150006784
+    ]
+   },
+   {
+    "name": "Instead of Toxic",
+    "optional": true,
+    "items": [
+     811521119,
+     710436191
+    ]
+   },
+   {
+    "name": "Finish Core",
+    "optional": false,
+    "items": [
+     2519598785,
+     2081037738,
+     2226497419
+    ]
+   },
+   {
+    "name": "Late Greens",
+    "optional": false,
+    "items": [
+     334300056,
+     1797283378,
+     3140772621,
+     3491236900,
+     1414025773,
+     2163598980,
+     3731635960,
+     1955841979
+    ]
+   },
+   {
+    "name": "Late Damage",
+    "optional": false,
+    "items": [
+     2480592370,
+     380806748,
+     3261353684,
+     3005970438,
+     343572757,
+     915014646
+    ]
+   },
+   {
+    "name": "Counters & Actives",
+    "optional": false,
+    "items": [
+     2603935618,
+     1813726886,
+     1925087134,
+     1644605047,
+     951866250,
+     3144988365
+    ]
+   },
+   {
+    "name": "Items with Spirit Scaling",
+    "optional": true,
+    "items": [
+     1932939246,
+     619484391,
+     395944548,
+     1976391348,
+     3812615317,
+     493591231,
+     2417568017,
+     2956256701
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1040561,
+  "name": "Toxic Decree - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797279325,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     3862866912,
+     1672893796,
+     968099481
+    ]
+   },
+   {
+    "name": "Early Game / Lane – Situational",
+    "optional": true,
+    "items": [
+     1235347618
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     395867183,
+     4139877411,
+     811521119,
+     7409189,
+     3970837787,
+     334300056
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     3647584222,
+     805079544,
+     112198670,
+     395944548,
+     2356412290
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     3696726732,
+     2081037738,
+     876563814,
+     710436191,
+     3005970438,
+     2519598785
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     2163598980,
+     2226497419,
+     2480592370,
+     1282141666
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     3731635960,
+     1047818222,
+     1414025773,
+     1644605047,
+     1955841979
+    ]
+   },
+   {
+    "name": "How to play Toxic Decree",
+    "optional": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069818,
+  "name": "TheZlowMan's Weight Maxing",
+  "language": 0,
+  "updated": 1797277765,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3862866912,
+     4139877411,
+     1150006784,
+     2951612397,
+     380806748,
+     2108215830
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Early",
+    "optional": true,
+    "items": [
+     1672893796,
+     4204808176,
+     2829638276,
+     1976391348
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     2820116164,
+     3261353684,
+     968099481,
+     7409189,
+     2800629741,
+     2717651715
+    ]
+   },
+   {
+    "name": "Green",
+    "optional": true,
+    "items": [
+     1644605047,
+     805079544,
+     112198670,
+     3970837787,
+     1235347618,
+     3270001687,
+     3731635960,
+     2163598980,
+     1414025773,
+     857669956
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     677738769,
+     915014646,
+     1102081447,
+     630839635,
+     2519598785
+    ]
+   },
+   {
+    "name": "Late Optional",
+    "optional": false,
+    "items": [
+     3361811174,
+     2407781327,
+     2617435668,
+     3357231760,
+     951866250,
+     1662311306
+    ]
+   },
+   {
+    "name": "Other",
+    "optional": false,
+    "items": [
+     2480592370,
+     3696726732
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069721,
+  "name": "Moe - Spirit Gun Insanity",
+  "language": 0,
+  "updated": 1797275114,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     3776945997,
+     968099481,
+     754480263,
+     380806748,
+     2951612397,
+     7409189,
+     1102081447,
+     2081037738,
+     84321454,
+     1193964439,
+     787198704,
+     1292979587,
+     3261353684,
+     2717651715,
+     2519598785,
+     630839635,
+     3005970438,
+     493591231,
+     3919289022,
+     915014646,
+     343572757,
+     811521119,
+     710436191,
+     2480592370
+    ]
+   }
+  ]
+ }
+]

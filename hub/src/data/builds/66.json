@@ -1,0 +1,779 @@
+[
+ {
+  "id": 923627,
+  "name": "VICTOR PAIN AURA TANK [61% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289605,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     968099481,
+     2829638276,
+     2566692615
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3776945997,
+     3399065363,
+     2603935618,
+     1925087134
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     876563814,
+     2447176615,
+     2081037738,
+     754480263,
+     3005970438,
+     380806748,
+     1193964439,
+     3261353684
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     787198704,
+     3270001687,
+     2947183272,
+     395944548
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     915014646,
+     2519598785,
+     677738769,
+     339443430,
+     1427630806,
+     343572757,
+     2533252781,
+     2417568017
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     1047818222,
+     2163598980,
+     3028234315,
+     1250307611,
+     3491236900,
+     951866250
+    ]
+   }
+  ]
+ },
+ {
+  "id": 978506,
+  "name": "deastol",
+  "language": 0,
+  "updated": 1797288089,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "1",
+    "optional": false,
+    "items": [
+     968099481,
+     3776945997,
+     7409189,
+     395944548,
+     876563814,
+     2566692615,
+     3399065363,
+     2447176615
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     3970837787,
+     3361075077,
+     1925087134,
+     1047818222
+    ]
+   },
+   {
+    "name": "2",
+    "optional": false,
+    "items": [
+     2081037738,
+     754480263,
+     1797283378,
+     380806748,
+     3261353684,
+     1193964439,
+     787198704
+    ]
+   },
+   {
+    "name": "3",
+    "optional": false,
+    "items": [
+     3005970438,
+     915014646,
+     3491236900,
+     1955841979,
+     2533252781
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     2519598785,
+     1250307611,
+     1427630806
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     677738769,
+     3028234315,
+     2163598980,
+     3270001687,
+     1378931225,
+     2603935618,
+     1235347618
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070020,
+  "name": "Gun building 9/11",
+  "language": 0,
+  "updated": 1797286033,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Only aim for souls",
+    "optional": true,
+    "items": [
+     4139877411,
+     1672893796
+    ]
+   },
+   {
+    "name": "L->R",
+    "optional": false,
+    "items": [
+     3776945997,
+     4104549924,
+     84321454,
+     2603935618,
+     2163598980,
+     2739107182
+    ]
+   },
+   {
+    "name": "Replacements",
+    "optional": true,
+    "items": [
+     3731635960,
+     3140772621,
+     3977876567
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     2356412290,
+     499683006,
+     989206714,
+     787198704,
+     3919289022,
+     2226497419,
+     343572757,
+     1055679805,
+     865958998
+    ]
+   },
+   {
+    "name": "Late replacements",
+    "optional": true,
+    "items": [
+     1813726886,
+     2121044373,
+     710436191,
+     334300056
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070006,
+  "name": "shxtzubloom",
+  "language": 0,
+  "updated": 1797282248,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     968099481,
+     7409189,
+     395944548,
+     3399065363,
+     2447176615,
+     2566692615,
+     876563814,
+     754480263,
+     2081037738
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     3270001687,
+     2163598980
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     3005970438,
+     1797283378,
+     3261353684,
+     677738769,
+     2533252781,
+     1193964439,
+     915014646,
+     3491236900,
+     3028234315,
+     2519598785
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     1250307611,
+     2417568017,
+     1427630806
+    ]
+   },
+   {
+    "name": "only gun items needed",
+    "optional": true,
+    "items": [
+     2064029594,
+     709540378,
+     1414319208,
+     339443430,
+     2221211450
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3357231760,
+     1662311306,
+     1955841979
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069383,
+  "name": "CXIIII的维克多/AP/有注释",
+  "language": 6,
+  "updated": 1797280495,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "三相之力",
+    "optional": false,
+    "items": [
+     968099481,
+     2566692615,
+     1292979587,
+     3399065363,
+     2447176615,
+     3403085434,
+     876563814,
+     1144549437,
+     2081037738,
+     4075861416
+    ]
+   },
+   {
+    "name": "可选插件项目",
+    "optional": false,
+    "items": [
+     2603935618,
+     7409189
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     1797283378,
+     3491236900,
+     677738769,
+     915014646,
+     2417568017,
+     1193964439,
+     3005970438,
+     1427630806,
+     1250307611
+    ]
+   },
+   {
+    "name": "黄4800",
+    "optional": false,
+    "items": [
+     1414319208,
+     709540378,
+     2108215830
+    ]
+   },
+   {
+    "name": "游戏后期可选，优先级从高到低",
+    "optional": false,
+    "items": [
+     2533252781,
+     2519598785,
+     343572757,
+     2820116164,
+     3812615317
+    ]
+   },
+   {
+    "name": "闪现",
+    "optional": false,
+    "items": [
+     1371725689
+    ]
+   },
+   {
+    "name": "DLC",
+    "optional": false,
+    "items": [
+     2163598980,
+     1378931225,
+     3270001687
+    ]
+   },
+   {
+    "name": "DLC",
+    "optional": false,
+    "items": [
+     395944548,
+     1925087134
+    ]
+   },
+   {
+    "name": "神秘小组件",
+    "optional": false,
+    "items": [
+     1414025773,
+     2059712766
+    ]
+   },
+   {
+    "name": "一般出不来",
+    "optional": false,
+    "items": [
+     2226497419,
+     339443430,
+     2221211450
+    ]
+   },
+   {
+    "name": "优先满一技能，喜欢打架就点满大招，然后三技能，最后才是二技能，二技能有时候会变成快速关机了                           ",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 623721,
+  "name": "the victor mpreg build",
+  "language": 0,
+  "updated": 1797278648,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "if you wanna be literal with the build name... READ EGG DESC",
+    "optional": true,
+    "items": [
+     2462046703
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     968099481,
+     7409189,
+     395944548,
+     2566692615
+    ]
+   },
+   {
+    "name": "WALLBREAKSLOP",
+    "optional": false,
+    "items": [
+     1414025773,
+     3270001687
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3399065363,
+     2447176615,
+     876563814,
+     754480263,
+     2081037738,
+     1797283378,
+     3005970438,
+     677738769
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     2533252781,
+     1193964439,
+     380806748,
+     3261353684,
+     3028234315,
+     915014646,
+     2519598785,
+     1250307611,
+     1427630806
+    ]
+   },
+   {
+    "name": "top tier survival options",
+    "optional": true,
+    "items": [
+     1047818222,
+     1955841979
+    ]
+   },
+   {
+    "name": "yeah yeah im the hidden king (hyperlate picks)",
+    "optional": true,
+    "items": [
+     2417568017,
+     4075861416,
+     2226497419,
+     3491236900,
+     339443430,
+     343572757,
+     3577481646,
+     3812615317,
+     2407781327,
+     865846625
+    ]
+   },
+   {
+    "name": "DEMONIC LANE OPTIONALS",
+    "optional": true,
+    "items": [
+     3776945997,
+     787198704,
+     1998374645,
+     1925087134,
+     1437614329,
+     1102081447,
+     2829638276,
+     4204808176
+    ]
+   },
+   {
+    "name": "HATE LET ME TELL YOU HOW MUCH IVE COME TO HATE VINDICTA SINCE SHE BEGAN TO LIVE",
+    "optional": true,
+    "items": [
+     1371725689,
+     1254091416
+    ]
+   },
+   {
+    "name": "NO MORE WALKERS",
+    "optional": true,
+    "items": [
+     1009965641,
+     709540378
+    ]
+   },
+   {
+    "name": "FUN DETECTED",
+    "optional": true,
+    "items": [
+     2603935618,
+     951866250,
+     2163598980,
+     1813726886,
+     3140772621,
+     3731635960,
+     805079544,
+     112198670,
+     3357231760,
+     3361075077,
+     3144988365,
+     1378931225,
+     2061878743
+    ]
+   },
+   {
+    "name": "INFORMATIONAL SECTION 1: DA GAMEPLAN",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "INFORMATIONAL SECTION 2: DA LANING",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "INFORMATIONAL SECTION 3: DA MIDGAME",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "INFORMATIONAL SECTION 4: DA LATEGAME",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "INFORMATIONAL SECTION 5: DA EXTRAS",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "in case of fed baba, break glass (NOT L>R)",
+    "optional": true,
+    "items": [
+     1414319208,
+     2221211450,
+     1282141666,
+     1113837674,
+     3696726732,
+     3403085434,
+     2064029594,
+     2463960640,
+     3977876567,
+     2095565695,
+     1342610602,
+     3919289022,
+     84321454,
+     1055679805,
+     2037039379,
+     710436191,
+     2108215830,
+     4104549924,
+     98582110
+    ]
+   },
+   {
+    "name": "i dont like them, but maybe you do?",
+    "optional": true,
+    "items": [
+     1150006784,
+     3074274290,
+     1439347412,
+     2947183272,
+     2121044373,
+     3190916303,
+     3585132399
+    ]
+   },
+   {
+    "name": "op greens",
+    "optional": true,
+    "items": [
+     1235347618,
+     3970837787
+    ]
+   },
+   {
+    "name": "mental warfare shop",
+    "optional": true,
+    "items": [
+     3361811174,
+     493591231,
+     865958998
+    ]
+   },
+   {
+    "name": "for when he fucking dies again",
+    "optional": true,
+    "items": [
+     2820116164
+    ]
+   },
+   {
+    "name": "OTHER RECCOMENDED VICTOR BULDS",
+    "optional": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069548,
+  "name": "Victor-y build",
+  "language": 0,
+  "updated": 1797270820,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game, can sell close quarters later",
+    "optional": false,
+    "items": [
+     1342610602,
+     1548066885,
+     668299740,
+     3776945997,
+     3633614685
+    ]
+   },
+   {
+    "name": "Mid Game can sell magazine later",
+    "optional": false,
+    "items": [
+     2356412290,
+     2407033488,
+     4104549924,
+     1763073141,
+     499683006,
+     84321454,
+     2480592370,
+     787198704,
+     2163598980,
+     2971868509,
+     2739107182,
+     3585132399,
+     3919289022,
+     3140772621,
+     2519598785,
+     865846625
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     951866250,
+     3028234315,
+     365620721,
+     673001892,
+     2226497419,
+     677738769,
+     1113837674
+    ]
+   },
+   {
+    "name": "optional kinda",
+    "optional": false,
+    "items": [
+     3331811235,
+     2152872419,
+     1644605047,
+     1235347618
+    ]
+   },
+   {
+    "name": "Strat",
+    "optional": false,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069527,
+  "name": "mr.vic",
+  "language": 0,
+  "updated": 1797270078,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane ",
+    "optional": false,
+    "items": [
+     968099481,
+     2829638276,
+     1439347412,
+     3399065363,
+     754480263,
+     3776945997,
+     1998374645
+    ]
+   },
+   {
+    "name": "Mid Game 1",
+    "optional": false,
+    "items": [
+     2566692615,
+     876563814,
+     2081037738,
+     380806748,
+     2447176615,
+     7409189
+    ]
+   },
+   {
+    "name": "Mid Game 2",
+    "optional": false,
+    "items": [
+     2947183272,
+     395944548,
+     787198704,
+     1193964439,
+     3261353684,
+     2121044373
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     2519598785,
+     1797283378,
+     915014646,
+     3005970438,
+     1250307611,
+     1427630806,
+     3577481646,
+     677738769
+    ]
+   }
+  ]
+ }
+]

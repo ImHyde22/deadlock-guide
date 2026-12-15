@@ -1,0 +1,836 @@
+[
+ {
+  "id": 756822,
+  "name": "sormeii ginnis full",
+  "language": 0,
+  "updated": 1797290544,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": true,
+    "items": [
+     2829638276,
+     1009965641,
+     1672893796
+    ]
+   },
+   {
+    "name": "early sus def",
+    "optional": true,
+    "items": [
+     2603935618,
+     1047818222,
+     1235347618,
+     3970837787,
+     805079544,
+     112198670,
+     1644605047,
+     3361075077
+    ]
+   },
+   {
+    "name": "main build",
+    "optional": false,
+    "items": [
+     3776945997,
+     2407033488,
+     968099481,
+     754480263,
+     4139877411,
+     787198704,
+     3399065363,
+     2447176615,
+     1292979587,
+     7409189,
+     380806748,
+     2519598785,
+     2081037738,
+     3261353684,
+     3005970438,
+     2951612397,
+     2717651715,
+     915014646,
+     1193964439,
+     2108215830,
+     343572757
+    ]
+   },
+   {
+    "name": "defensives/supp hybr",
+    "optional": false,
+    "items": [
+     2566692615,
+     1250307611,
+     2163598980,
+     3140772621,
+     3731635960,
+     2956256701,
+     857669956,
+     1804594021,
+     600033864,
+     2059712766,
+     951866250,
+     3270001687
+    ]
+   },
+   {
+    "name": "alternates",
+    "optional": true,
+    "items": [
+     334300056,
+     1150006784,
+     1925087134,
+     1102081447,
+     493591231,
+     619484391,
+     630839635,
+     3633614685,
+     3585132399,
+     2407781327,
+     3028234315,
+     1427630806,
+     3357231760,
+     1414025773,
+     2533252781,
+     1662311306,
+     1955841979,
+     1378931225
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923607,
+  "name": "MCGINNIS TURRET FACTORY [59% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289527,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     1009965641,
+     3776945997,
+     3399065363,
+     754480263,
+     968099481
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     3970837787,
+     2603935618,
+     1672893796,
+     112198670,
+     4139877411,
+     1925087134
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     380806748,
+     2081037738,
+     7409189,
+     3261353684,
+     1193964439,
+     2519598785
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     2951612397,
+     876563814,
+     2108215830,
+     334300056,
+     1102081447,
+     2447176615
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     2717651715,
+     343572757,
+     915014646,
+     1427630806,
+     3005970438,
+     493591231
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     951866250,
+     3357231760,
+     1662311306,
+     2163598980,
+     1250307611,
+     3731635960
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070235,
+  "name": "McGinnis - Arhitekta tvoje nesreće",
+  "language": 0,
+  "updated": 1797288749,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "LANING",
+    "optional": false,
+    "items": [
+     1009965641,
+     3776945997,
+     1047818222,
+     2603935618
+    ]
+   },
+   {
+    "name": "OSNOVA",
+    "optional": false,
+    "items": [
+     7409189,
+     3970837787,
+     1763073141,
+     787198704,
+     2717651715,
+     334300056,
+     2519598785
+    ]
+   },
+   {
+    "name": "LUKSUZ",
+    "optional": false,
+    "items": [
+     677738769,
+     343572757,
+     3005970438,
+     1152158042
+    ]
+   },
+   {
+    "name": "OPCIJE",
+    "optional": true,
+    "items": [
+     2951612397
+    ]
+   },
+   {
+    "name": "OPCIJE",
+    "optional": true,
+    "items": [
+     380806748,
+     3261353684,
+     915014646
+    ]
+   },
+   {
+    "name": "OPCIJE",
+    "optional": false,
+    "items": [
+     3357231760,
+     2820116164,
+     1955841979,
+     2617435668
+    ]
+   },
+   {
+    "name": "PO IZBORU",
+    "optional": true,
+    "items": [
+     3862866912,
+     1813726886
+    ]
+   }
+  ]
+ },
+ {
+  "id": 589168,
+  "name": "Mr. 20k's Macro McGinnis (FULLY ANNOTATED)",
+  "language": 0,
+  "updated": 1797283248,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Alt Start",
+    "optional": true,
+    "items": [
+     2407033488,
+     1009965641,
+     1342610602,
+     1102081447,
+     1763073141
+    ]
+   },
+   {
+    "name": "Laning",
+    "optional": false,
+    "items": [
+     2462046703,
+     393974127,
+     3791587546,
+     1144549437,
+     2971868509,
+     968099481,
+     84321454
+    ]
+   },
+   {
+    "name": "your veggies (BUY REACTIVE FOR 4,8K AND SOMETHING ELSE IF YOUR GETTING CHUDDED ON)",
+    "optional": true,
+    "items": [
+     1672893796,
+     3970837787,
+     1235347618,
+     2603935618
+    ]
+   },
+   {
+    "name": "CORE",
+    "optional": false,
+    "items": [
+     1644605047,
+     334300056,
+     2108215830,
+     2800629741,
+     3261353684,
+     787198704,
+     951866250,
+     4075861416
+    ]
+   },
+   {
+    "name": "gun time",
+    "optional": false,
+    "items": [
+     710436191
+    ]
+   },
+   {
+    "name": "IMPROVED COMPY (BUY IF NOT GOING EGG AFTER EXTRA SPIRIT)",
+    "optional": true,
+    "items": [
+     7409189
+    ]
+   },
+   {
+    "name": "CHUD UPGRADES",
+    "optional": true,
+    "items": [
+     2081037738,
+     3005970438,
+     1193964439,
+     2951612397,
+     2717651715,
+     493591231,
+     915014646,
+     2519598785,
+     1292979587,
+     3919289022
+    ]
+   },
+   {
+    "name": "why magic carpet?",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "gameplan",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "Item substitutes (stuff i swap around)",
+    "optional": true,
+    "items": [
+     3294954488,
+     811521119,
+     1150006784,
+     3776945997,
+     754480263,
+     2356412290,
+     1439347412,
+     2947183272,
+     2064029594,
+     4139877411,
+     3077079169,
+     1414319208,
+     2480592370,
+     2221211450,
+     2739107182,
+     3696726732,
+     2678489038,
+     1925087134
+    ]
+   },
+   {
+    "name": "all the greens you'll ever need",
+    "optional": true,
+    "items": [
+     1047818222,
+     1414025773,
+     3140772621,
+     2163598980
+    ]
+   },
+   {
+    "name": "two satan items",
+    "optional": true,
+    "items": [
+     630839635,
+     2617435668
+    ]
+   }
+  ]
+ },
+ {
+  "id": 598788,
+  "name": "Mr. 20k's Macro McGinnis (FULLY ANNOTATED)",
+  "language": 0,
+  "updated": 1797283030,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Alt Start",
+    "optional": true,
+    "items": [
+     2407033488,
+     1009965641,
+     1342610602,
+     1102081447,
+     1763073141
+    ]
+   },
+   {
+    "name": "Laning",
+    "optional": false,
+    "items": [
+     2462046703,
+     393974127,
+     3791587546,
+     1144549437,
+     2971868509,
+     968099481,
+     84321454
+    ]
+   },
+   {
+    "name": "your veggies (BUY REACTIVE FOR 4,8K AND SOMETHING ELSE IF YOUR GETTING CHUDDED ON)",
+    "optional": true,
+    "items": [
+     1672893796,
+     3970837787,
+     1235347618,
+     2603935618
+    ]
+   },
+   {
+    "name": "CORE",
+    "optional": false,
+    "items": [
+     1644605047,
+     334300056,
+     2108215830,
+     2800629741,
+     3261353684,
+     787198704,
+     951866250,
+     4075861416
+    ]
+   },
+   {
+    "name": "gun time",
+    "optional": false,
+    "items": [
+     710436191
+    ]
+   },
+   {
+    "name": "IMPROVED COMPY (BUY IF NOT GOING EGG AFTER EXTRA SPIRIT)",
+    "optional": true,
+    "items": [
+     7409189
+    ]
+   },
+   {
+    "name": "CHUD UPGRADES",
+    "optional": true,
+    "items": [
+     2081037738,
+     3005970438,
+     1193964439,
+     2951612397,
+     2717651715,
+     493591231,
+     915014646,
+     2519598785,
+     1292979587,
+     3919289022
+    ]
+   },
+   {
+    "name": "why magic carpet?",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "gameplan",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "Item substitutes (stuff i swap around)",
+    "optional": true,
+    "items": [
+     3294954488,
+     811521119,
+     1150006784,
+     3776945997,
+     754480263,
+     2356412290,
+     1439347412,
+     2947183272,
+     2064029594,
+     4139877411,
+     3077079169,
+     1414319208,
+     2480592370,
+     2221211450,
+     2739107182,
+     3696726732,
+     2678489038,
+     1925087134
+    ]
+   },
+   {
+    "name": "all the greens you'll ever need",
+    "optional": true,
+    "items": [
+     1047818222,
+     1414025773,
+     3140772621,
+     2163598980
+    ]
+   },
+   {
+    "name": "two satan items",
+    "optional": true,
+    "items": [
+     630839635,
+     2617435668
+    ]
+   }
+  ]
+ },
+ {
+  "id": 674301,
+  "name": "Chudginnus",
+  "language": 0,
+  "updated": 1797281926,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     2407033488,
+     4139877411,
+     1150006784,
+     2081037738,
+     1102081447,
+     2603935618,
+     3970837787,
+     3776945997
+    ]
+   },
+   {
+    "name": "green....",
+    "optional": false,
+    "items": [
+     1047818222,
+     1644605047,
+     951866250,
+     3357231760
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     787198704,
+     754480263,
+     380806748,
+     3005970438,
+     3261353684,
+     1193964439,
+     7409189,
+     2519598785,
+     493591231
+    ]
+   },
+   {
+    "name": "Common counter buys",
+    "optional": false,
+    "items": [
+     2108215830,
+     3731635960,
+     3270001687
+    ]
+   },
+   {
+    "name": "Luxury Time",
+    "optional": false,
+    "items": [
+     677738769,
+     343572757,
+     2717651715,
+     2820116164,
+     915014646
+    ]
+   },
+   {
+    "name": "Early Counters",
+    "optional": true,
+    "items": [
+     1925087134,
+     2447176615,
+     1813726886,
+     1672893796,
+     1235347618,
+     3074274290,
+     4204808176
+    ]
+   },
+   {
+    "name": "Other counters",
+    "optional": true,
+    "items": [
+     1414025773,
+     334300056,
+     1955841979,
+     1378931225,
+     3491236900,
+     2163598980,
+     1797283378,
+     3140772621
+    ]
+   },
+   {
+    "name": "Testing",
+    "optional": false,
+    "items": [
+     811521119,
+     1763073141,
+     1144549437,
+     4075861416
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1053890,
+  "name": "Turret Workshop - DeadlockFeed.com",
+  "language": 0,
+  "updated": 1797279458,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game / Lane – Core",
+    "optional": false,
+    "items": [
+     1009965641,
+     2407033488,
+     3776945997
+    ]
+   },
+   {
+    "name": "Early Game / Lane – Situational",
+    "optional": true,
+    "items": [
+     1548066885,
+     1235347618,
+     668299740
+    ]
+   },
+   {
+    "name": "Mid Game – Core",
+    "optional": false,
+    "items": [
+     4139877411,
+     3970837787,
+     2108215830,
+     1102081447,
+     2603935618,
+     754480263
+    ]
+   },
+   {
+    "name": "Mid Game – Situational",
+    "optional": true,
+    "items": [
+     1925087134,
+     1150006784,
+     3399065363,
+     380806748,
+     968099481
+    ]
+   },
+   {
+    "name": "Late Game – Core",
+    "optional": false,
+    "items": [
+     2081037738,
+     787198704,
+     3005970438,
+     7409189,
+     3261353684,
+     1193964439
+    ]
+   },
+   {
+    "name": "Late Game – Situational",
+    "optional": true,
+    "items": [
+     951866250,
+     2519598785,
+     343572757,
+     493591231,
+     915014646
+    ]
+   },
+   {
+    "name": "Optional: vs enemy team",
+    "optional": true,
+    "items": [
+     1644605047,
+     1047818222,
+     3731635960,
+     1254091416,
+     3357231760
+    ]
+   },
+   {
+    "name": "How to play Turret Workshop",
+    "optional": true,
+    "items": []
+   }
+  ]
+ },
+ {
+  "id": 1069704,
+  "name": "Secret Uzbekistan McGunnis Build",
+  "language": 0,
+  "updated": 1797274780,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Lane",
+    "optional": false,
+    "items": [
+     1009965641,
+     1548066885,
+     2407033488,
+     1235347618,
+     4104549924
+    ]
+   },
+   {
+    "name": "opt lane",
+    "optional": true,
+    "items": [
+     2829638276,
+     3399065363
+    ]
+   },
+   {
+    "name": "Green Spike & Stuff",
+    "optional": false,
+    "items": [
+     2447176615,
+     84321454,
+     499683006,
+     3696726732,
+     2356412290,
+     1770441818,
+     3919289022
+    ]
+   },
+   {
+    "name": "end game",
+    "optional": false,
+    "items": [
+     1396247347,
+     1055679805,
+     3884003354,
+     673001892
+    ]
+   },
+   {
+    "name": "dmg opt",
+    "optional": true,
+    "items": [
+     365620721,
+     2221211450,
+     1414319208
+    ]
+   },
+   {
+    "name": "evil",
+    "optional": true,
+    "items": [
+     710436191,
+     2037039379,
+     1113837674
+    ]
+   },
+   {
+    "name": "Im So Green",
+    "optional": true,
+    "items": [
+     3731635960,
+     2163598980,
+     1409190604,
+     3361811174,
+     1427630806,
+     3491236900,
+     1955841979,
+     3357231760,
+     951866250,
+     1250307611,
+     1414025773
+    ]
+   },
+   {
+    "name": "Heroic & Friends",
+    "optional": false,
+    "items": [
+     2108215830,
+     3647584222,
+     2971868509,
+     3403085434,
+     1798666702
+    ]
+   }
+  ]
+ }
+]

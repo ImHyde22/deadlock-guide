@@ -1,0 +1,68 @@
+# Builds the site and publishes it to GitHub Pages.
+# Runs on every push to main, every 8 hours (to refresh stats and builds), and on demand.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 */8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: hub
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+          cache-dependency-path: hub/package-lock.json
+      - run: npm ci
+      # If the API is down, the script keeps the committed data, so the site still builds.
+      - run: npm run data
+        continue-on-error: true
+      # Builds come from clustering high-rank matches, which is slow on the free API budget.
+      # Each run refreshes the stalest heroes for up to 30 minutes and caches the result for the next run.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            hub/src/data/playstyles
+            hub/src/data/counters.json
+          key: builds-${{ github.run_id }}
+          restore-keys: builds-
+      - run: npm run builds
+        continue-on-error: true
+        timeout-minutes: 40
+        env:
+          BUILDS_MAX_AGE_H: "20"
+          BUILDS_TIME_LIMIT_MIN: "30"
+      - run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: hub/out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

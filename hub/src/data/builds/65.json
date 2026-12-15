@@ -1,0 +1,629 @@
+[
+ {
+  "id": 478715,
+  "name": "Possibly Solved Venator Dopamine Maxxing",
+  "language": 0,
+  "updated": 1797295100,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Early Game L-R",
+    "optional": false,
+    "items": [
+     3862866912,
+     1342610602,
+     4104549924,
+     2356412290,
+     1235347618,
+     3633614685,
+     3585132399
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     2829638276,
+     1644605047,
+     112198670,
+     26002154
+    ]
+   },
+   {
+    "name": "Mid-Late",
+    "optional": false,
+    "items": [
+     3403085434,
+     1414319208,
+     3791587546,
+     2221211450,
+     787198704,
+     2163598980,
+     1055679805
+    ]
+   },
+   {
+    "name": "Cultist Route",
+    "optional": true,
+    "items": [
+     1009965641,
+     709540378
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1113837674,
+     2037039379,
+     1282141666,
+     3884003354,
+     2407781327,
+     2533252781,
+     2480592370
+    ]
+   },
+   {
+    "name": "Alternatives",
+    "optional": true,
+    "items": [
+     1763073141,
+     2678489038,
+     2095565695,
+     3294954488
+    ]
+   },
+   {
+    "name": "Defensives / Counter Buys",
+    "optional": true,
+    "items": [
+     1414025773,
+     3731635960,
+     1378931225,
+     3270001687,
+     1250307611,
+     951866250,
+     3357231760,
+     1955841979,
+     3491236900,
+     673001892
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070066,
+  "name": "shotty like a melody",
+  "language": 0,
+  "updated": 1797294042,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     754480263,
+     1342610602,
+     26002154,
+     1437614329,
+     4139877411,
+     1150006784,
+     3074274290,
+     709540378
+    ]
+   },
+   {
+    "name": "Optional",
+    "optional": true,
+    "items": [
+     3403085434,
+     98582110,
+     3633614685,
+     4204808176,
+     1798666702,
+     865958998
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3294954488,
+     1193964439,
+     2951612397,
+     800008313,
+     2095565695,
+     2717651715,
+     1252627263
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     380806748,
+     3261353684,
+     915014646,
+     1055679805,
+     2037039379
+    ]
+   }
+  ]
+ },
+ {
+  "id": 751279,
+  "name": "Ven Ven Ven Solved",
+  "language": 0,
+  "updated": 1797289833,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "build",
+    "optional": false,
+    "items": [
+     3862866912,
+     1009965641,
+     1235347618,
+     709540378,
+     2356412290,
+     4104549924,
+     499683006,
+     2447176615,
+     1414319208,
+     2163598980,
+     3403085434,
+     1055679805,
+     1113837674
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     2221211450,
+     1282141666,
+     1955841979
+    ]
+   },
+   {
+    "name": "Green spike take 1",
+    "optional": false,
+    "items": [
+     3731635960,
+     1414025773,
+     3585132399,
+     3270001687
+    ]
+   },
+   {
+    "name": "buy when something needed",
+    "optional": true,
+    "items": [
+     1378931225,
+     3140772621,
+     1427630806,
+     1409190604,
+     3491236900,
+     1250307611,
+     951866250,
+     4204808176
+    ]
+   },
+   {
+    "name": "",
+    "optional": false,
+    "items": [
+     2480592370,
+     3357231760,
+     673001892,
+     1396247347,
+     2037039379,
+     2533252781,
+     3884003354,
+     365620721,
+     339443430,
+     2463960640,
+     3294954488,
+     2407033488,
+     2678489038,
+     1763073141,
+     787198704,
+     1770441818
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923626,
+  "name": "VENATOR GUTSHOT HUNTER [54% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289601,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     3862866912,
+     1342610602,
+     3399065363,
+     499683006
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     1235347618,
+     3633614685,
+     1437614329,
+     1672893796
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     2447176615,
+     3403085434,
+     2678489038,
+     2163598980,
+     3294954488,
+     1763073141
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     2095565695,
+     1414319208,
+     3585132399,
+     787198704,
+     3270001687
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     2221211450,
+     1396247347,
+     339443430,
+     1055679805,
+     1113837674,
+     2480592370,
+     2407781327
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     1047818222,
+     3731635960,
+     1414025773,
+     1371725689,
+     1955841979,
+     2037039379,
+     1250307611
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1069651,
+  "name": "lamboni Hybrid Melee + Gun",
+  "language": 0,
+  "updated": 1797288373,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3862866912,
+     1342610602,
+     1235347618,
+     26002154,
+     3403085434,
+     754480263,
+     3270001687,
+     3399065363,
+     2447176615,
+     393974127,
+     3791587546
+    ]
+   },
+   {
+    "name": "One or Two",
+    "optional": true,
+    "items": [
+     2163598980,
+     1378931225,
+     3731635960,
+     1414025773,
+     3140772621,
+     3585132399
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     380806748,
+     3261353684,
+     1113837674
+    ]
+   },
+   {
+    "name": "Pick One",
+    "optional": true,
+    "items": [
+     1414319208,
+     2095565695,
+     2678489038,
+     2481177645
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     1250307611,
+     3357231760,
+     2407781327,
+     3491236900,
+     951866250,
+     1955841979,
+     2037039379,
+     915014646
+    ]
+   },
+   {
+    "name": "Sometimes",
+    "optional": true,
+    "items": [
+     1193964439
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070198,
+  "name": "bens shopping list",
+  "language": 0,
+  "updated": 1797287521,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3077079169,
+     2407033488,
+     2064029594,
+     1235347618,
+     3399065363,
+     2447176615,
+     499683006,
+     1763073141
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Late",
+    "optional": false,
+    "items": [
+     1414319208,
+     2481177645,
+     1055679805,
+     3294954488
+    ]
+   },
+   {
+    "name": "Early Defensive Items",
+    "optional": true,
+    "items": [
+     3862866912,
+     1710079648,
+     2829638276,
+     4204808176,
+     112198670,
+     1644605047,
+     1047818222
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3776945997,
+     787198704,
+     2221211450,
+     2678489038
+    ]
+   },
+   {
+    "name": "melee",
+    "optional": true,
+    "items": [
+     1437614329,
+     1252627263,
+     26002154,
+     800008313,
+     2095565695,
+     1798666702
+    ]
+   },
+   {
+    "name": "Resistances/Greens",
+    "optional": true,
+    "items": [
+     2463960640,
+     2163598980,
+     1378931225,
+     1414025773,
+     3731635960,
+     1250307611,
+     3357231760,
+     951866250,
+     3491236900,
+     1955841979,
+     3585132399,
+     3140772621
+    ]
+   },
+   {
+    "name": "Category 8",
+    "optional": false,
+    "items": [
+     2480592370,
+     1396247347,
+     673001892,
+     339443430
+    ]
+   },
+   {
+    "name": "extra shit",
+    "optional": false,
+    "items": [
+     1282141666,
+     2037039379,
+     1113837674,
+     365620721,
+     1813726886,
+     1254091416,
+     2922054143,
+     334300056,
+     3270001687
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070100,
+  "name": "Chase's Build",
+  "language": 0,
+  "updated": 1797284659,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1009965641,
+     1548066885,
+     1235347618,
+     2356412290,
+     1770441818,
+     709540378
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3633614685,
+     3585132399,
+     2678489038,
+     2407033488,
+     1763073141,
+     787198704,
+     2221211450
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_LateGame",
+    "optional": false,
+    "items": [
+     499683006,
+     3294954488,
+     3884003354,
+     1055679805
+    ]
+   },
+   {
+    "name": "Extra (L to R)",
+    "optional": true,
+    "items": [
+     365620721,
+     2480592370,
+     1396247347,
+     673001892,
+     339443430
+    ]
+   },
+   {
+    "name": "Optional",
+    "optional": true,
+    "items": [
+     3647584222,
+     3361811174
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1068607,
+  "name": "priest",
+  "language": 0,
+  "updated": 1797284254,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "sell resto/close quarters",
+    "optional": false,
+    "items": [
+     3862866912,
+     1235347618,
+     1342610602,
+     26002154,
+     98582110,
+     3270001687,
+     754480263,
+     2481177645,
+     2163598980,
+     393974127,
+     3791587546,
+     3731635960,
+     2447176615,
+     1250307611
+    ]
+   },
+   {
+    "name": "instead dispel",
+    "optional": true,
+    "items": [
+     1414025773
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     2617435668,
+     1113837674,
+     800008313,
+     3357231760,
+     3491236900,
+     1955841979
+    ]
+   },
+   {
+    "name": "instead of expansion",
+    "optional": true,
+    "items": [
+     3633614685
+    ]
+   }
+  ]
+ }
+]

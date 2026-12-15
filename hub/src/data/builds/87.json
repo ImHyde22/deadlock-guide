@@ -1,0 +1,674 @@
+[
+ {
+  "id": 926295,
+  "name": "mfw crosshair bug",
+  "language": 0,
+  "updated": 1797291717,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_Early",
+    "optional": false,
+    "items": [
+     2829638276,
+     1009965641,
+     3077079169,
+     2064029594,
+     3633614685,
+     2447176615,
+     2356412290,
+     3776945997,
+     754480263,
+     2566692615
+    ]
+   },
+   {
+    "name": "Core",
+    "optional": false,
+    "items": [
+     3585132399,
+     3696726732,
+     787198704,
+     380806748,
+     393974127,
+     2081037738,
+     3005970438,
+     2480592370,
+     1193964439,
+     3261353684,
+     3791587546
+    ]
+   },
+   {
+    "name": "Late Options",
+    "optional": true,
+    "items": [
+     1250307611,
+     2037039379,
+     1282141666,
+     1427630806,
+     1955841979,
+     3491236900,
+     915014646
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1040568,
+  "name": "p2mg experiments",
+  "language": 0,
+  "updated": 1797290671,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1009965641,
+     380806748,
+     754480263,
+     968099481,
+     4139877411,
+     1150006784,
+     3970837787,
+     2603935618,
+     876563814
+    ]
+   },
+   {
+    "name": "instead of me",
+    "optional": true,
+    "items": [
+     7409189
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_MidGame",
+    "optional": false,
+    "items": [
+     3696726732,
+     1548066885,
+     2356412290,
+     3270001687,
+     2081037738,
+     3005970438,
+     343572757
+    ]
+   },
+   {
+    "name": "no leeches? (replace tit mag)",
+    "optional": true,
+    "items": [
+     4104549924,
+     3977876567,
+     381961617
+    ]
+   },
+   {
+    "name": "Category 4",
+    "optional": true,
+    "items": [
+     865846625,
+     3361811174,
+     951866250,
+     3357231760,
+     2519598785,
+     677738769,
+     1193964439,
+     2533252781
+    ]
+   }
+  ]
+ },
+ {
+  "id": 923613,
+  "name": "HARROW SYRINGE MEDIC [56% WR] [deadlocklabs.gg]",
+  "language": 0,
+  "updated": 1797289546,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Lane (L>R)",
+    "optional": false,
+    "items": [
+     2829638276,
+     968099481,
+     1548066885,
+     2356412290,
+     4139877411,
+     2566692615
+    ]
+   },
+   {
+    "name": "Lane help",
+    "optional": true,
+    "items": [
+     754480263,
+     3074274290,
+     3776945997,
+     1672893796,
+     112198670,
+     2059712766
+    ]
+   },
+   {
+    "name": "Mid Game (L>R)",
+    "optional": false,
+    "items": [
+     2951612397,
+     7409189,
+     1193964439,
+     3261353684,
+     2717651715
+    ]
+   },
+   {
+    "name": "Mid options",
+    "optional": true,
+    "items": [
+     787198704,
+     380806748,
+     3977876567,
+     1150006784,
+     1102081447,
+     1047818222
+    ]
+   },
+   {
+    "name": "Late Game",
+    "optional": false,
+    "items": [
+     1427630806,
+     2480592370,
+     2519598785,
+     2226497419,
+     3005970438,
+     493591231,
+     915014646
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     951866250,
+     3357231760,
+     3731635960,
+     805079544,
+     2163598980,
+     1414025773
+    ]
+   }
+  ]
+ },
+ {
+  "id": 914789,
+  "name": "SPLITSHOT METABREAK - Drowzie (RANK 1 HARROW)",
+  "language": 0,
+  "updated": 1797288941,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Bleh",
+    "optional": false,
+    "items": [
+     2462046703,
+     754480263,
+     1548066885,
+     2356412290,
+     4139877411,
+     3977876567,
+     2566692615
+    ]
+   },
+   {
+    "name": "Shields - Get if you're exploding",
+    "optional": false,
+    "items": [
+     112198670,
+     805079544,
+     1644605047
+    ]
+   },
+   {
+    "name": "BAD BAD LANE",
+    "optional": false,
+    "items": [
+     3862866912
+    ]
+   },
+   {
+    "name": "Bleh Bleh",
+    "optional": false,
+    "items": [
+     1150006784,
+     334300056,
+     84321454,
+     3647584222,
+     2717651715,
+     3361811174
+    ]
+   },
+   {
+    "name": "3.2 Green Alts",
+    "optional": false,
+    "items": [
+     3270001687,
+     1414025773
+    ]
+   },
+   {
+    "name": "Gweens",
+    "optional": false,
+    "items": [
+     2603935618,
+     1378931225,
+     3731635960,
+     3970837787,
+     1955841979,
+     2956256701
+    ]
+   },
+   {
+    "name": "Imbues + Meh",
+    "optional": false,
+    "items": [
+     1193964439,
+     1763073141,
+     380806748,
+     2951612397
+    ]
+   },
+   {
+    "name": "Bleh Bleh Bleh",
+    "optional": false,
+    "items": [
+     7409189,
+     3357231760,
+     2519598785,
+     2226497419,
+     2480592370,
+     1427630806,
+     1662311306,
+     915014646,
+     2617435668,
+     951866250
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1064311,
+  "name": "Drowzie's Carry (RANK 1 HARROW)",
+  "language": 0,
+  "updated": 1797288909,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "Bleh",
+    "optional": false,
+    "items": [
+     754480263,
+     4139877411,
+     3977876567,
+     3696726732,
+     1150006784,
+     3270001687
+    ]
+   },
+   {
+    "name": "Shields - Get 1 after toxic L -> R for best",
+    "optional": false,
+    "items": [
+     805079544,
+     112198670,
+     857669956,
+     1235347618
+    ]
+   },
+   {
+    "name": "BAD BAD LANE",
+    "optional": false,
+    "items": [
+     3862866912
+    ]
+   },
+   {
+    "name": "Bleh Bleh",
+    "optional": false,
+    "items": [
+     2356412290,
+     2717651715,
+     968099481,
+     876563814,
+     7409189,
+     3357231760
+    ]
+   },
+   {
+    "name": "3.2 Green Alts",
+    "optional": false,
+    "items": [
+     334300056,
+     1414025773
+    ]
+   },
+   {
+    "name": "Gweens",
+    "optional": false,
+    "items": [
+     2603935618,
+     1378931225,
+     3731635960,
+     3970837787,
+     2956256701,
+     1955841979
+    ]
+   },
+   {
+    "name": "Imbues + Meh",
+    "optional": false,
+    "items": [
+     1193964439,
+     1763073141,
+     380806748,
+     2951612397
+    ]
+   },
+   {
+    "name": "Bleh Bleh Bleh",
+    "optional": false,
+    "items": [
+     2519598785,
+     2226497419,
+     3005970438,
+     2820116164,
+     3361811174,
+     2480592370,
+     1427630806,
+     1662311306,
+     915014646,
+     2617435668,
+     343572757,
+     1797283378
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070181,
+  "name": "ouuugh im so spirited",
+  "language": 0,
+  "updated": 1797287000,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     3399065363,
+     4139877411,
+     1150006784,
+     7409189,
+     2081037738,
+     3074274290,
+     2603935618,
+     1047818222,
+     2951612397,
+     2717651715
+    ]
+   },
+   {
+    "name": "1600 alt",
+    "optional": true,
+    "items": [
+     1644605047,
+     3970837787,
+     2447176615,
+     112198670,
+     805079544,
+     857669956
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     876563814
+    ]
+   },
+   {
+    "name": "loose l-r",
+    "optional": false,
+    "items": [
+     2356412290,
+     3005970438,
+     343572757,
+     3357231760,
+     2519598785,
+     677738769,
+     951866250,
+     2480592370,
+     3361811174
+    ]
+   },
+   {
+    "name": "",
+    "optional": true,
+    "items": [
+     3696726732,
+     3261353684,
+     493591231,
+     3919289022,
+     915014646,
+     1797283378,
+     1955841979
+    ]
+   },
+   {
+    "name": "replacement/addition options",
+    "optional": true,
+    "items": [
+     2462046703,
+     754480263,
+     2971868509,
+     380806748,
+     1102081447,
+     84321454,
+     1925087134,
+     2533252781,
+     4104549924,
+     3977876567,
+     26002154,
+     3144988365,
+     1193964439,
+     1932939246,
+     1414025773,
+     3731635960,
+     1254091416,
+     1813726886
+    ]
+   },
+   {
+    "name": "1. get aggressive in lane with leeches. Seriously. Use it off cooldown and hit someone every time. Even if you dont pick up the leech because they run back to their guardian, once you stack 3-5 leeches under their guardian you can just dive the guardian &",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "heal back all the damage you take + recover stam",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "3. unstop = multiple cc sources. indom = one targeted cc source OR youre going for CD reduction.",
+    "optional": false,
+    "items": []
+   },
+   {
+    "name": "DO NOT EVER BUY THIS FOR YOUR 1. AT MOST ADDS 250 DAMAGE / GAME",
+    "optional": true,
+    "items": [
+     3577481646
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070161,
+  "name": "Leeches Heal (Trust)",
+  "language": 0,
+  "updated": 1797286281,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "#Citadel_HeroBuilds_EarlyGame",
+    "optional": false,
+    "items": [
+     1439347412,
+     1548066885,
+     2356412290,
+     968099481,
+     7409189,
+     2566692615,
+     4139877411,
+     3977876567,
+     3074274290,
+     2947183272,
+     1047818222,
+     2081037738,
+     3005970438,
+     380806748,
+     2480592370,
+     2951612397,
+     2717651715,
+     1427630806,
+     2519598785,
+     3357231760,
+     3261353684,
+     915014646
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": false,
+    "items": [
+     2061878743,
+     3144988365,
+     1254091416,
+     2142980412,
+     2417568017,
+     2617435668,
+     1662311306,
+     1414025773,
+     1804594021
+    ]
+   },
+   {
+    "name": "Replacement for TC if need anti-heal",
+    "optional": false,
+    "items": [
+     2603935618,
+     343572757
+    ]
+   },
+   {
+    "name": "Replacement for Unstop/Debuff Reducer is they cant stop ult",
+    "optional": false,
+    "items": [
+     876563814,
+     2226497419
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1070090,
+  "name": "Omen-Pai's support harrow",
+  "language": 0,
+  "updated": 1797284318,
+  "weeklyFavorites": 0,
+  "favorites": 0,
+  "groups": [
+   {
+    "name": "core",
+    "optional": false,
+    "items": [
+     1548066885,
+     2356412290,
+     2566692615,
+     1150006784,
+     968099481,
+     84321454,
+     3696726732,
+     3776945997,
+     3361811174,
+     1427630806,
+     2717651715
+    ]
+   },
+   {
+    "name": "Early optionals",
+    "optional": true,
+    "items": [
+     3977876567,
+     3862866912,
+     2829638276,
+     3074274290,
+     3970837787,
+     754480263,
+     2603935618,
+     1672893796
+    ]
+   },
+   {
+    "name": "#Citadel_HeroBuilds_Late",
+    "optional": true,
+    "items": [
+     3357231760,
+     2480592370,
+     2226497419,
+     1113837674,
+     2037039379,
+     334300056,
+     915014646,
+     2519598785,
+     787198704
+    ]
+   },
+   {
+    "name": "Counters",
+    "optional": true,
+    "items": [
+     1414025773,
+     3731635960,
+     951866250,
+     3491236900,
+     1955841979,
+     112198670,
+     805079544,
+     1644605047
+    ]
+   },
+   {
+    "name": "Actives",
+    "optional": true,
+    "items": [
+     2108215830,
+     1813726886,
+     3144988365,
+     1254091416,
+     619484391,
+     2617435668
+    ]
+   }
+  ]
+ }
+]
