@@ -25,7 +25,7 @@ const LAYER_INFO: Record<MapLayer, { name: string; color: string }> = {
   shops: { name: "Shops", color: "#ece3cf" },
   objectives: { name: "Guardians and bases", color: "#d76a5a" },
   midboss: { name: "Mid-Boss", color: "#e2b04a" },
-  urn: { name: "Urn spawns and drop-offs", color: "#8fe8dc" },
+  urn: { name: "Soul Urn sites", color: "#8fe8dc" },
   camps: { name: "Haunt camps", color: "#b88af0" },
   boxes: { name: "Crates", color: "#c48a4a" },
   statues: { name: "Buff Containers", color: "#f0d36a" },
@@ -133,27 +133,12 @@ export function MapView({ layers, focus }: { layers: MapLayer[]; focus?: string 
           ))}
           {has("urn") && (
             <>
-              {map.urnSpawns.map((p, i) => <circle key={`u${i}`} cx={xy(p)[0]} cy={xy(p)[1]} r="12" fill="none" stroke="#8fe8dc" strokeWidth="3" strokeDasharray="4 4" />)}
               {map.urnPads.map((p, i) => (
                 <g key={`p${i}`}>
                   <circle cx={xy(p)[0]} cy={xy(p)[1]} r="17" fill="#8fe8dc" fillOpacity="0.25" stroke="#8fe8dc" strokeWidth="4" />
-                  <text x={xy(p)[0]} y={xy(p)[1] - 26} textAnchor="middle" className="mv-label">Drop-off</text>
+                  <text x={xy(p)[0]} y={xy(p)[1] - 26} textAnchor="middle" className="mv-label">Urn site</text>
                 </g>
               ))}
-              {(() => {
-                // Urns spawn on one side and are delivered to the pad on the other side.
-                const pad = map.urnPads[1] as P;
-                const from = (map.urnSpawns as P[]).filter((p) => p[0] < 0.5).sort((a, b) => Math.abs(a[1] - pad[1]) - Math.abs(b[1] - pad[1]))[0];
-                if (!from) return null;
-                const [x1, y1] = xy(from);
-                const [x2, y2] = xy(pad);
-                return (
-                  <>
-                    <text x={x1} y={y1 + 32} textAnchor="middle" className="mv-label">Spawn</text>
-                    <path d={`M${x1 + 16} ${y1} Q${(x1 + x2) / 2} ${Math.min(y1, y2) - 90} ${x2 - 22} ${y2}`} fill="none" stroke="#8fe8dc" strokeWidth="3" strokeDasharray="2 10" strokeLinecap="round" className="mv-route" markerEnd="url(#mv-arrow)" />
-                  </>
-                );
-              })()}
             </>
           )}
           {has("shops") &&

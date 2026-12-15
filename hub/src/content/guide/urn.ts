@@ -25,7 +25,7 @@ export const urn: GuideChapter = {
         {
           kind: "visual",
           visual: "map-urn",
-          caption: "Spawn bridges and drop-offs sit on opposite side lanes. The route between them crosses the whole map.",
+          caption: "The Urn sites on the York and Greenwich bridges. It spawns on one side and is delivered to the other, so the carry crosses the whole map.",
         },
         {
           kind: "facts",
